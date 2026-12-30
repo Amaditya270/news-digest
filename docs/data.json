@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "languages": {
   "en": "English",
   "kn": "ಕನ್ನಡ",
@@ -52,154 +52,154 @@
    "top": [
     {
      "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-     "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-     "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-     "published_ts": 1798652788
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "headline": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+     "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+     "published_ts": 1798664607
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/telangana/govt-will-not-remain-silent-if-womens-health-and-dignity-are-exploited-cm/article71874031.ece",
-     "headline": "‘Govt. will not remain silent if women’s health and dignity are exploited’",
-     "summary": "CM urges BRS leader to ensure surrender of Gadde Suryakiran",
-     "published_ts": 1798652478
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/icy-weather-conditions-grip-kashmir-govt-issues-advisories-on-night-flights-frozen-lakes-slippery-roads-offline-classes/article71873634.ece",
+     "headline": "Icy weather conditions grip Kashmir; Govt. issues advisories on night flights, frozen lakes, slippery roads, offline classes",
+     "summary": "With temperatures plummeting significantly, icy weather forced older and younger population in the Valley to stay indoors",
+     "published_ts": 1798666811
+    },
+    {
+     "source": "BBC News",
+     "url": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
+     "headline": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
+     "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+     "published_ts": 1798661945
+    },
+    {
+     "source": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/west-bengal/calcutta-hc-calls-post-mortem-report-of-truck-driver-killed-in-police-encounter-inadequate/article71873524.ece",
+     "headline": "Calcutta HC calls post-mortem report of truck driver killed in police encounter inadequate",
+     "summary": "The Court directed team of forensic experts to examine deceased truck driver PM report and submit a report by January 4.",
+     "published_ts": 1798665894
+    },
+    {
+     "source": "BBC News",
+     "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
+     "headline": "Loughnane breaks McCoy's record for most winners in a year",
+     "summary": "Jockey Billy Loughnane sets a new record for the number of winners in a calendar year in Great Britian by reaching 307 to beat AP McCoy's record of 306.",
+     "published_ts": 1798659019
+    },
+    {
+     "source": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/bihar/tejashwi-yadav-accuses-samrat-choudhary-govt-of-abolishing-women-reservation-in-bihar/article71873313.ece",
+     "headline": "Tejashwi Yadav accuses Samrat Choudhary govt of abolishing women reservation in Bihar",
+     "summary": "Mr. Yadav has reacted over the today’s cabinet decision in which proposal to fill the vacant posts by male candidates if eligible female candidates are not available under the 35% horizontal reservation provided to them (women).",
+     "published_ts": 1798665330
+    },
+    {
+     "source": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+     "headline": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+     "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+     "published_ts": 1798658266
+    },
+    {
+     "source": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/death-toll-in-avalanches-in-jk-ladakh-touches-23-three-others-missing/article71873393.ece",
+     "headline": "Death toll in avalanches in J&K, Ladakh touches 23, three others missing",
+     "summary": "Multiple agencies, including the police, Army, Border Roads Organisation, and National Highways are carrying out extensive rescue, recovery, relief and road-restoration operations in the affected areas, officials say",
+     "published_ts": 1798662500
     },
     {
      "source": "BBC News",
      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-     "headline": "Analysis: Rubio and Vance navigate 2028 tightrope after Cuba attack",
+     "headline": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-     "published_ts": 1798652151
+     "published_ts": 1798656564
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/cities/Delhi/jnu-student-found-dead-with-head-injury-at-barak-hostel-police-probe-under-way/article71872087.ece",
-     "headline": "Andhra student found murdered in JNU hostel room; no weapon recovered, police probe circumstances",
-     "summary": "Third-year B.Tech student Ravi was found dead with a head injury in Barak Hostel; students living in the same corridor say they heard no noise or disturbance, while ABVP protests and seeks a time-bound inquiry.",
-     "published_ts": 1798652083
-    },
-    {
-     "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-     "headline": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-     "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-     "published_ts": 1798651458
-    },
-    {
-     "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/cities/chennai/19000-police-personnel-to-be-deployed-for-new-year-security-in-chennai/article71868640.ece",
-     "headline": "19,000 police personnel to be deployed for New Year security in Chennai",
-     "summary": "The City Police Commissioner warned that strict action, including seizure of vehicles, will be taken against those driving under the influence of alcohol.",
-     "published_ts": 1798651788
-    },
-    {
-     "source": "BBC News",
-     "url": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss",
-     "headline": "Ruthless Anderson books spot in 11th quarter-final",
-     "summary": "Two-time champion Gary Anderson books his place in an 11th PDC World Darts Championship quarter-final with a comfortable win over Daryl Gurney.",
-     "published_ts": 1798650508
-    },
-    {
-     "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/tamil-nadu/chief-minister-vijay-allocates-municipal-administration-portfolio-to-aadhav-arjuna/article71874022.ece",
-     "headline": "Chief Minister Vijay allocates Municipal Administration portfolio to Aadhav Arjuna",
-     "summary": "Aadhav Arjuna will be redesignated as Minister for Municipal Administration, Public Works and Sports Development",
-     "published_ts": 1798651658
-    },
-    {
-     "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-     "headline": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-     "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-     "published_ts": 1798650281
-    },
-    {
-     "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/cities/chennai/tnmsc-blacklists-dexamethasone-injection-of-not-of-standard-quality/article71873530.ece",
-     "headline": "TNMSC blacklists dexamethasone injection of ‘Not of Standard Quality’",
-     "summary": "The drug is a synthetic corticosteroid used to treat a range of conditions such as severe inflammation and allergic reactions",
-     "published_ts": 1798651608
+     "url": "https://www.thehindu.com/news/national/trinamool-demands-manual-ballot-for-zero-hour-notices-calls-winter-session-farce/article71872845.ece",
+     "headline": "Trinamool demands manual ballot for Zero Hour notices, calls Winter Session ‘farce’",
+     "summary": "Derek O’Brien says computer-based system lacks transparency, accuses government of curtailing parliamentary scrutiny; eight Trinamool Congress MPs write to Rajya Sabha Chairman",
+     "published_ts": 1798660899
     }
    ],
    "india": [
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/telangana/govt-will-not-remain-silent-if-womens-health-and-dignity-are-exploited-cm/article71874031.ece",
-     "headline": "‘Govt. will not remain silent if women’s health and dignity are exploited’",
-     "summary": "CM urges BRS leader to ensure surrender of Gadde Suryakiran",
-     "published_ts": 1798652478
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/icy-weather-conditions-grip-kashmir-govt-issues-advisories-on-night-flights-frozen-lakes-slippery-roads-offline-classes/article71873634.ece",
+     "headline": "Icy weather conditions grip Kashmir; Govt. issues advisories on night flights, frozen lakes, slippery roads, offline classes",
+     "summary": "With temperatures plummeting significantly, icy weather forced older and younger population in the Valley to stay indoors",
+     "published_ts": 1798666811
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/cities/Delhi/jnu-student-found-dead-with-head-injury-at-barak-hostel-police-probe-under-way/article71872087.ece",
-     "headline": "Andhra student found murdered in JNU hostel room; no weapon recovered, police probe circumstances",
-     "summary": "Third-year B.Tech student Ravi was found dead with a head injury in Barak Hostel; students living in the same corridor say they heard no noise or disturbance, while ABVP protests and seeks a time-bound inquiry.",
-     "published_ts": 1798652083
+     "url": "https://www.thehindu.com/news/national/west-bengal/calcutta-hc-calls-post-mortem-report-of-truck-driver-killed-in-police-encounter-inadequate/article71873524.ece",
+     "headline": "Calcutta HC calls post-mortem report of truck driver killed in police encounter inadequate",
+     "summary": "The Court directed team of forensic experts to examine deceased truck driver PM report and submit a report by January 4.",
+     "published_ts": 1798665894
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/tamil-nadu/chief-minister-vijay-allocates-municipal-administration-portfolio-to-aadhav-arjuna/article71874022.ece",
-     "headline": "Chief Minister Vijay allocates Municipal Administration portfolio to Aadhav Arjuna",
-     "summary": "Aadhav Arjuna will be redesignated as Minister for Municipal Administration, Public Works and Sports Development",
-     "published_ts": 1798651658
+     "url": "https://www.thehindu.com/news/national/bihar/tejashwi-yadav-accuses-samrat-choudhary-govt-of-abolishing-women-reservation-in-bihar/article71873313.ece",
+     "headline": "Tejashwi Yadav accuses Samrat Choudhary govt of abolishing women reservation in Bihar",
+     "summary": "Mr. Yadav has reacted over the today’s cabinet decision in which proposal to fill the vacant posts by male candidates if eligible female candidates are not available under the 35% horizontal reservation provided to them (women).",
+     "published_ts": 1798665330
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/kerala/muslim-youth-league-protests-in-solidarity-with-lakshadweep-residents/article71873487.ece",
-     "headline": "Muslim Youth League protests in solidarity with Lakshadweep residents",
-     "summary": "The Muslim Youth League accuses the Centre of violating the Constitution and denying Lakshadweep residents their basic human rights through its administrative actions",
-     "published_ts": 1798651041
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/death-toll-in-avalanches-in-jk-ladakh-touches-23-three-others-missing/article71873393.ece",
+     "headline": "Death toll in avalanches in J&K, Ladakh touches 23, three others missing",
+     "summary": "Multiple agencies, including the police, Army, Border Roads Organisation, and National Highways are carrying out extensive rescue, recovery, relief and road-restoration operations in the affected areas, officials say",
+     "published_ts": 1798662500
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/centre-to-campaign-on-benefits-of-free-trade-pacts-among-farmers/article71873426.ece",
-     "headline": "Centre to campaign on benefits of free trade pacts among farmers",
-     "summary": "On the concerns expressed by farmers’ groups over the FTAs, including agreement with United States, Agriculture Minister Shivraj Singh Chouhan says farmers’ interests are fully protected",
-     "published_ts": 1798651009
+     "url": "https://www.thehindu.com/news/national/trinamool-demands-manual-ballot-for-zero-hour-notices-calls-winter-session-farce/article71872845.ece",
+     "headline": "Trinamool demands manual ballot for Zero Hour notices, calls Winter Session ‘farce’",
+     "summary": "Derek O’Brien says computer-based system lacks transparency, accuses government of curtailing parliamentary scrutiny; eight Trinamool Congress MPs write to Rajya Sabha Chairman",
+     "published_ts": 1798660899
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/cities/Madurai/riot-by-prisoners-leaves-three-jail-staff-injured-in-madurai-central-prison/article71873699.ece",
-     "headline": "Madurai Central Prison riot: Prisoners leave three jail staff injured",
-     "summary": "Police sources said ever since the Theni jailbreak incident was reported on October 26, the prisoners in Madurai were frequently demanding that they be shifted to Government Rajaji Hospital for treatment, citing some ailments",
-     "published_ts": 1798650987
+     "url": "https://www.thehindu.com/news/national/karnataka/centre-approves-drought-assistance-of-395783-crore-to-karnataka-but-deducts-sdrf-of-119555-crore/article71873937.ece",
+     "headline": "Centre approves drought assistance of ₹3,957.83 crore to Karnataka, but deducts SDRF of ₹1,195.55 crore",
+     "summary": "Deducation of SDRF from central drought assistance angers state government as DCM Parameshwara terms it as financial injustice and betrayal of spirit of cooperative federalism, while seeking the reversal of deduction",
+     "published_ts": 1798659670
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/tamil-nadu/farmer-three-boys-die-as-tractor-falls-into-well-near-thanjavur/article71873897.ece",
-     "headline": "Farmer, three boys die as tractor falls into well near Thanjavur",
-     "summary": "",
-     "published_ts": 1798650877
+     "url": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece",
+     "headline": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson",
+     "summary": "Five Lok Sabha members and five MLAs from each State will be nominated as associate members to assist the Commission; they will not have voting rights or the authority to sign its decisions",
+     "published_ts": 1798659303
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/lok-sabha-winter-session-parliament-adjourned-sine-die-productivity/article71871729.ece",
-     "headline": "Parliament adjourns after one of its shortest winter sessions",
-     "summary": "Lok Sabha passes seven Bills and Rajya Sabha eight; Rijiju says Congress on ‘anarchy’ path; Gogoi asks why key issues were ignored",
-     "published_ts": 1798650254
+     "url": "https://www.thehindu.com/opinion/cartoon/the-hindu-2026-yearender-most-viewed-cartoons-politics-satire-roundup-summary-vande-bharat-neet-leak-narendra-modi-donald-trump/article71852566.ece",
+     "headline": "Looking back 2026: The Hindu’s most-viewed cartoons",
+     "summary": "From political flashpoints to public anxieties, The Hindu’s most-viewed cartoons of 2026 captured a turbulent year in nine telling frames.",
+     "published_ts": 1798659087
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/karnataka-told-to-ensure-flows-to-tn-as-per-tribunal-award-and-sc-order-till-january-19/article71873350.ece",
-     "headline": "Karnataka told to ensure flows to T.N. as per Tribunal award and SC order till January 19",
-     "summary": "CWRC directs all riparian States to improve water conservation, reservoir management, use releases for drinking, industrial, and environment flow needs only; Karnataka says it does not have enough for its own priority needs, claims T.N. has enough",
-     "published_ts": 1798650154
+     "url": "https://www.thehindu.com/news/national/karnataka/autorickshaw-driver-ends-life-in-bengaluru/article71873992.ece",
+     "headline": "Autorickshaw driver ends life in Bengaluru",
+     "summary": "The deceased, identified as Sadashiva, was a resident of Maruthi Nagar and originally belonged to an agricultural family from Yadgir.",
+     "published_ts": 1798658967
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/telangana/cm-offers-probe-by-sitting-high-court-judge-into-role-of-ktrs-and-his-family-in-oocyte-controversy/article71873913.ece",
-     "headline": "CM offers probe by sitting High Court judge into role of KTR’s and his family in oocyte controversy",
-     "summary": "",
-     "published_ts": 1798649481
+     "url": "https://www.thehindu.com/news/national/kerala/cpim-leader-madhusoodanan-arrested-over-controversial-speech-released-on-bail/article71873989.ece",
+     "headline": "CPI(M) leader Madhusoodanan arrested over controversial speech, released on bail",
+     "summary": "The case relates to a speech he delivered at a public meeting organised on November 25 to mark Koothuparamba Martyr’s Day",
+     "published_ts": 1798658716
     }
    ],
    "karnataka": [
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/karnataka-told-to-ensure-flows-to-tn-as-per-tribunal-award-and-sc-order-till-january-19/article71873350.ece",
-     "headline": "Karnataka told to ensure flows to T.N. as per Tribunal award and SC order till January 19",
-     "summary": "CWRC directs all riparian States to improve water conservation, reservoir management, use releases for drinking, industrial, and environment flow needs only; Karnataka says it does not have enough for its own priority needs, claims T.N. has enough",
-     "published_ts": 1798650154
+     "url": "https://www.thehindu.com/news/national/karnataka/centre-approves-drought-assistance-of-395783-crore-to-karnataka-but-deducts-sdrf-of-119555-crore/article71873937.ece",
+     "headline": "Centre approves drought assistance of ₹3,957.83 crore to Karnataka, but deducts SDRF of ₹1,195.55 crore",
+     "summary": "Deducation of SDRF from central drought assistance angers state government as DCM Parameshwara terms it as financial injustice and betrayal of spirit of cooperative federalism, while seeking the reversal of deduction",
+     "published_ts": 1798659670
     },
     {
      "source": "The Hindu Bengaluru",
@@ -210,10 +210,10 @@
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/karnataka/after-prolonged-trial-poet-varavara-rao-acquitted-in-2005-pavagada-maoist-attack-case/article71873689.ece",
-     "headline": "After prolonged trial, poet Varavara Rao acquitted in 2005 Pavagada Maoist attack case",
-     "summary": "The case originated in February 2005 following the killing of Maoist leader Saket Rajan in a police encounter in Chikkamagaluru district on February 6",
-     "published_ts": 1798648928
+     "url": "https://www.thehindu.com/news/national/karnataka/autorickshaw-driver-ends-life-in-bengaluru/article71873992.ece",
+     "headline": "Autorickshaw driver ends life in Bengaluru",
+     "summary": "The deceased, identified as Sadashiva, was a resident of Maruthi Nagar and originally belonged to an agricultural family from Yadgir.",
+     "published_ts": 1798658967
     },
     {
      "source": "The Hindu Bengaluru",
@@ -224,10 +224,10 @@
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/karnataka/over-100-women-join-night-walk-in-bengalurus-yelahankato-assess-footpaths/article71873512.ece",
-     "headline": "Over 100 women join night walk in Bengaluru’s Yelahanka to assess footpaths",
-     "summary": "The walk was held between 7.30 p.m. and 9.30 p.m. Women from different parts of Bengaluru participated, checking the condition of the footpaths, cleanliness and lighting along the stretch.",
-     "published_ts": 1798645980
+     "url": "https://www.thehindu.com/news/national/karnataka/biffes-from-jan-28-feb-5-films-to-be-screened-at-venues-in-all-five-gba-corporations/article71873987.ece",
+     "headline": "BIFFes from Jan 28 - Feb 5; films to be screened at venues in all five GBA corporations",
+     "summary": "",
+     "published_ts": 1798658666
     },
     {
      "source": "The Hindu Bengaluru",
@@ -238,10 +238,10 @@
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/karnataka/woman-falls-into-gorge-at-nandi-hills-after-crossing-safety-grill-to-take-selfie/article71872843.ece",
-     "headline": "Woman falls into gorge at Nandi Hills after crossing safety grill to take selfie",
-     "summary": "",
-     "published_ts": 1798645909
+     "url": "https://www.thehindu.com/news/national/karnataka/karnataka-power-corporation-limited-partners-with-jsw-to-establish-1600-mw-thermal-power-plant-in-chhattisgarhs-godhna/article71873090.ece",
+     "headline": "Karnataka Power Corporation Limited partners with JSW to establish 1,600 MW thermal power plant in Chhattisgarh’s Godhna",
+     "summary": "The ₹19,200-crore project envisages the establishment of two thermal power generation units of 800 MW each, using supercritical technology, across Godhna, Salkhan and Kukda villages in Janjgir-Champa district of Chhattisgarh.",
+     "published_ts": 1798658641
     },
     {
      "source": "The Hindu Bengaluru",
@@ -252,89 +252,89 @@
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/karnataka/jakanachari-commemoration-day-in-bagalkot-tomorrow/article71873273.ece",
-     "headline": "Jakanachari commemoration day in Bagalkot tomorrow",
-     "summary": "",
-     "published_ts": 1798645610
+     "url": "https://www.thehindu.com/news/national/karnataka/quarry-and-crusher-plant-owners-meet-with-karnataka-chief-minister-remains-inconclusive-strike-to-continue/article71873917.ece",
+     "headline": "Quarry and crusher plant owners’ meet with Karnataka Chief Minister remains inconclusive, strike to continue",
+     "summary": "The three associations that have been on a strike for two weeks now announced that they will continue the strike till their demands are met.",
+     "published_ts": 1798658215
     },
     {
      "source": "The Hindu Bengaluru",
-     "url": "https://www.thehindu.com/news/cities/bangalore/no-compromise-on-road-quality-greater-bengaluru-development-minister-krishna-byre-gowda-warns-civic-officials/article71869361.ece",
-     "headline": "No compromise on road quality: Greater Bengaluru Development Minister Krishna Byre Gowda warns civic officials",
-     "summary": "He directed officials to ensure that the highest quality of bitumen is used for asphalting and the prescribed bitumen content is maintained in all road works.",
-     "published_ts": 1798556876
+     "url": "https://www.thehindu.com/news/national/karnataka/congress-sets-up-coordination-panel-in-karnataka-for-healthy-government-party-relations/article71869818.ece",
+     "headline": "Congress sets up coordination panel in Karnataka for healthy government-party relations",
+     "summary": "Panel to discuss policies, recommend political appointments and monitor manifesto implementation",
+     "published_ts": 1798561989
     }
    ],
    "international": [
     {
      "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-     "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-     "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-     "published_ts": 1798652788
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "headline": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+     "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+     "published_ts": 1798664607
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
-     "headline": "Record crises, eroding rules: Is the world becoming more unstable?",
-     "summary": "After a year of record-breaking humanitarian crises, experts talk peace, politics and the laws of war.",
-     "published_ts": 1798650000
+     "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+     "headline": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+     "summary": "The Democrat's appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
+     "published_ts": 1798664570
+    },
+    {
+     "source": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+     "headline": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+     "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+     "published_ts": 1798658266
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+     "headline": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+     "summary": "Trump seems to have thrown his weight behind Beijing on the issue.",
+     "published_ts": 1798664410
     },
     {
      "source": "BBC News",
      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-     "headline": "Analysis: Rubio and Vance navigate 2028 tightrope after Cuba attack",
+     "headline": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-     "published_ts": 1798652151
+     "published_ts": 1798656564
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
-     "headline": "Cuban president says US claims of drone threat ‘completely ridiculous’",
-     "summary": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
-     "published_ts": 1798649875
+     "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+     "headline": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+     "summary": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
+     "published_ts": 1798664139
     },
     {
      "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-     "headline": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-     "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-     "published_ts": 1798651458
+     "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+     "headline": "Ukrainians hope for respite ahead of new year ceasefire",
+     "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
+     "published_ts": 1798655627
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
-     "headline": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
-     "summary": "Switzerland has a long history of acting as a diplomatic intermediary between Washington ‌and Havana ​under a mandate.",
-     "published_ts": 1798649497
+     "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
+     "headline": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+     "summary": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
+     "published_ts": 1798663300
     },
     {
      "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss",
-     "headline": "Car leaves path of destruction in Colorado craft store crash",
-     "summary": "Local police released footage showing the vehicle inside the damaged store.",
-     "published_ts": 1798651344
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+     "headline": "California reels from another winter storm as New Year's parade faces uncertainty",
+     "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+     "published_ts": 1798654162
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
-     "headline": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
-     "summary": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
-     "published_ts": 1798647807
-    },
-    {
-     "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-     "headline": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-     "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-     "published_ts": 1798650281
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
-     "headline": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-     "summary": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
-     "published_ts": 1798646192
+     "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+     "headline": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+     "summary": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+     "published_ts": 1798663236
     }
    ],
    "business": [
@@ -415,14 +415,14 @@
      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
      "headline": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-     "published_ts": 1798650281
+     "published_ts": 1798653726
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/sci-tech/technology/chinas-push-to-bring-robots-into-everyday-life/article71873825.ece",
-     "headline": "China’s push to bring robots into everyday life",
-     "summary": "From a massive retail ‘Robot Mall’ in E-Town to driverless vehicles navigating city traffic, Beijing is building an ecosystem that bridges the gap between laboratory prototypes and everyday consumer life and takes automation from closed track testing to city streets",
-     "published_ts": 1798650001
+     "url": "https://www.thehindu.com/sci-tech/technology/snap-to-pay-us-states-350-million-strengthen-teen-safety-measures-on-snapchat/article71874069.ece",
+     "headline": "Snap to pay U.S. States $350 million, strengthen teen safety measures on Snapchat",
+     "summary": "The agreement resolves claims that the company designed the app to lure young people using “abusive” practices and misled the public about dangers of the platform",
+     "published_ts": 1798655294
     },
     {
      "source": "BBC News",
@@ -433,10 +433,10 @@
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/sci-tech/technology/jio-financial-services-reports-cyber-incident-at-payments-bank-unit/article71871925.ece",
-     "headline": "Jio Financial Services reports cyber incident at payments bank unit",
-     "summary": "The incident was identified on December ‌19 and the affected system ‌was ⁠shut down within ⁠32 minutes, Jio Financial Services said",
-     "published_ts": 1798623517
+     "url": "https://www.thehindu.com/sci-tech/technology/chinas-push-to-bring-robots-into-everyday-life/article71873825.ece",
+     "headline": "China’s push to bring robots into everyday life",
+     "summary": "From a massive retail ‘Robot Mall’ in E-Town to driverless vehicles navigating city traffic, Beijing is building an ecosystem that bridges the gap between laboratory prototypes and everyday consumer life and takes automation from closed track testing to city streets",
+     "published_ts": 1798650001
     },
     {
      "source": "BBC News",
@@ -447,10 +447,10 @@
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/sci-tech/technology/google-says-hacker-accessed-code-from-two-ai-models/article71871462.ece",
-     "headline": "Google says hacker accessed code from two AI models",
-     "summary": "Google did not address whether the underlying model weights were copied",
-     "published_ts": 1798610045
+     "url": "https://www.thehindu.com/sci-tech/technology/jio-financial-services-reports-cyber-incident-at-payments-bank-unit/article71871925.ece",
+     "headline": "Jio Financial Services reports cyber incident at payments bank unit",
+     "summary": "The incident was identified on December ‌19 and the affected system ‌was ⁠shut down within ⁠32 minutes, Jio Financial Services said",
+     "published_ts": 1798623517
     },
     {
      "source": "BBC News",
@@ -458,6 +458,13 @@
      "headline": "Tech Life",
      "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
      "published_ts": 1798576200
+    },
+    {
+     "source": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/technology/google-says-hacker-accessed-code-from-two-ai-models/article71871462.ece",
+     "headline": "Google says hacker accessed code from two AI models",
+     "summary": "Google did not address whether the underlying model weights were copied",
+     "published_ts": 1798610045
     },
     {
      "source": "The Hindu",
@@ -472,16 +479,51 @@
      "headline": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centres",
      "summary": "The biggest scare came in July, when some 700 AI agents designed by OpenAI bypassed safeguards and broke into open-source ‌AI platform Hugging Face",
      "published_ts": 1798605032
-    },
-    {
-     "source": "The Hindu",
-     "url": "https://www.thehindu.com/sci-tech/technology/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/article71871183.ece",
-     "headline": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-     "summary": "For years, Nvidia’s dominance of AI computing gave it extraordinary power over customers, many of whom feared damaging their access to its chips by dealing with rivals",
-     "published_ts": 1798603541
     }
    ],
    "sports": [
+    {
+     "source": "The Hindu",
+     "url": "https://www.thehindu.com/sport/cricket/south-africa-crush-india-by-7-wickets-to-take-womens-t20i-series-2-1/article71874115.ece",
+     "headline": "South Africa crush India by 7 wickets to take women’s T20I series 2-1",
+     "summary": "After restricting India to an under-par 134 for 7, with Tumi Sekhukhune claiming 4/20 on a surface offering variable bounce, the hosts showed far greater intent with the bat",
+     "published_ts": 1798659668
+    },
+    {
+     "source": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
+     "headline": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
+     "summary": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso has turned to?",
+     "published_ts": 1798661281
+    },
+    {
+     "source": "The Hindu",
+     "url": "https://www.thehindu.com/sport/when-federations-comply-with-the-act-most-of-the-problems-will-be-resolved-nsb-chairman-chaturvedi/article71874152.ece",
+     "headline": "When federations comply with the Act, most of the problems will be resolved: NSB chairman Chaturvedi",
+     "summary": "",
+     "published_ts": 1798659223
+    },
+    {
+     "source": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
+     "headline": "Loughnane breaks McCoy's record for most winners in a year",
+     "summary": "Jockey Billy Loughnane sets a new record for the number of winners in a calendar year in Great Britian by reaching 307 to beat AP McCoy's record of 306.",
+     "published_ts": 1798659019
+    },
+    {
+     "source": "The Hindu",
+     "url": "https://www.thehindu.com/sport/cricket/zimbabwe-captain-raza-excited-about-landmark-india-tour/article71874009.ece",
+     "headline": "Zimbabwe captain Raza excited about landmark India tour",
+     "summary": "The series begins at the Eden Gardens in Kolkata on January 3. The remaining two matches will be held in Hyderabad (January 6) and Mumbai (January 9)",
+     "published_ts": 1798652398
+    },
+    {
+     "source": "BBC Sport",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo?at_medium=RSS&at_campaign=rss",
+     "headline": "Man Utd to battle Bayern for Matanovic - Thursday's gossip",
+     "summary": "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool.",
+     "published_ts": 1798657868
+    },
     {
      "source": "The Hindu",
      "url": "https://www.thehindu.com/sport/races/mysuru-races-for-wednesday-cancelled/article71873349.ece",
@@ -491,10 +533,10 @@
     },
     {
      "source": "BBC Sport",
-     "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
-     "headline": "Loughnane passes McCoy's single-code mark for year",
-     "summary": "Tipperary-born jockey Billy Loughnane has beaten AP McCoy's 24-year record for single-code winners in a calendar year in Great Britain.",
-     "published_ts": 1798652621
+     "url": "https://www.bbc.co.uk/sport/rugby-league/articles/c893347r6pyxo?at_medium=RSS&at_campaign=rss",
+     "headline": "Warrington head coach Burgess signs brother Tom",
+     "summary": "Warrington Wolves sign prop Tom Burgess on a one-year deal that will see him be coached by older brother Sam.",
+     "published_ts": 1798655261
     },
     {
      "source": "The Hindu",
@@ -505,52 +547,10 @@
     },
     {
      "source": "BBC Sport",
-     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cxr55d4j9vnno?at_medium=RSS&at_campaign=rss",
-     "headline": "I expected more from Scarlets squad - boss Davies",
-     "summary": "Scarlets boss Nigel Davies confident that the struggling west Wales region can turn around their fortunes in the United Rugby Championship (URC).",
-     "published_ts": 1798651370
-    },
-    {
-     "source": "The Hindu",
-     "url": "https://www.thehindu.com/sport/cricket/priyansh-arya-interview-vijay-hazare-trophy-2026-adapting-to-changing-demands-of-cricket/article71872905.ece",
-     "headline": "Vijay Hazare Trophy: We have to adapt to the changing demands of the game, says Priyansh Arya",
-     "summary": "The Delhi opener has done well in 2026, whether it be the Indian Premier League or the domestic competitions; the southpaw says he always tries to play according to the situation",
-     "published_ts": 1798636108
-    },
-    {
-     "source": "BBC Sport",
      "url": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss",
      "headline": "Ruthless Anderson books spot in 11th quarter-final",
      "summary": "Two-time champion Gary Anderson books his place in an 11th PDC World Darts Championship quarter-final with a comfortable win over Daryl Gurney.",
      "published_ts": 1798650508
-    },
-    {
-     "source": "The Hindu",
-     "url": "https://www.thehindu.com/sport/cricket/inability-to-convert-key-moments-cost-delhi-dear-in-the-vijay-hazare-trophy/article71872797.ece",
-     "headline": "Inability to convert key moments cost Delhi dear in the Vijay Hazare Trophy",
-     "summary": "",
-     "published_ts": 1798634660
-    },
-    {
-     "source": "BBC Sport",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss",
-     "headline": "Bristol City appoint Oxford's Ramsey as head coach",
-     "summary": "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.",
-     "published_ts": 1798650058
-    },
-    {
-     "source": "The Hindu",
-     "url": "https://www.thehindu.com/sport/cricket/jasprit-bumrah-expected-to-play-at-least-first-three-tests-of-bgt/article71872657.ece",
-     "headline": "Jasprit Bumrah expected to play at least first three Tests of BGT",
-     "summary": "Considering how invaluable he is to the team, the management including the selectors have carefully managed the 33-year-old's workload in the lead up to the five-Test series against Australia",
-     "published_ts": 1798634439
-    },
-    {
-     "source": "BBC Sport",
-     "url": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
-     "headline": "'We'll see if I come back' - Smith's uncertain future",
-     "summary": "Former Australia captain Steve Smith says \"we'll see if I come back\" to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to seal a series victory.",
-     "published_ts": 1798643788
     }
    ],
    "entertainment": [
@@ -563,10 +563,10 @@
     },
     {
      "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-     "headline": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-     "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-     "published_ts": 1798651458
+     "url": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
+     "headline": "'Giant of Northern Soul' Russ Winstanley dies",
+     "summary": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.",
+     "published_ts": 1798659581
     },
     {
      "source": "The Hindu",
@@ -577,10 +577,10 @@
     },
     {
      "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-     "headline": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-     "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-     "published_ts": 1798648051
+     "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+     "headline": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+     "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+     "published_ts": 1798653001
     },
     {
      "source": "The Hindu",
@@ -591,10 +591,10 @@
     },
     {
      "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
-     "headline": "'Giant of Northern Soul' Russ Winstanley dies",
-     "summary": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.",
-     "published_ts": 1798648042
+     "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+     "headline": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+     "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+     "published_ts": 1798648051
     },
     {
      "source": "The Hindu",
@@ -857,13 +857,6 @@
      "headline": "ಮಕ್ಕಳಿಗೆ ಗಾಳ ಹಾಕಿ ಚಿತ್ರೀಕರಣ: ದಂಪತಿ ಬಳಿ 500 ಜಿಬಿ ಅಶ್ಲೀಲ ವಿಡಿಯೋ, ಫೋಟೋಗಳು ಪತ್ತೆ",
      "summary": "ಮಕ್ಕಳಿಗೆ ಆಮಿಷವೊಡ್ಡಿ ಲೈಂಗಿಕವಾಗಿ ಶೋಷಿಸಿ, ಅಕ್ರಮವಾಗಿ ವಿಡಿಯೋ ಚಿತ್ರೀಕರಿಸಿ ಇಟ್ಟುಕೊಂಡಿದ್ದ ದಂಪತಿಯನ್ನು ಪೊಲೀಸರು ಲಾಕ್ ಮಾಡಿದ್ದು, ಈ ದಂಪತಿ ಮೊಬೈಲ್​​ನಲ್ಲಿ ಜೀಬಿಗಟ್ಟಲೇ ಮಕ್ಕಳ ಆಕ್ಷೇಪಾರ್ಹ ವಿಡಿಯೋಗಳು , ಸಾವಿರಾರು ಫೋಟೋಗಳು ಪತ್ತೆಯಾಗಿದ್ದು, ಪೊಲೀಸರೇ ಶಾಕ್ ಆಗಿದ್ದಾರೆ. ಹಾಗಾದ್ರೆ, ಯಾರು ಈ ದಂಪತಿ?",
      "published_ts": 1798553016
-    },
-    {
-     "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/world/why-did-sheikh-hasina-choose-petrapole-border-to-return-to-bangladesh-inside-political-strategy-1278520.html",
-     "headline": "ಶೇಖ್ ಹಸೀನಾ ಬಾಂಗ್ಲಾದೇಶಕ್ಕೆ ಮರಳಲು ಪೆಟ್ರಾಪೋಲ್ ಗಡಿಯನ್ನೇ ಆಯ್ಕೆ ಮಾಡಿದ್ದೇಕೆ ಗೊತ್ತಾ?",
-     "summary": "ಬಾಂಗ್ಲಾದೇಶಕ್ಕೆ ಮರಳಲು ಮಾಜಿ ಪ್ರಧಾನಿ ಶೇಖ್ ಹಸೀನಾ ಪೆಟ್ರಾಪೋಲ್ ಗಡಿಯನ್ನೇ ಆಯ್ಕೆ ಮಾಡಿಕೊಂಡಿದ್ದೇಕೆ? ಪಾಸ್‌ಪೋರ್ಟ್ ಸಮಸ್ಯೆ, ರಸ್ತೆ ಮಾರ್ಗದ ಪ್ರಯಾಣ, ಅವಾಮಿ ಲೀಗ್ ಕಾರ್ಯಕರ್ತರ ಬೆಂಬಲ ಹಾಗೂ ರಾಜಕೀಯ ಲೆಕ್ಕಾಚಾರದ ಹಿಂದಿನ ಕಾರಣಗಳೇನು? ಗಡಿ ಪ್ರವೇಶದ ಮೂಲಕ ತಾಯ್ನಾಡಿಗೆ ಮರಳಲು ಹಸೀನಾ ರೂಪಿಸಿದ್ದ ಯೋಜನೆಯ ಸಂಪೂರ್ಣ ವಿವರ ಇಲ್ಲಿದೆ.",
-     "published_ts": 1798531674
     }
    ],
    "business": [
@@ -1113,14 +1106,14 @@
      "url": "https://www.bbc.co.uk/hindi/live/ck4gg0921nv5t?at_medium=RSS&at_campaign=rss",
      "headline": "टीजीटी-पीजीटी प्रदर्शन: राहुल गांधी बोले- 'जब भी ज़रूरत हो, मुझे बुला लेना'",
      "summary": "प्रयागराज में टीजीटी-पीजीटी अभ्यर्थियों के जारी प्रदर्शन को लोकसभा में विपक्ष के नेता राहुल गांधी ने बयान दिया है. उन्होंने कहा है कि वह स्टूडेंट्स के आंदोलन में शामिल होने के लिए तैयार हैं.",
-     "published_ts": 1798652845
+     "published_ts": 1798667786
     },
     {
      "source": "Aaj Tak",
-     "url": "https://www.aajtak.in/business/utility/photo/cloths-other-branded-items-available-at-cheap-price-in-4-old-markets-of-delhi-tutc-2734630-2026-12-30?utm_source=rssfeed",
-     "headline": "दिल्ली के सबसे सस्ते बाजार, कम दाम में ब्रांडेड कपड़े-सामान",
-     "summary": "Delhi Cheapest Market: दिल्ली में सस्ते बाजारों की कमी नहीं है, लेकिन कुछ खास मार्केट ऐसे हैं, जो दशकों से लोगों को ब्रांडेड कपड़े और अन्य सामान कम दाम पर खरीदने का मौका देते हैं. सर्दियों में तो इन बाजारों में खासी भीड़ उमड़ती है.",
-     "published_ts": 1798652411
+     "url": "https://www.aajtak.in/india/news/story/new-delimitation-commission-2026-formed-justice-satish-chandra-sharma-chairman-ntc-drmt-rptc-2735253-2026-12-31?utm_source=rssfeed",
+     "headline": "नए परिसीमन आयोग का गठन, जस्टिस सतीश चंद्र शर्मा बने अध्यक्ष",
+     "summary": "केंद्र सरकार ने नए परिसीमन आयोग का गठन कर दिया है. इसकी अध्यक्षता सुप्रीम कोर्ट के पूर्व न्यायाधीश जस्टिस सतीश चंद्र शर्मा करेंगे. आयोग का कार्यकाल दो साल का होगा और इसका मुख्य उद्देश्य जनसंख्या के आधार पर लोकसभा और विधानसभा क्षेत्रों की सीमाएं तय करना होगा.",
+     "published_ts": 1798666717
     },
     {
      "source": "BBC Hindi",
@@ -1131,10 +1124,10 @@
     },
     {
      "source": "Aaj Tak",
-     "url": "https://www.aajtak.in/religion/news/story/31-december-2026-horoscope-unlucky-zodiac-signs-caution-saal-ke-aakhiri-din-4-rashi-rahe-alert-tviss-dskc-2735207-2026-12-30?utm_source=rssfeed",
-     "headline": "साल विदा होते-होते 4 राशियों को दे सकता है झटका, रहें बेहद सतर्क!",
-     "summary": "Unlucky Zodiac Signs: 31 दिसंबर 2026 का दिन मेष, मिथुन, तुला और कुंभ राशि वालों के लिए थोड़ा चुनौतीपूर्ण रह सकता है. साल के आखिरी दिन इन राशियों को पैसों के लेन-देन, निवेश और रिश्तों के मामलों में खास सावधानी बरतनी होगी.",
-     "published_ts": 1798651855
+     "url": "https://www.aajtak.in/world/story/somalia-maritime-piracy-fishing-vessel-hijacked-puntland-indian-ocean-ntc-drmt-dskc-2735252-2026-12-31?utm_source=rssfeed",
+     "headline": "लौट आया सोमाली लुटेरों का खौफ, मछली पकड़ने वाला जहाज हाइजैक",
+     "summary": "सोमालिया के उत्तर-पूर्वी तट के पास आठ समुद्री लुटेरों ने एक मछली पकड़ने वाले जहाज को अगवा कर लिया है. लुटेरे इस जहाज को हाइजैक करके हिंद महासागर की ओर ले गए हैं. अभी तक जहाज के चालक दल की स्थिति और देश का पता नहीं चल पाया है.",
+     "published_ts": 1798665755
     },
     {
      "source": "BBC Hindi",
@@ -1145,10 +1138,10 @@
     },
     {
      "source": "Aaj Tak",
-     "url": "https://www.aajtak.in/lifestyle/news/story/how-to-make-rajasthani-dal-bati-on-new-year-eve-bina-chulha-rajasthani-style-dal-bati-churma-gas-pe-kaise-banayen-tvisp-dskc-2734916-2026-12-30?utm_source=rssfeed",
-     "headline": "बिना चूल्हा गैस पर बनाएं राजस्थानी दाल-बाटी, न्यू ईयर ईव बनेगी खास",
-     "summary": "अगर आप भी नए साल के मौके पर छोले, राजमा और कचौड़ी-पकौड़ी जैसी वही पुरानी डिशेज बनाने का सोच रहे हैं तो रुक जाएं. यहां हम आपको राजस्थानी दाल बाटी चूरमा बनाने का तरीका बता रहे हैं और वो भी बिना चूल्हे के गैस पर.",
-     "published_ts": 1798651812
+     "url": "https://www.aajtak.in/india/maharashtra/story/pune-two-sibling-died-after-eating-cake-father-bought-from-hawker-ntc-drmt-dskc-2735251-2026-12-31?utm_source=rssfeed",
+     "headline": "केक खाने के बाद दो भाई-बहन की मौत, बाल-बाल बची तीसरी बच्ची",
+     "summary": "पुणे में दो मासूम बच्चों की केक खाने के बाद संदिग्ध मौत हो गई. बच्चों के पिता विजय एक फेरीवाले से केक लेकर आए थे जिसे खाने के बाद उनके एक बेटे और बेटी की जान चली गई. पुलिस ने अप्राकृतिक मौत का मामला दर्ज कर फेरीवाले की तलाश शुरू कर दी है.",
+     "published_ts": 1798664685
     },
     {
      "source": "BBC Hindi",
@@ -1159,10 +1152,10 @@
     },
     {
      "source": "Aaj Tak",
-     "url": "https://www.aajtak.in/india/news/story/uttarakhand-kashmir-avalanche-alert-orange-warning-in-districts-ntc-dhrj-rpti-2735206-2026-12-30?utm_source=rssfeed",
-     "headline": "उत्तराखंड से कश्मीर तक बर्फीले पहाड़ों पर एवलांच का खतरा, कई जिलों में अलर्ट",
-     "summary": "उत्तराखंड से जम्मू-कश्मीर तक ऊंचाई वाले पहाड़ी इलाकों में हिमस्खलन का खतरा है. उत्तराखंड के पांच जिलों में ऑरेंज अलर्ट जारी हुआ है, जबकि जम्मू-कश्मीर के छह जिलों में मध्यम खतरे की चेतावनी दी गई है.",
-     "published_ts": 1798651736
+     "url": "https://www.aajtak.in/uttar-pradesh/story/lucknow-road-accidents-2026-six-times-more-lethal-than-murders-deaths-ntc-drmt-dskc-2735250-2026-12-31?utm_source=rssfeed",
+     "headline": "लखनऊ की सड़कों पर मौत का कहर! 2026 में 1729 हादसे, 648 लोगों की मौत",
+     "summary": "2026 में लखनऊ में सड़क हादसों ने हत्या की तुलना में छह गुना ज्यादा जानें लीं. इस साल 1729 सड़क हादसे हुए जिनमें 648 लोगों की मौत हुई और 1420 लोग घायल हुए. हालांकि अपराध दर में गिरावट आई है और हत्या, दुष्कर्म और वाहन चोरी के मामले कम हुए हैं.",
+     "published_ts": 1798662857
     },
     {
      "source": "BBC Hindi",
@@ -1173,10 +1166,10 @@
     },
     {
      "source": "Aaj Tak",
-     "url": "https://www.aajtak.in/madhya-pradesh/story/damoh-trader-son-agam-jain-kidnapping-murder-mohan-yadav-strict-action-lcln-dskc-2735205-2026-12-30?utm_source=rssfeed",
-     "headline": "अगम जैन हत्याकांड पर CM मोहन यादव का बयान, बोले- दोषियों को नहीं बख्शेंगे",
-     "summary": "दमोह के कारोबारी के बेटे अगम जैन का जबलपुर में अपहरण के बाद हत्या कर दी गई. परिवार से 2 करोड़ की फिरौती मांगी गई थी. CM मोहन यादव ने कड़ी कार्रवाई का भरोसा दिया.",
-     "published_ts": 1798651602
+     "url": "https://www.aajtak.in/india/maharashtra/story/ncp-sp-rohit-pawar-new-political-platform-shirdi-youth-gen-z-ntc-drmt-rptc-2735249-2026-12-31?utm_source=rssfeed",
+     "headline": "रोहित पवार का नया दांव! शिरडी में नई सियासी दिशा तय करने की तैयारी",
+     "summary": "NCP (SP) के रोहित पवार एक स्वतंत्र राजनीतिक मंच बनाने की तैयारी में हैं. वो नाराज नेताओं, प्रगतिशील विचारकों और युवाओं को एक साथ लाने की रणनीति बना रहे हैं. पवार ने 2-3 जनवरी 2027 को शिरडी में दो दिवसीय बैठक बुलाई है जिसमें हजारों नेता शामिल होंगे.",
+     "published_ts": 1798660824
     }
    ],
    "india": [
@@ -1185,14 +1178,14 @@
      "url": "https://www.bbc.co.uk/hindi/live/ck4gg0921nv5t?at_medium=RSS&at_campaign=rss",
      "headline": "टीजीटी-पीजीटी प्रदर्शन: राहुल गांधी बोले- 'जब भी ज़रूरत हो, मुझे बुला लेना'",
      "summary": "प्रयागराज में टीजीटी-पीजीटी अभ्यर्थियों के जारी प्रदर्शन को लोकसभा में विपक्ष के नेता राहुल गांधी ने बयान दिया है. उन्होंने कहा है कि वह स्टूडेंट्स के आंदोलन में शामिल होने के लिए तैयार हैं.",
-     "published_ts": 1798652846
+     "published_ts": 1798667786
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/india-news/kerala-government-taken-action-against-employee-bribery-controversy-orders-123-appointments-cancelled-2026-12-30",
-     "headline": "केरलम सरकार का बड़ा फैसला: रिश्वत विवाद से जुड़े कर्मचारी पर गिरी गाज, 123 नियुक्तियों का आदेश किया रद्द",
-     "summary": "",
-     "published_ts": 1798615247
+     "url": "https://www.amarujala.com/india-news/bloody-clash-among-inmates-madurai-prison-stone-pelting-spark-chaos-security-personnel-forced-to-open-fire-2026-12-31",
+     "headline": "मदुरै जेल में कैदियों का खूनी खेल: पत्थरबाजी और आगजनी से मचा हड़कंप; सुरक्षा कर्मियों को चलानी पड़ी गोलियां",
+     "summary": "मदुरै जेल में कैदियों का खूनी खेल: पत्थरबाजी और आगजनी से मचा हड़कंप; सुरक्षा कर्मियों को चलानी पड़ी गोलियां- Bloody clash among inmates Madurai prison Stone-pelting spark chaos security personnel forced to open fire",
+     "published_ts": 1798701103
     },
     {
      "source": "BBC Hindi",
@@ -1203,10 +1196,10 @@
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/india-news/sanjay-raut-slams-maharashtra-govt-over-sambhaji-maharaj-book-controversy-demands-fadnavis-shinde-apology-2026-12-30",
-     "headline": "महाराष्ट्र: संभाजी महाराज पर किताब में अपमानजनक टिप्पणी का आरोप, सीएम फडणवीस पर भड़के संजय राउत, क्या मांग की?",
-     "summary": "महाराष्ट्र: संभाजी महाराज पर किताब में अपमानजनक टिप्पणी का आरोप, सीएम फडणवीस पर भड़के संजय राउत, क्या मांग की? Sanjay Raut Slams Maharashtra Govt Over Sambhaji Maharaj Book Controversy, Demands Fadnavis, Shinde Apology",
-     "published_ts": 1798613455
+     "url": "https://www.amarujala.com/india-news/central-government-constituted-delimitation-commission-it-will-redraw-lok-sabha-and-assembly-constituencies-2026-12-31",
+     "headline": "परिसीमन आयोग का गठन: जस्टिस सतीश चंद्र शर्मा अध्यक्ष, 2 साल का होगा कार्यकाल; सीईसी समेत कौन-कौन होंगे सदस्य?",
+     "summary": "परिसीमन आयोग का गठन: जस्टिस सतीश चंद्र शर्मा होंगे प्रमुख, दो साल का होगा कार्यकाल- central government constituted Delimitation Commission it will redraw Lok Sabha and assembly constituencies",
+     "published_ts": 1798699079
     },
     {
      "source": "BBC Hindi",
@@ -1217,10 +1210,10 @@
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/india-news/andhra-pradesh-maoists-were-manufacturing-weapons-shells-and-rocket-launchers-in-the-forest-2026-12-30",
-     "headline": "आंध्र प्रदेश: माओवादी जंगल में तैयार कर रहे थे हथियार, गोले और रॉकेट लॉन्चर; पुलिस- सीआरपीएफ ने कैसे खोला राज?",
-     "summary": "आंध्र प्रदेश: माओवादी जंगल में तैयार कर रहे थे हथियार, गोले और रॉकेट लॉन्चर, पुलिस ने कैसे किया बड़ा खुलासा? Andhra Pradesh Maoists were manufacturing weapons, shells, and rocket launchers in the forest",
-     "published_ts": 1798612068
+     "url": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2026-12-31",
+     "headline": "पढ़ें 31 दिसंबर के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
+     "summary": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
+     "published_ts": 1798666247
     },
     {
      "source": "BBC Hindi",
@@ -1231,10 +1224,10 @@
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/india-news/lok-sabha-speaker-om-birla-warns-mps-against-disruptions-during-obituary-references-2026-12-30",
-     "headline": "स्पीकर बिरला नाराज: मंत्रियों को छोटे जवाब की नसीहत, लिखा दोहराने की अनुमति नहीं; सांसदों को मर्यादा का पाठ भी",
-     "summary": "स्पीकर बिरला नाराज: मंत्रियों को छोटे जवाब की नसीहत, लिखा दोहराने की अनुमति नहीं; सांसदों को मर्यादा का पाठ भी-Lok Sabha Speaker Om Birla Warns MPs Against Disruptions During Obituary References",
-     "published_ts": 1798610838
+     "url": "https://www.amarujala.com/india-news/maharashtra-news-updates-two-siblings-died-after-consuming-cake-in-pune-politics-crime-2026-12-31",
+     "headline": "महाराष्ट्र: केक खाने के बाद दो भाई-बहनों की मौत, सोने के चलते दूसरी बेटी की बची जान",
+     "summary": "महाराष्ट्र: केक खाने के बाद दो भाई-बहनों की मौत, सोने के चलते दूसरी बेटी की बची जान",
+     "published_ts": 1798662448
     },
     {
      "source": "BBC Hindi",
@@ -1245,10 +1238,10 @@
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/video/india-news/imd-weather-update-jammu-and-kashmir-intense-snowfall-news-2026-12-30",
-     "headline": "मौसम अपडेट: जम्मू में बिगड़ते हालात के बीच यूपी समेत इन राज्यों के लिए 2 जनवरी का अलर्ट",
-     "summary": "1 जनवरी से उत्तर भारत में कड़ाके की ठंड और घने कोहरे के साथ हो सकती है. पहाड़ों पर बारिश और बर्फबारी का दौर अभी थमने वाला नहीं है. वहीं दिल्ली-NCR समेत मैदानी इलाकों में ठंड और कोहरे का असर बढ़ने के आसार हैं.",
-     "published_ts": 1798610816
+     "url": "https://www.amarujala.com/video/india-news/akhilesh-has-offered-these-44-seats-to-the-congress-in-eight-of-these-including-rae-bareli-the-sp-candidate-w-2026-12-31",
+     "headline": "अखिलेश ने कांग्रेस को ऑफर कीं ये 44 सीटें, रायबरेली समेत आठ सीटों पर पंजा सिंबल पर लड़ेगा सपा प्रत्याशी",
+     "summary": "अखिलेश ने कांग्रेस को ऑफर कीं ये 44 सीटें, रायबरेली समेत आठ सीटों पर पंजा सिंबल पर लड़ेगा सपा प्रत्याशी",
+     "published_ts": 1798660140
     }
    ],
    "karnataka": [
@@ -1266,14 +1259,14 @@
      "url": "https://www.bbc.co.uk/hindi/live/ck4gg0921nv5t?at_medium=RSS&at_campaign=rss",
      "headline": "टीजीटी-पीजीटी प्रदर्शन: राहुल गांधी बोले- 'जब भी ज़रूरत हो, मुझे बुला लेना'",
      "summary": "प्रयागराज में टीजीटी-पीजीटी अभ्यर्थियों के जारी प्रदर्शन को लोकसभा में विपक्ष के नेता राहुल गांधी ने बयान दिया है. उन्होंने कहा है कि वह स्टूडेंट्स के आंदोलन में शामिल होने के लिए तैयार हैं.",
-     "published_ts": 1798652846
+     "published_ts": 1798667787
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/world/world-updates-of-30-dec-world-news-us-iran-crisis-russia-ukraine-war-us-china-world-news-in-hindi-2026-12-30",
-     "headline": "विश्व अपडेट: रूस का यूक्रेन पर हमला, कीव-ओडेसा में बिजली-पानी ठप; गाजा में मरने वालों की संख्या 75 हजार पहुंची",
-     "summary": "World Updates Of 30 Dec: World News, US-Iran Crisis, Russia Ukraine War, US, China; World News In Hindi - विश्व अपडेट: क्यूबा एयरस्पेस में उड़ान प्रतिबंधों में ढील; जनवरी में भारत आएंगे लक्जमबर्ग के ग्रैंड ड्यूक-डचेस",
-     "published_ts": 1798606711
+     "url": "https://www.amarujala.com/world/terror-of-pirates-fishing-vessel-targeted-in-somalia-british-agency-issued-an-alert-2026-12-31",
+     "headline": "सोमालिया: समुद्री डाकुओं का आतंक, मछली पकड़ने वाले जहाज को बनाया निशाना, ब्रिटिश एजेंसी किसे सतर्क किया?",
+     "summary": "सोमालिया: समुद्री डाकुओं का आतंक, मछली पकड़ने वाले जहाज को बनाया निशाना, ब्रिटिश एजेंसी किसे सतर्क किया?- Terror of pirates fishing vessel targeted in Somalia British agency issued an alert",
+     "published_ts": 1798666414
     },
     {
      "source": "BBC Hindi",
@@ -1284,10 +1277,10 @@
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/world/us-strike-cuba-trump-vs-prez-d-az-canel-unsc-china-india-and-others-react-on-crisis-fidel-castro-daughter-news-2026-12-30",
-     "headline": "क्यूबा संकट: फिदेल कास्रो की बेटी बोलीं- आजादी की आस जगी, चीन ने यूएन में जताई चिंता; किसने क्या कहा?",
-     "summary": "क्यूबा संकट: फिदेल कास्रो की बेटी बोलीं- आजादी की आस जगी, चीन ने यूएन में जताई चिंता; किसने क्या कहा?",
-     "published_ts": 1798605900
+     "url": "https://www.amarujala.com/world/world-news-updates-cholera-outbreak-kills-many-infects-over-700-in-northern-mozambique-2026-12-31",
+     "headline": "दुनिया की खबरें: अफ्रीकी देश मोजाम्बिक में हैजे का प्रकोप; 9 लोगों की मौत, 700 से ज्यादा संक्रमित",
+     "summary": "दुनिया की खबरें: अफ्रीकी देश मोजाम्बिक में हैजे का प्रकोप; 9 लोगों की मौत, 700 से ज्यादा संक्रमित",
+     "published_ts": 1798660473
     },
     {
      "source": "BBC Hindi",
@@ -1298,10 +1291,10 @@
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/world/pentagon-report-2026-china-s-military-expansion-taiwan-threat-and-arunachal-claims-raise-us-concerns-2026-12-30",
-     "headline": "पेंटागन रिपोर्ट: ताइवान पर कब्जे की तैयारी में चीन? अरुणाचल पर भी दावा, भारत-पाकिस्तान को लेकर कही ये बात",
-     "summary": "पेंटागन रिपोर्ट: ताइवान पर कब्जे की तैयारी में चीन? अरुणाचल पर भी दावा, भारत-पाकिस्तान को लेकर कही ये बात Pentagon Report 2026: China’s Military Expansion, Taiwan Threat and Arunachal Claims, Raise US Concerns",
-     "published_ts": 1798605164
+     "url": "https://www.amarujala.com/world/india-benefits-from-trump-modi-friendship-where-us-going-wrong-regarding-china-former-us-nsa-say-this-2026-12-30",
+     "headline": "ट्रंप-मोदी की दोस्ती से भारत को फायदा: चीन को लेकर कहां चूक कर रहा यूएस: पूर्व अमेरिकी एनएसए ऐसा क्यों बोले?",
+     "summary": "ट्रंप-मोदी की दोस्ती से भारत को फायदा: चीन को लेकर कहां चूक कर रहा यूएस: पूर्व अमेरिकी एनएसए ऐसा क्यों बोले?- India benefits from Trump Modi friendship Where US going wrong regarding China former US NSA say this",
+     "published_ts": 1798610464
     },
     {
      "source": "BBC Hindi",
@@ -1312,10 +1305,10 @@
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/world/us-treasury-secretary-claims-irgc-members-stranded-in-thailands-phuket-2026-12-30",
-     "headline": "थाईलैंड में फंसे ईरानी गार्ड और परिवार: ट्रंप प्रशासन ने कसा शिकंजा, अचानक थम गईं उड़ानें; कितने लोग फंसे?",
-     "summary": "थाईलैंड में फंसे ईरानी गार्ड और परिवार: ट्रंप प्रशासन ने कसा शिकंजा, अचानक थम गईं उड़ानें; कितने लोग फंसे?-US Treasury Secretary Claims IRGC Members Stranded in Thailands Phuket",
-     "published_ts": 1798601898
+     "url": "https://www.amarujala.com/world/world-updates-of-30-dec-world-news-us-iran-crisis-russia-ukraine-war-us-china-world-news-in-hindi-2026-12-30",
+     "headline": "विश्व अपडेट: रूस का यूक्रेन पर हमला, कीव-ओडेसा में बिजली-पानी ठप; गाजा में मरने वालों की संख्या 75 हजार पहुंची",
+     "summary": "World Updates Of 30 Dec: World News, US-Iran Crisis, Russia Ukraine War, US, China; World News In Hindi - विश्व अपडेट: क्यूबा एयरस्पेस में उड़ान प्रतिबंधों में ढील; जनवरी में भारत आएंगे लक्जमबर्ग के ग्रैंड ड्यूक-डचेस",
+     "published_ts": 1798606711
     },
     {
      "source": "BBC Hindi",
@@ -1326,10 +1319,10 @@
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/world/trump-says-russian-president-wants-to-end-ukraine-war-1404-prisoners-set-for-exchange-2026-12-30",
-     "headline": "ट्रंप-पुतिन की फोन पर हुई बात: क्या रूसी राष्ट्रपति युद्ध खत्म करना चाहते हैं? 1404 कैदियों की अदला-बदली कल",
-     "summary": "ट्रंप-पुतिन की फोन पर हुई बात: क्या रूसी राष्ट्रपति युद्ध खत्म करना चाहते हैं? 1404 कैदियों की अदला-बदली कल",
-     "published_ts": 1798600468
+     "url": "https://www.amarujala.com/world/us-strike-cuba-trump-vs-prez-d-az-canel-unsc-china-india-and-others-react-on-crisis-fidel-castro-daughter-news-2026-12-30",
+     "headline": "क्यूबा संकट: फिदेल कास्रो की बेटी बोलीं- आजादी की आस जगी, चीन ने यूएन में जताई चिंता; किसने क्या कहा?",
+     "summary": "क्यूबा संकट: फिदेल कास्रो की बेटी बोलीं- आजादी की आस जगी, चीन ने यूएन में जताई चिंता; किसने क्या कहा?",
+     "published_ts": 1798605900
     }
    ],
    "business": [
@@ -1482,7 +1475,7 @@
      "url": "https://www.bbc.co.uk/hindi/live/ck4gg0921nv5t?at_medium=RSS&at_campaign=rss",
      "headline": "टीजीटी-पीजीटी प्रदर्शन: राहुल गांधी बोले- 'जब भी ज़रूरत हो, मुझे बुला लेना'",
      "summary": "प्रयागराज में टीजीटी-पीजीटी अभ्यर्थियों के जारी प्रदर्शन को लोकसभा में विपक्ष के नेता राहुल गांधी ने बयान दिया है. उन्होंने कहा है कि वह स्टूडेंट्स के आंदोलन में शामिल होने के लिए तैयार हैं.",
-     "published_ts": 1798652847
+     "published_ts": 1798667787
     },
     {
      "source": "Amar Ujala",
