@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily News Digest</title>
+<style>
+  :root { --bg:#faf8f4; --card:#fff; --ink:#1d1d1f; --muted:#6b6b70; --accent:#c2410c; --line:#e7e2d9; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161513; --card:#201f1c; --ink:#f3f1ec; --muted:#a09d95; --accent:#fb923c; --line:#33312c; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:18px/1.6 system-ui,-apple-system,"Noto Sans Kannada","Noto Sans Devanagari",sans-serif; }
+  header, main { max-width:760px; margin:0 auto; padding:0 16px; }
+  header { padding-top:24px; }
+  h1 { margin:0; font-size:1.6rem; }
+  .date { color:var(--muted); font-size:.9rem; }
+  .langs { display:flex; gap:8px; margin:14px 0 6px; }
+  .langs button, .tabs button { border:1px solid var(--line); background:var(--card); color:var(--ink); padding:8px 14px; border-radius:999px; font-size:.95rem; cursor:pointer; }
+  .tabs { display:flex; gap:8px; overflow-x:auto; padding:8px 0 14px; scrollbar-width:none; }
+  .tabs button { white-space:nowrap; }
+  button.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .story { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin-bottom:14px; }
+  .story h2 { margin:0 0 6px; font-size:1.15rem; line-height:1.35; }
+  .story p { margin:0 0 10px; }
+  .more { border:none; background:none; color:var(--accent); font:inherit; font-weight:600; cursor:pointer; padding:0; }
+  .detail { margin-top:12px; padding-top:12px; border-top:1px dashed var(--line); white-space:pre-line; }
+  .meta { color:var(--muted); font-size:.8rem; margin-bottom:4px; }
+  .source-link { display:inline-block; margin-top:10px; font-size:.85rem; color:var(--accent); text-decoration:none; }
+  .empty { color:var(--muted); padding:30px 0; text-align:center; }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">Daily News Digest</h1>
+  <div class="date" id="date"></div>
+  <div class="langs" id="langs"></div>
+  <div class="tabs" id="tabs"></div>
+</header>
+<main id="list"></main>
+<script>
+const STATIC = false;
+const state = { lang: localStorage.getItem("lang") || "en", sector: "top", meta: null };
+const $ = id => document.getElementById(id);
+const LABELS = {
+  en: { title: "Daily News Digest", more: "Tell me more", less: "Show less", loading: "Loading…", read: "Read full article on", empty: "No stories yet. Run the daily update first.", failed: "Could not load details." },
+  kn: { title: "ದಿನದ ಸುದ್ದಿ ಸಾರಾಂಶ", more: "ಇನ್ನಷ್ಟು ಓದಿ", less: "ಕಡಿಮೆ ತೋರಿಸಿ", loading: "ಲೋಡ್ ಆಗುತ್ತಿದೆ…", read: "ಪೂರ್ಣ ಸುದ್ದಿ ಓದಿ:", empty: "ಇನ್ನೂ ಸುದ್ದಿಗಳಿಲ್ಲ.", failed: "ವಿವರ ಲೋಡ್ ಆಗಲಿಲ್ಲ." },
+  hi: { title: "आज की खबरें", more: "और जानें", less: "कम दिखाएं", loading: "लोड हो रहा है…", read: "पूरी खबर पढ़ें:", empty: "अभी कोई खबर नहीं है।", failed: "विवरण लोड नहीं हो सका।" },
+};
+const LOCALES = { en: "en-IN", kn: "kn-IN", hi: "hi-IN" };
+
+function el(tag, attrs = {}, text) {
+  const e = document.createElement(tag);
+  Object.entries(attrs).forEach(([k, v]) => e[k] = v);
+  if (text !== undefined) e.textContent = text;
+  return e;
+}
+
+function timeLabel(ts) {
+  return new Date(ts * 1000).toLocaleString(LOCALES[state.lang], { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
+}
+
+function renderControls() {
+  const L = LABELS[state.lang];
+  document.documentElement.lang = state.lang;
+  $("title").textContent = L.title;
+  $("langs").replaceChildren(...Object.entries(state.meta.languages).map(([code, name]) => {
+    const b = el("button", { className: code === state.lang ? "active" : "" }, name);
+    b.onclick = () => { state.lang = code; localStorage.setItem("lang", code); renderControls(); load(); };
+    return b;
+  }));
+  $("tabs").replaceChildren(...Object.entries(state.meta.sectors).map(([code, names]) => {
+    const b = el("button", { className: code === state.sector ? "active" : "" }, names[state.lang]);
+    b.onclick = () => { state.sector = code; renderControls(); load(); };
+    return b;
+  }));
+  $("date").textContent = state.meta.date
+    ? new Date(state.meta.date).toLocaleDateString(LOCALES[state.lang], { weekday: "long", day: "numeric", month: "long", year: "numeric" })
+    : "";
+}
+
+function storyCard(story) {
+  const L = LABELS[state.lang];
+  const card = el("article", { className: "story" });
+  const meta = el("div", { className: "meta" }, `${story.source} · ${timeLabel(story.published_ts)}`);
+  const more = el("button", { className: "more" }, L.more);
+  const slot = el("div");
+  let open = false;
+  more.onclick = async () => {
+    open = !open;
+    if (!open) { slot.replaceChildren(); more.textContent = L.more; return; }
+    more.textContent = L.less;
+    slot.replaceChildren(el("div", { className: "detail" }, L.loading));
+    try {
+      const res = await fetch(`/api/story/${story.id}/detail`);
+      if (!res.ok) throw new Error();
+      const data = await res.json();
+      slot.replaceChildren(el("div", { className: "detail" }, data.detail));
+    } catch { slot.replaceChildren(el("div", { className: "detail" }, L.failed)); }
+  };
+  const link = el("a", { className: "source-link", href: story.url, target: "_blank", rel: "noopener noreferrer" }, `${L.read} ${story.source} ↗`);
+  card.append(meta, el("h2", {}, story.headline));
+  if (story.summary) card.append(el("p", {}, story.summary));
+  if (!STATIC) card.append(more, slot);
+  card.append(link);
+  return card;
+}
+
+async function load() {
+  const data = STATIC
+    ? { stories: state.meta.stories[state.lang][state.sector] }
+    : await (await fetch(`/api/digest/${state.sector}?lang=${state.lang}`)).json();
+  $("list").replaceChildren(...(data.stories.length
+    ? data.stories.map(storyCard)
+    : [el("div", { className: "empty" }, LABELS[state.lang].empty)]));
+}
+
+(async () => {
+  state.meta = await (await fetch(STATIC ? "data.json" : "/api/meta", { cache: "no-cache" })).json();
+  renderControls();
+  load();
+})();
+</script>
+</body>
+</html>
