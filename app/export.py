@@ -2,6 +2,7 @@ import datetime as dt
 import json
 import socket
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 
 from .config import BASE_DIR, LANGUAGES, SECTORS
@@ -42,7 +43,7 @@ def run():
         sys.exit("Too many empty sections, not publishing")
 
     DOCS_DIR.mkdir(exist_ok=True)
-    payload = {"date": dt.date.today().isoformat(), "languages": LANGUAGES, "sectors": SECTORS, "stories": stories}
+    payload = {"date": dt.date.today().isoformat(), "updated": int(time.time()), "languages": LANGUAGES, "sectors": SECTORS, "stories": stories}
     data_file.write_text(json.dumps(payload, ensure_ascii=False, indent=1))
     page = (BASE_DIR / "static" / "index.html").read_text()
     if "const STATIC = false;" not in page:

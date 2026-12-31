@@ -30,7 +30,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 ## Public site (GitHub Pages)
 
-`.github/workflows/daily.yml` runs `python -m app.export` every morning (about 7am IST), commits `docs/` and republishes the page. The public page shows headlines, short summaries and source links only; "Tell me more" works in the local app.
+`.github/workflows/daily.yml` runs `python -m app.export` every hour, commits `docs/` and republishes the page. The public page shows headlines, short summaries and source links only; "Tell me more" works in the local app. **Refresh** loads the newest published news; **Fetch now** opens the job, where **Run workflow** fetches immediately.
 
 ## Sources
 

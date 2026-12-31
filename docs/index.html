@@ -15,6 +15,11 @@
   header { padding-top:24px; }
   h1 { margin:0; font-size:1.6rem; }
   .date { color:var(--muted); font-size:.9rem; }
+  .refresh { display:flex; flex-wrap:wrap; align-items:center; gap:6px 12px; margin-top:8px; color:var(--muted); font-size:.85rem; }
+  .refresh[hidden] { display:none; }
+  .refresh button { border:1px solid var(--line); background:var(--card); color:var(--ink); padding:6px 14px; border-radius:999px; font:inherit; cursor:pointer; }
+  .refresh button:disabled { opacity:.6; cursor:default; }
+  .refresh a { color:var(--accent); text-decoration:none; }
   .langs { display:flex; gap:8px; margin:14px 0 6px; }
   .langs button, .tabs button { border:1px solid var(--line); background:var(--card); color:var(--ink); padding:8px 14px; border-radius:999px; font-size:.95rem; cursor:pointer; }
   .tabs { display:flex; gap:8px; overflow-x:auto; padding:8px 0 14px; scrollbar-width:none; }
@@ -34,6 +39,11 @@
 <header>
   <h1 id="title">Daily News Digest</h1>
   <div class="date" id="date"></div>
+  <div class="refresh" id="refresh" hidden>
+    <button id="refreshBtn"></button>
+    <span id="updated" role="status"></span>
+    <a id="fetchNow" href="https://github.com/Amaditya270/news-digest/actions/workflows/daily.yml" target="_blank" rel="noopener noreferrer"></a>
+  </div>
   <div class="langs" id="langs"></div>
   <div class="tabs" id="tabs"></div>
 </header>
@@ -43,9 +53,9 @@ const STATIC = true;
 const state = { lang: localStorage.getItem("lang") || "en", sector: "top", meta: null };
 const $ = id => document.getElementById(id);
 const LABELS = {
-  en: { title: "Daily News Digest", more: "Tell me more", less: "Show less", loading: "Loading…", read: "Read full article on", empty: "No stories yet. Run the daily update first.", failed: "Could not load details." },
-  kn: { title: "ದಿನದ ಸುದ್ದಿ ಸಾರಾಂಶ", more: "ಇನ್ನಷ್ಟು ಓದಿ", less: "ಕಡಿಮೆ ತೋರಿಸಿ", loading: "ಲೋಡ್ ಆಗುತ್ತಿದೆ…", read: "ಪೂರ್ಣ ಸುದ್ದಿ ಓದಿ:", empty: "ಇನ್ನೂ ಸುದ್ದಿಗಳಿಲ್ಲ.", failed: "ವಿವರ ಲೋಡ್ ಆಗಲಿಲ್ಲ." },
-  hi: { title: "आज की खबरें", more: "और जानें", less: "कम दिखाएं", loading: "लोड हो रहा है…", read: "पूरी खबर पढ़ें:", empty: "अभी कोई खबर नहीं है।", failed: "विवरण लोड नहीं हो सका।" },
+  en: { title: "Daily News Digest", more: "Tell me more", less: "Show less", loading: "Loading…", read: "Read full article on", empty: "No stories yet. Run the daily update first.", failed: "Could not load details.", refresh: "Refresh", updated: "Last updated", latest: "Already the latest", offline: "Could not refresh", fetchNow: "Fetch now ↗" },
+  kn: { title: "ದಿನದ ಸುದ್ದಿ ಸಾರಾಂಶ", more: "ಇನ್ನಷ್ಟು ಓದಿ", less: "ಕಡಿಮೆ ತೋರಿಸಿ", loading: "ಲೋಡ್ ಆಗುತ್ತಿದೆ…", read: "ಪೂರ್ಣ ಸುದ್ದಿ ಓದಿ:", empty: "ಇನ್ನೂ ಸುದ್ದಿಗಳಿಲ್ಲ.", failed: "ವಿವರ ಲೋಡ್ ಆಗಲಿಲ್ಲ.", refresh: "ರಿಫ್ರೆಶ್", updated: "ಕೊನೆಯ ಅಪ್‌ಡೇಟ್", latest: "ಇದೇ ಇತ್ತೀಚಿನದು", offline: "ರಿಫ್ರೆಶ್ ಆಗಲಿಲ್ಲ", fetchNow: "ಈಗಲೇ ತನ್ನಿ ↗" },
+  hi: { title: "आज की खबरें", more: "और जानें", less: "कम दिखाएं", loading: "लोड हो रहा है…", read: "पूरी खबर पढ़ें:", empty: "अभी कोई खबर नहीं है।", failed: "विवरण लोड नहीं हो सका।", refresh: "रिफ्रेश", updated: "पिछला अपडेट", latest: "यही सबसे ताज़ा है", offline: "रिफ्रेश नहीं हो सका", fetchNow: "अभी लाएं ↗" },
 };
 const LOCALES = { en: "en-IN", kn: "kn-IN", hi: "hi-IN" };
 
@@ -60,8 +70,37 @@ function timeLabel(ts) {
   return new Date(ts * 1000).toLocaleString(LOCALES[state.lang], { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
 }
 
+function renderRefresh(note) {
+  const L = LABELS[state.lang];
+  $("refresh").hidden = !STATIC;
+  $("refreshBtn").textContent = L.refresh;
+  $("fetchNow").textContent = L.fetchNow;
+  const updated = state.meta.updated ? `${L.updated}: ${timeLabel(state.meta.updated)}` : "";
+  $("updated").textContent = [updated, note].filter(Boolean).join(" · ");
+}
+
+async function getMeta() {
+  const res = await fetch(STATIC ? `data.json?t=${Date.now()}` : "/api/meta", { cache: "no-store" });
+  if (!res.ok) throw new Error(res.status);
+  return res.json();
+}
+
+async function refresh() {
+  $("refreshBtn").disabled = true;
+  try {
+    const meta = await getMeta();
+    const changed = meta.updated !== state.meta.updated;
+    state.meta = meta;
+    renderControls();
+    if (changed) await load();
+    else renderRefresh(LABELS[state.lang].latest);
+  } catch { renderRefresh(LABELS[state.lang].offline); }
+  $("refreshBtn").disabled = false;
+}
+
 function renderControls() {
   const L = LABELS[state.lang];
+  renderRefresh();
   document.documentElement.lang = state.lang;
   $("title").textContent = L.title;
   $("langs").replaceChildren(...Object.entries(state.meta.languages).map(([code, name]) => {
@@ -116,7 +155,8 @@ async function load() {
 }
 
 (async () => {
-  state.meta = await (await fetch(STATIC ? "data.json" : "/api/meta", { cache: "no-cache" })).json();
+  state.meta = await getMeta();
+  $("refreshBtn").onclick = refresh;
   renderControls();
   load();
 })();
