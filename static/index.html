@@ -19,7 +19,13 @@
   .refresh[hidden] { display:none; }
   .refresh button { border:1px solid var(--line); background:var(--card); color:var(--ink); padding:6px 14px; border-radius:999px; font:inherit; cursor:pointer; }
   .refresh button:disabled { opacity:.6; cursor:default; }
-  .refresh a { color:var(--accent); text-decoration:none; }
+  .keybox { margin-top:10px; padding:14px 16px; border:1px solid var(--line); border-radius:14px; background:var(--card); font-size:.9rem; }
+  .keybox[hidden] { display:none; }
+  .keybox p { margin:0 0 10px; }
+  .keybox a { color:var(--accent); }
+  .keybox form { display:flex; flex-wrap:wrap; gap:8px; }
+  .keybox input { flex:1 1 200px; min-width:0; padding:8px 12px; border:1px solid var(--line); border-radius:10px; background:var(--bg); color:var(--ink); font-size:16px; }
+  .keybox button { border:1px solid var(--line); background:var(--card); color:var(--ink); padding:8px 14px; border-radius:999px; font:inherit; cursor:pointer; }
   .langs { display:flex; gap:8px; margin:14px 0 6px; }
   .langs button, .tabs button { border:1px solid var(--line); background:var(--card); color:var(--ink); padding:8px 14px; border-radius:999px; font-size:.95rem; cursor:pointer; }
   .tabs { display:flex; gap:8px; overflow-x:auto; padding:8px 0 14px; scrollbar-width:none; }
@@ -42,7 +48,16 @@
   <div class="refresh" id="refresh" hidden>
     <button id="refreshBtn"></button>
     <span id="updated" role="status"></span>
-    <a id="fetchNow" href="https://github.com/Amaditya270/news-digest/actions/workflows/daily.yml" target="_blank" rel="noopener noreferrer"></a>
+    <button id="fetchNow"></button>
+  </div>
+  <div class="keybox" id="keybox" hidden>
+    <p id="keyHelp"></p>
+    <p><a id="keyLink" target="_blank" rel="noopener noreferrer"></a></p>
+    <form id="keyForm">
+      <input id="keyInput" type="password" autocomplete="off" spellcheck="false" required>
+      <button id="keySave"></button>
+      <button id="keyCancel" type="button"></button>
+    </form>
   </div>
   <div class="langs" id="langs"></div>
   <div class="tabs" id="tabs"></div>
@@ -53,9 +68,9 @@ const STATIC = false;
 const state = { lang: localStorage.getItem("lang") || "en", sector: "top", meta: null };
 const $ = id => document.getElementById(id);
 const LABELS = {
-  en: { title: "Daily News Digest", more: "Tell me more", less: "Show less", loading: "Loading…", read: "Read full article on", empty: "No stories yet. Run the daily update first.", failed: "Could not load details.", refresh: "Refresh", updated: "Last updated", latest: "Already the latest", offline: "Could not refresh", fetchNow: "Fetch now ↗" },
-  kn: { title: "ದಿನದ ಸುದ್ದಿ ಸಾರಾಂಶ", more: "ಇನ್ನಷ್ಟು ಓದಿ", less: "ಕಡಿಮೆ ತೋರಿಸಿ", loading: "ಲೋಡ್ ಆಗುತ್ತಿದೆ…", read: "ಪೂರ್ಣ ಸುದ್ದಿ ಓದಿ:", empty: "ಇನ್ನೂ ಸುದ್ದಿಗಳಿಲ್ಲ.", failed: "ವಿವರ ಲೋಡ್ ಆಗಲಿಲ್ಲ.", refresh: "ರಿಫ್ರೆಶ್", updated: "ಕೊನೆಯ ಅಪ್‌ಡೇಟ್", latest: "ಇದೇ ಇತ್ತೀಚಿನದು", offline: "ರಿಫ್ರೆಶ್ ಆಗಲಿಲ್ಲ", fetchNow: "ಈಗಲೇ ತನ್ನಿ ↗" },
-  hi: { title: "आज की खबरें", more: "और जानें", less: "कम दिखाएं", loading: "लोड हो रहा है…", read: "पूरी खबर पढ़ें:", empty: "अभी कोई खबर नहीं है।", failed: "विवरण लोड नहीं हो सका।", refresh: "रिफ्रेश", updated: "पिछला अपडेट", latest: "यही सबसे ताज़ा है", offline: "रिफ्रेश नहीं हो सका", fetchNow: "अभी लाएं ↗" },
+  en: { title: "Daily News Digest", more: "Tell me more", less: "Show less", loading: "Loading…", read: "Read full article on", empty: "No stories yet. Run the daily update first.", failed: "Could not load details.", refresh: "Refresh", updated: "Last updated", latest: "Already the latest", offline: "Could not refresh", fetchNow: "Fetch now", fetching: "Fetching, about a minute…", fetched: "New news loaded", slow: "Still running, press Refresh in a few minutes", badKey: "GitHub rejected the key, paste a new one", noAccess: "The key cannot run jobs on news-digest, paste a new one", fetchFailed: "Could not start the fetch", keyHelp: "Site owner only. Paste a GitHub key that can run jobs on news-digest. It is saved only in this browser.", keyLink: "Create a key: choose only the news-digest repository, with Actions set to Read and write ↗", keyInput: "GitHub key", save: "Save and fetch", cancel: "Cancel" },
+  kn: { title: "ದಿನದ ಸುದ್ದಿ ಸಾರಾಂಶ", more: "ಇನ್ನಷ್ಟು ಓದಿ", less: "ಕಡಿಮೆ ತೋರಿಸಿ", loading: "ಲೋಡ್ ಆಗುತ್ತಿದೆ…", read: "ಪೂರ್ಣ ಸುದ್ದಿ ಓದಿ:", empty: "ಇನ್ನೂ ಸುದ್ದಿಗಳಿಲ್ಲ.", failed: "ವಿವರ ಲೋಡ್ ಆಗಲಿಲ್ಲ.", refresh: "ರಿಫ್ರೆಶ್", updated: "ಕೊನೆಯ ಅಪ್‌ಡೇಟ್", latest: "ಇದೇ ಇತ್ತೀಚಿನದು", offline: "ರಿಫ್ರೆಶ್ ಆಗಲಿಲ್ಲ", fetchNow: "ಈಗಲೇ ತನ್ನಿ", fetching: "ಸುದ್ದಿ ತರಲಾಗುತ್ತಿದೆ, ಸುಮಾರು ಒಂದು ನಿಮಿಷ…", fetched: "ಹೊಸ ಸುದ್ದಿ ಬಂದಿದೆ", slow: "ಇನ್ನೂ ನಡೆಯುತ್ತಿದೆ, ಕೆಲವು ನಿಮಿಷಗಳ ನಂತರ ರಿಫ್ರೆಶ್ ಒತ್ತಿ", badKey: "GitHub ಕೀ ತಿರಸ್ಕರಿಸಿದೆ, ಹೊಸ ಕೀ ಹಾಕಿ", noAccess: "ಈ ಕೀಗೆ news-digest ಅನುಮತಿ ಇಲ್ಲ, ಹೊಸ ಕೀ ಹಾಕಿ", fetchFailed: "ಸುದ್ದಿ ತರಲು ಆಗಲಿಲ್ಲ", keyHelp: "ಸೈಟ್ ಮಾಲೀಕರಿಗೆ ಮಾತ್ರ. news-digest ಗಾಗಿ GitHub ಕೀ ಹಾಕಿ. ಇದು ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಮಾತ್ರ ಉಳಿಯುತ್ತದೆ.", keyLink: "ಕೀ ರಚಿಸಿ: news-digest ಮಾತ್ರ ಆಯ್ಕೆ ಮಾಡಿ, Actions: Read and write ↗", keyInput: "GitHub ಕೀ", save: "ಉಳಿಸಿ ಮತ್ತು ತನ್ನಿ", cancel: "ರದ್ದು" },
+  hi: { title: "आज की खबरें", more: "और जानें", less: "कम दिखाएं", loading: "लोड हो रहा है…", read: "पूरी खबर पढ़ें:", empty: "अभी कोई खबर नहीं है।", failed: "विवरण लोड नहीं हो सका।", refresh: "रिफ्रेश", updated: "पिछला अपडेट", latest: "यही सबसे ताज़ा है", offline: "रिफ्रेश नहीं हो सका", fetchNow: "अभी लाएं", fetching: "खबरें लाई जा रही हैं, करीब एक मिनट…", fetched: "नई खबरें आ गईं", slow: "अभी चल रहा है, कुछ मिनट बाद रिफ्रेश दबाएं", badKey: "GitHub ने की अस्वीकार की, नई की डालें", noAccess: "इस की को news-digest की अनुमति नहीं है, नई की डालें", fetchFailed: "खबरें नहीं लाई जा सकीं", keyHelp: "केवल साइट मालिक के लिए। news-digest के लिए GitHub की डालें। यह सिर्फ इसी ब्राउज़र में सेव होती है।", keyLink: "की बनाएं: केवल news-digest चुनें, Actions: Read and write ↗", keyInput: "GitHub की", save: "सेव करें और लाएं", cancel: "रद्द करें" },
 };
 const LOCALES = { en: "en-IN", kn: "kn-IN", hi: "hi-IN" };
 
@@ -70,13 +85,71 @@ function timeLabel(ts) {
   return new Date(ts * 1000).toLocaleString(LOCALES[state.lang], { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
 }
 
-function renderRefresh(note) {
+const KEY_NAME = "newsDigestGithubKey";
+const KEY_URL = "https://github.com/settings/personal-access-tokens/new?name=news-digest&description=Fetch+now+button&target_name=Amaditya270&expires_in=365&actions=write";
+const DISPATCH_URL = "https://api.github.com/repos/Amaditya270/news-digest/actions/workflows/daily.yml/dispatches";
+const POLL_MS = 8000;
+const MAX_POLLS = 38;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+let note = "";
+
+function renderRefresh() {
   const L = LABELS[state.lang];
   $("refresh").hidden = !STATIC;
   $("refreshBtn").textContent = L.refresh;
   $("fetchNow").textContent = L.fetchNow;
+  $("keyHelp").textContent = L.keyHelp;
+  $("keyLink").textContent = L.keyLink;
+  $("keyLink").href = KEY_URL;
+  $("keyInput").placeholder = L.keyInput;
+  $("keyInput").setAttribute("aria-label", L.keyInput);
+  $("keySave").textContent = L.save;
+  $("keyCancel").textContent = L.cancel;
   const updated = state.meta.updated ? `${L.updated}: ${timeLabel(state.meta.updated)}` : "";
-  $("updated").textContent = [updated, note].filter(Boolean).join(" · ");
+  $("updated").textContent = [updated, note && L[note]].filter(Boolean).join(" · ");
+}
+
+function setNote(key) { note = key; renderRefresh(); }
+
+function setBusy(busy) { $("refreshBtn").disabled = $("fetchNow").disabled = busy; }
+
+function askForKey(reason) {
+  localStorage.removeItem(KEY_NAME);
+  setNote(reason);
+  $("keybox").hidden = false;
+  $("keyInput").focus();
+}
+
+async function applyIfNewer() {
+  const meta = await getMeta();
+  if (meta.updated === state.meta.updated) return false;
+  state.meta = meta;
+  renderControls();
+  await load();
+  return true;
+}
+
+async function fetchNow() {
+  const key = localStorage.getItem(KEY_NAME);
+  if (!key) return askForKey("");
+  setBusy(true);
+  setNote("fetching");
+  try {
+    const res = await fetch(DISPATCH_URL, {
+      method: "POST",
+      headers: { Accept: "application/vnd.github+json", Authorization: `Bearer ${key}` },
+      body: JSON.stringify({ ref: "main" }),
+    });
+    if (res.status === 401) return askForKey("badKey");
+    if (res.status === 403 || res.status === 404) return askForKey("noAccess");
+    if (!res.ok) return setNote("fetchFailed");
+    for (let i = 0; i < MAX_POLLS; i++) {
+      await sleep(POLL_MS);
+      if (await applyIfNewer().catch(() => false)) return setNote("fetched");
+    }
+    setNote("slow");
+  } catch { setNote("fetchFailed"); }
+  finally { setBusy(false); }
 }
 
 async function getMeta() {
@@ -86,16 +159,10 @@ async function getMeta() {
 }
 
 async function refresh() {
-  $("refreshBtn").disabled = true;
-  try {
-    const meta = await getMeta();
-    const changed = meta.updated !== state.meta.updated;
-    state.meta = meta;
-    renderControls();
-    if (changed) await load();
-    else renderRefresh(LABELS[state.lang].latest);
-  } catch { renderRefresh(LABELS[state.lang].offline); }
-  $("refreshBtn").disabled = false;
+  setBusy(true);
+  try { setNote(await applyIfNewer() ? "" : "latest"); }
+  catch { setNote("offline"); }
+  setBusy(false);
 }
 
 function renderControls() {
@@ -157,6 +224,17 @@ async function load() {
 (async () => {
   state.meta = await getMeta();
   $("refreshBtn").onclick = refresh;
+  $("fetchNow").onclick = fetchNow;
+  $("keyCancel").onclick = () => { $("keyInput").value = ""; $("keybox").hidden = true; setNote(""); };
+  $("keyForm").onsubmit = e => {
+    e.preventDefault();
+    const key = $("keyInput").value.trim();
+    if (!key) return;
+    localStorage.setItem(KEY_NAME, key);
+    $("keyInput").value = "";
+    $("keybox").hidden = true;
+    fetchNow();
+  };
   renderControls();
   load();
 })();
