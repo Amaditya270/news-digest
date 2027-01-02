@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "updated": 1798855331,
+ "updated": 1798881653,
  "languages": {
   "en": "English",
   "kn": "ಕನ್ನಡ",
@@ -53,154 +53,168 @@
    "top": [
     {
      "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
-     "headline": "'Elbows up': How Carney's Canada is pushing back against Trump",
-     "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
-     "published_ts": 1798854445
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+     "headline": "What we know about US and Israel's latest strikes on Iran",
+     "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+     "published_ts": 1798878197
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/usa-america-israel-strike-iran-updates-january-2-2027/article71881676.ece",
-     "headline": "U.S. and Israel launch joint campaign against Iran as unpopular war intensifies anew",
-     "summary": "The extent of the apparent strikes or their targets were not immediately clear",
-     "published_ts": 1798855064
+     "url": "https://www.thehindu.com/news/national/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation/article71882677.ece",
+     "headline": "Indian airlines cancel 194 flights to Gulf region and beyond",
+     "summary": "Air India was the worst hit with 19 flights diverted and 18 cancelled",
+     "published_ts": 1798881144
     },
     {
      "source": "BBC News",
-     "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
-     "headline": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
-     "summary": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
-     "published_ts": 1798852627
+     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+     "headline": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+     "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+     "published_ts": 1798875111
+    },
+    {
+     "source": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/kerala/keralam-govt-suspends-3-officials-after-row-over-inclusion-of-ayodhya-consecration-day-in-state-calendar/article71883032.ece",
+     "headline": "Keralam govt suspends 3 officials after row over inclusion of Ayodhya consecration day in State calendar",
+     "summary": "Following inquiry by B. Ashok, General Administration Department Principal Secretary, govt places under suspension Section Officer T.K. Sabu and Assistant T.A. Aneesh in GAD coordination wing for ‘serious lapses’. Additional Secretary Anil Johney also to be suspended, says CMO",
+     "published_ts": 1798880991
+    },
+    {
+     "source": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko?at_medium=RSS&at_campaign=rss",
+     "headline": "Five-year-old boy dies in parents' arms after developing sepsis",
+     "summary": "Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.",
+     "published_ts": 1798874078
+    },
+    {
+     "source": "The Hindu",
+     "url": "https://www.thehindu.com/news/international/indian-national-killed-in-dubai-after-missile-debris-fall-on-building/article71882845.ece",
+     "headline": "Indian national killed in Dubai after missile debris fall on building",
+     "summary": "The Indian Embassy in Abu Dhabi and the Consulate General of India in Dubai said they are closely monitoring the situation.",
+     "published_ts": 1798880435
+    },
+    {
+     "source": "BBC News",
+     "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+     "headline": "Storm Eric brings snow and ice for parts of the UK",
+     "summary": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
+     "published_ts": 1798873548
+    },
+    {
+     "source": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-relief-from-cold-conditions-as-night-temperatures-improves-across-kashmir/article71883028.ece",
+     "headline": "J&K: Relief from cold conditions as night temperatures improves across Kashmir",
+     "summary": "The IMD warned that there is a possibility of avalanches in vulnerable and sloping areas",
+     "published_ts": 1798880179
+    },
+    {
+     "source": "BBC News",
+     "url": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo?at_medium=RSS&at_campaign=rss",
+     "headline": "Raducanu helps GB win on her return from injury",
+     "summary": "Emma Raducanu returns from a near-seven month injury lay-off to help Great Britain start their United Cup campaign with a clean sweep against France.",
+     "published_ts": 1798873167
     },
     {
      "source": "The Hindu",
      "url": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
-     "headline": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack; Iran's guards targeting 'U.S., Israeli targets'",
-     "summary": "Iranian state media reports explosions in Tehran and other cities",
-     "published_ts": 1798854975
-    },
-    {
-     "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gglgdkk92o?at_medium=RSS&at_campaign=rss",
-     "headline": "I kept my new year's resolution all year - here's how I did it",
-     "summary": "Four people who set goals at the start of this year and achieved them reveal how they did it.",
-     "published_ts": 1798852348
-    },
-    {
-     "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/eisenkot-says-iran-strikes-target-nuclear-capacity-seek-long-term-change/article71882530.ece",
-     "headline": "Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
-     "summary": "Eisenkot, less than a month into the job, said he agreed on the strikes with U.S. President Donald Trump after Washington concluded that diplomacy had “run its course” on Iran",
-     "published_ts": 1798854831
-    },
-    {
-     "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
-     "headline": "How Pepsi lost its fizz in the soda wars",
-     "summary": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
-     "published_ts": 1798852072
-    },
-    {
-     "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/international/makeshift-stove-in-truck-causes-blast-in-new-york-eight-injured/article71882528.ece",
-     "headline": "Makeshift stove in truck causes blast in New York, eight injured",
-     "summary": "The blast left debris scattered on the street and shattered windows in adjacent buildings, including residential blocks",
-     "published_ts": 1798854427
-    },
-    {
-     "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss",
-     "headline": "'We're hearing sirens sound' - BBC reporter in Jerusalem",
-     "summary": "The BBC's Shaimaa Khalil says alerts have been sent to people in Israel, warning of the possibility of incoming missiles.",
-     "published_ts": 1798850566
-    },
-    {
-     "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/cities/puducherry/religious-places-witness-heavy-rush-on-new-years-day-in-puducherry/article71880075.ece",
-     "headline": "Religious places witness heavy rush on New Year’s day in Puducherry",
-     "summary": "Apart from residents, several tourists who thronged Puducherry for New Year celebrations on Thursday night stayed back to offer prayers in temples and churches",
-     "published_ts": 1798853871
+     "headline": "U.S.-Israel strikes on Iran LIVE updates: At least 13 killed in strikes; fresh explosions heard in Dubai, Bahrain",
+     "summary": "\"The criminal American and Zionist enemy continued its aggression against various parts of the country, with areas of the province targeted from early this morning,\" IRNA quoted deputy provincial governor Ahmad Ahmadizadeh as saying.",
+     "published_ts": 1798880083
     }
    ],
    "india": [
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/andhra-pradesh/acb-to-use-ai-to-track-assets-held-by-benamis-of-corrupt-officials-dg/article71880360.ece",
-     "headline": "ACB to use AI to track assets held by benamis of corrupt officials: DG",
-     "summary": "Conviction rate rose to 51.6% in 2026; assets worth ₹54.10 crore unearthed in 17 DA cases, says Atul Singh",
-     "published_ts": 1798841236
+     "url": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-to-address-aiadmk-functionaries-at-perundurai-meeting-on-jan-2/article71883005.ece",
+     "headline": "Palaniswami to address AIADMK functionaries at Perundurai meeting on Jan. 2",
+     "summary": "The meeting assumes significance amid speculation that former Minister Thoppu Venkatachalam, alias N.D. Venkatachalam, who joined the DMK in July 2021, is likely to return to the AIADMK along with his supporters",
+     "published_ts": 1798881283
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece",
-     "headline": "Karnataka gets new Chief Justice",
-     "summary": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad",
-     "published_ts": 1798840939
+     "url": "https://www.thehindu.com/news/national/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation/article71882677.ece",
+     "headline": "Indian airlines cancel 194 flights to Gulf region and beyond",
+     "summary": "Air India was the worst hit with 19 flights diverted and 18 cancelled",
+     "published_ts": 1798881144
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
-     "headline": "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
-     "summary": "Rescue operations had to be halted as darkness set in and bad weather continued",
-     "published_ts": 1798838537
+     "url": "https://www.thehindu.com/news/national/kerala/keralam-govt-suspends-3-officials-after-row-over-inclusion-of-ayodhya-consecration-day-in-state-calendar/article71883032.ece",
+     "headline": "Keralam govt suspends 3 officials after row over inclusion of Ayodhya consecration day in State calendar",
+     "summary": "Following inquiry by B. Ashok, General Administration Department Principal Secretary, govt places under suspension Section Officer T.K. Sabu and Assistant T.A. Aneesh in GAD coordination wing for ‘serious lapses’. Additional Secretary Anil Johney also to be suspended, says CMO",
+     "published_ts": 1798880991
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-to-set-up-medicine-warehouses-with-cold-chain-facilities-in-20-districts-including-mumbai/article71880870.ece",
-     "headline": "Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai",
-     "summary": "CM Devendra Fadnavis also directs digitisation of patient-related systems, audit of medical equipment and reforms in medicine procurement",
-     "published_ts": 1798838512
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-relief-from-cold-conditions-as-night-temperatures-improves-across-kashmir/article71883028.ece",
+     "headline": "J&K: Relief from cold conditions as night temperatures improves across Kashmir",
+     "summary": "The IMD warned that there is a possibility of avalanches in vulnerable and sloping areas",
+     "published_ts": 1798880179
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece",
-     "headline": "SBI data theft case: Maharashtra Cyber arrests 20-year-old polytechnic student from Madhya Pradesh",
-     "summary": "The accused allegedly operated a Telegram channel named ‘Scam Privately’ and circulated compromised SBI customer data among cybercriminals; second arrest in the case so far",
-     "published_ts": 1798838302
+     "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/army-intensifies-rescue-operations-in-avalanche-hit-gurez-valley-in-jk/article71882716.ece",
+     "headline": "Army intensifies rescue operations in avalanche-hit Gurez Valley in J&K",
+     "summary": "Search and rescue operations are being scaled up at three locations where 10 people remain missing: GG Sheikh (8), Abdullun (1) and Kuthrinthal (1). Inducting the NDRF team into GG Sheikh remains a key priority, the release noted",
+     "published_ts": 1798879425
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-government-forms-panel-to-probe-alleged-irregularities-in-tgt-pgt-exam/article71881172.ece",
-     "headline": "U.P. government forms panel to probe alleged irregularities in TGT-PGT exam",
-     "summary": "Aspirants of Trained Graduate Teachers (TGT)-Post Graduate Teachers (PGT) examination continued protest in Prayagraj alleging irregularities in the examination held between December 15-24",
-     "published_ts": 1798837025
+     "url": "https://www.thehindu.com/news/national/telangana/telangana-ias-transfers-jan-2027-major-reshuffle-rv-karnan-is-new-md-of-hyderabad-water-board/article71882750.ece",
+     "headline": "Telangana IAS transfers Jan 2027 | Major reshuffle; RV Karnan is new MD of Hyderabad Water Board",
+     "summary": "Chevvuru Hari Kiran, Commissioner, Prohibition and Excise has been transferred and posted as GHMC Commissioner",
+     "published_ts": 1798879124
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/rajasthan/high-court-revives-1988-case-against-rajasthan-bjp-president-28-others/article71880735.ece",
-     "headline": "High Court revives 1988 case against Rajasthan BJP president, 28 others",
-     "summary": "The 38-year-old case pertained to an alleged incident of forcible entry into a woman’s house in Pali, her assault, damage to the household belongings and setting her scooter on fire",
-     "published_ts": 1798836497
-    },
-    {
-     "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/assam/assam-cm-hopes-state-becomes-a-rare-earth-minerals-hub-in-10-years/article71880694.ece",
-     "headline": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
-     "summary": "Chief Minister Himanta Biswa Sarma says the State is exploring rare earth mineral deposits in 16 locations, and Karbi Anglong’s Jashora block has been identified for potential auction",
-     "published_ts": 1798835008
-    },
-    {
-     "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/kerala/two-teenagers-drown-during-new-year-sea-outing-in-kollam/article71881314.ece",
-     "headline": "Two teenagers drown during New Year sea outing in Kollam",
+     "url": "https://www.thehindu.com/news/national/telangana/warangal-division-commercial-tax-officials-held-by-telangana-acb-over-1-lakh-bribe/article71883001.ece",
+     "headline": "Warangal Division Commercial Tax officials held by Telangana ACB over ₹1 lakh bribe",
      "summary": "",
-     "published_ts": 1798834534
+     "published_ts": 1798879009
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/kerala/169-lakh-commuteon-kochi-metro-water-metro-electric-feeder-buses-on-new-year/article71879623.ece",
-     "headline": "1.69 lakh commute on Kochi Metro, Water Metro, electric feeder buses on New Year",
-     "summary": "",
-     "published_ts": 1798833666
+     "url": "https://www.thehindu.com/news/cities/Hyderabad/iranian-consulate-general-in-hyderabad-takes-to-x-to-slam-us-israel-attack-on-iran/article71882931.ece",
+     "headline": "Iranian Consulate General in Hyderabad takes to X to slam U.S.-Israel attack on Iran",
+     "summary": "One of the posts featured a picture of Saeed Jalili, an important Iranian political figure who was also reportedly part of the Iranian negotiating team with the U.S.",
+     "published_ts": 1798878880
+    },
+    {
+     "source": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/telangana/the-crisis-of-bonded-labour-in-telangana-breaking-free-falling-through-the-cracks/article71877826.ece",
+     "headline": "The crisis of bonded labour in Telangana: Breaking free, falling through the cracks",
+     "summary": "From brick kilns and construction sites to makeshift labour camps, bonded workers in Telangana are being rescued from years of exploitation.",
+     "published_ts": 1798878256
+    },
+    {
+     "source": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/kerala/ayodhya-consecration-day-in-calendar-row-keralam-minister-shaji-says-inclusion-cant-be-justified-distribution-will-be-stopped/article71882954.ece",
+     "headline": "Ayodhya consecration day in calendar row: Minister Shaji says inclusion can’t be justified, distribution will be stopped",
+     "summary": "Shaji said govt was not attempting to justify the entries, and had decided to conduct an inquiry on the inclusions, which could not be dismissed as an “accidental mistake” as these two listings had not appeared in previous government calendars",
+     "published_ts": 1798877975
     }
    ],
    "karnataka": [
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece",
-     "headline": "Karnataka gets new Chief Justice",
-     "summary": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad",
-     "published_ts": 1798840939
+     "url": "https://www.thehindu.com/news/cities/bangalore/ik-amitha-the-forgotten-pioneer-of-the-watch-industry-from-karnataka/article71882711.ece",
+     "headline": "I.K. Amitha: The forgotten pioneer of the watch industry from Karnataka",
+     "summary": "January 3, 2027, marks the birth centenary of the late I.K. Amitha, a pioneer of the Indian watch industry, who founded the HMT Watch Factory for the Government of India and later set up the Hosur factory of Titan Watches for TATAs",
+     "published_ts": 1798877673
+    },
+    {
+     "source": "The Hindu Bengaluru",
+     "url": "https://www.thehindu.com/news/cities/bangalore/easy-getaways-from-bengaluru-to-plan-in-2027/article71849066.ece",
+     "headline": "Easy getaways from Bengaluru to plan in 2027",
+     "summary": "The new year heralds a vista of possibilities for those who need short breaks at regular intervals",
+     "published_ts": 1798873216
+    },
+    {
+     "source": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/karnataka/bmrda-launches-app-to-verify-approved-layouts-plots-before-purchase/article71880599.ece",
+     "headline": "BMRDA launches app to verify approved layouts, plots before purchase",
+     "summary": "The app enables citizens to access layout approval details, approved layout plans, plot dimensions, developer information and available details of roads, parks and areas reserved for civic amenities",
+     "published_ts": 1798863546
     },
     {
      "source": "The Hindu Bengaluru",
@@ -214,7 +228,7 @@
      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-caps-cab-surge-pricing-at-20-revises-minimum-fares-across-vehicle-categories/article71880640.ece",
      "headline": "Karnataka caps cab surge pricing at 20%, revises minimum fares across vehicle categories",
      "summary": "The new rates, which take immediate effect, cover taxis operating across Bengaluru, including areas within 40 km of the Greater Bengaluru Authority (GBA) limits, and introduce revised provisions for cab services across the State.",
-     "published_ts": 1798831491
+     "published_ts": 1798863340
     },
     {
      "source": "The Hindu Bengaluru",
@@ -225,117 +239,103 @@
     },
     {
      "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/karnataka/karnataka-tomato-prices-plunge-farmers-struggle-to-recover-money-invested-for-cultivation/article71880389.ece",
-     "headline": "Karnataka: Tomato prices plunge, farmers struggle to recover money invested for cultivation",
-     "summary": "While the wholesale price at most APMCs is ₹15 per kg, APMCs in Kolar and Bengaluru South district recorded prices as low as ₹6 and ₹8 per kg, respectively, on Friday (January 1, 2027). Bangarpet APMC recorded ₹10 per kg.",
-     "published_ts": 1798831475
-    },
-    {
-     "source": "The Hindu Bengaluru",
-     "url": "https://www.thehindu.com/news/cities/bangalore/easy-getaways-from-bengaluru-to-plan-in-2027/article71849066.ece",
-     "headline": "Easy getaways from Bengaluru to plan in 2027",
-     "summary": "The new year heralds a vista of possibilities for those who need short breaks at regular intervals",
-     "published_ts": 1798774253
-    },
-    {
-     "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/karnataka/civic-body-clears-over-10-tonnes-of-waste-in-cbd-after-new-year-celebrations/article71880502.ece",
-     "headline": "Civic body clears over 10 tonnes of waste in CBD after New Year celebrations",
-     "summary": "A special cleanliness drive was undertaken between 2.30 a.m. and 7 a.m. on Friday across major roads, including Church Street, Brigade Road, M.G. Road and Residency Road",
-     "published_ts": 1798830471
-    },
-    {
-     "source": "The Hindu Bengaluru",
-     "url": "https://www.thehindu.com/news/cities/bangalore/beyond-pubs-and-parties-bengalureans-welcome-2027-with-camping-poetry-and-house-parties/article71877775.ece",
-     "headline": "Beyond pubs and parties, Bengalureans welcome 2027 with camping, poetry and house parties",
-     "summary": "Several locations beyond traditional hotspots witnessed decent footfall; Bengaluru City Police personnel deployed at traditional party hubs since afternoon",
-     "published_ts": 1798742670
-    },
-    {
-     "source": "The Hindu",
      "url": "https://www.thehindu.com/news/cities/bangalore/bengalurus-koramangala-records-unprecedented-35-lakh-footfall-on-new-years-eve/article71881340.ece",
      "headline": "Bengaluru’s Koramangala records unprecedented 3.5 lakh footfall on New Year’s Eve",
      "summary": "The 4th B Cross Road and connecting roads in Koramangala, which are home to over 25 pubs, began witnessing large crowds as early as 7 p.m., while the police had anticipated the gathering to begin after 9 p.m.",
-     "published_ts": 1798830318
+     "published_ts": 1798862977
     },
     {
      "source": "The Hindu Bengaluru",
-     "url": "https://www.thehindu.com/news/national/karnataka/matsya-vahini-scheme-fails-to-attract-fish-vendors-in-karnataka-over-high-costs/article71872560.ece",
-     "headline": "Matsya Vahini scheme fails to attract fish vendors in Karnataka over high costs",
-     "summary": "Financial requirements and practical difficulties associated with operating the vehicles have emerged as major reasons for the limited response",
-     "published_ts": 1798738912
+     "url": "https://www.thehindu.com/news/national/karnataka/police-advocate-face-off-in-bengaluru-comes-three-months-after-dgp-urged-to-ensure-respectful-treatment-of-lawyers/article71876213.ece",
+     "headline": "Police-advocate face-off in Bengaluru comes three months after DGP urged to ensure respectful treatment of lawyers",
+     "summary": "The alleged assault of three advocates at the K.R. Puram Police Station has raised questions about the implementation of earlier directions issued to prevent confrontations between police personnel and lawyers",
+     "published_ts": 1798776272
+    },
+    {
+     "source": "The Hindu",
+     "url": "https://www.thehindu.com/news/cities/bangalore/zonal-regulations-relaxed-across-bengaluru-metropolitan-region-heights-of-buildings-raised/article71880652.ece",
+     "headline": "Zonal regulations relaxed across Bengaluru Metropolitan Region, heights of buildings raised",
+     "summary": "The changes include relaxing building height restrictions, reducing setback requirements, allowing more construction in agricultural zones, and introducing Premium Floor Area Ratio and Transferable Development Rights in the Bengaluru Metropolitan Region.",
+     "published_ts": 1798862921
+    },
+    {
+     "source": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/karnataka/karnataka-government-will-act-against-private-finance-companies-that-harass-farmers-minister/article71880660.ece",
+     "headline": "Karnataka government will act against private finance companies that harass farmers: Minister",
+     "summary": "PWD Minister Satish Jarkiholi said that the police have arrested some recovery agents",
+     "published_ts": 1798862102
     }
    ],
    "international": [
     {
      "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-     "headline": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-     "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-     "published_ts": 1798846966
+     "url": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss",
+     "headline": "Smokejumping and other unusual career paths to new US Congress",
+     "summary": "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss.",
+     "published_ts": 1798879558
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-     "headline": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-     "summary": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
-     "published_ts": 1798853416
+     "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
+     "headline": "Iran pledges military response after new US-Israel attacks on key officials",
+     "summary": "Senior officials, facilities and civilian infrastructure are being attacked again as the internet is cut off in Iran.",
+     "published_ts": 1798880592
     },
     {
      "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-     "headline": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-     "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-     "published_ts": 1798842053
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+     "headline": "What we know about US and Israel's latest strikes on Iran",
+     "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+     "published_ts": 1798878197
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-     "headline": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-     "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
-     "published_ts": 1798853348
+     "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
+     "headline": "Photos: Iranians rally against new wave of US and Israeli strikes",
+     "summary": "Demonstrations erupt across Tehran as citizens accuse US and Israel of violating Iran's sovereignty with recent attacks.",
+     "published_ts": 1798880270
     },
     {
      "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-     "headline": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
-     "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
-     "published_ts": 1798840127
+     "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+     "headline": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+     "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+     "published_ts": 1798872792
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
-     "headline": "California hit by flash floods on New Year’s Day",
-     "summary": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
-     "published_ts": 1798852029
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+     "headline": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+     "summary": "The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz.",
+     "published_ts": 1798879727
     },
     {
      "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-     "headline": "Truck explosion in New York City injures eight people",
-     "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
-     "published_ts": 1798835919
+     "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+     "headline": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+     "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+     "published_ts": 1798869682
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
-     "headline": "Uganda’s Mount Elgon families fight to keep their land",
-     "summary": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
-     "published_ts": 1798851324
+     "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+     "headline": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+     "summary": "Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries.",
+     "published_ts": 1798879368
     },
     {
      "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
-     "headline": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
-     "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
-     "published_ts": 1798833152
+     "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+     "headline": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+     "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+     "published_ts": 1798860533
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
-     "headline": "Explosions reported in Tel Aviv and Jerusalem",
-     "summary": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
-     "published_ts": 1798849483
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+     "headline": "Iranians take to streets in show of defiance following US-Israel strikes",
+     "summary": "Iranians gathered in the streets in the early hours of Saturday in a show of defiance",
+     "published_ts": 1798879022
     }
    ],
    "business": [
@@ -348,10 +348,10 @@
     },
     {
      "source": "The Hindu BusinessLine",
-     "url": "https://www.thehindubusinessline.com/economy/logistics/indian-railways-to-add-24-amrit-bharat-trains-boost-ticket-booking-capacity-six-fold/article71882502.ece",
-     "headline": "Indian Railways to add 24 Amrit Bharat trains, boost ticket booking capacity six-fold",
-     "summary": "Union Minister Ashwini Vaishnaw outlined the government’s priorities spanning railway infrastructure, semiconductor manufacturing, smartphone exports and regional content creation",
-     "published_ts": 1798851977
+     "url": "https://www.thehindubusinessline.com/economy/logistics/air-india-ai-express-akasa-air-cancel-107-flights-amid-west-asia-turmoil/article71883025.ece",
+     "headline": "Air India, AI Express, Akasa Air cancel 107 flights amid West Asia turmoil",
+     "summary": "Many flights were also diverted, and disruptions impacted the travel plans of a large number of travellers",
+     "published_ts": 1798881268
     },
     {
      "source": "BBC News",
@@ -362,10 +362,10 @@
     },
     {
      "source": "The Hindu BusinessLine",
-     "url": "https://www.thehindubusinessline.com/info-tech/microsoft-launches-mai-cyber-2-flash-to-strengthen-cybersecurity-at-lower-costs/article71882501.ece",
-     "headline": "Microsoft launches MAI Cyber 2 Flash to strengthen cybersecurity at lower costs",
-     "summary": "The specialised model will initially support vulnerability discovery and penetration testing, with availability expanding across Microsoft’s security platforms",
-     "published_ts": 1798851141
+     "url": "https://www.thehindubusinessline.com/news/world/uae-partially-closes-airspace-after-iran-conflict-flares-up/article71883024.ece",
+     "headline": "UAE partially closes airspace after Iran conflict flares up",
+     "summary": "Flights heading into Dubai International Airport, the world’s busiest for global air travel, were forced to circle in the air or divert to other airfields",
+     "published_ts": 1798881236
     },
     {
      "source": "BBC News",
@@ -376,10 +376,10 @@
     },
     {
      "source": "The Hindu BusinessLine",
-     "url": "https://www.thehindubusinessline.com/news/world/trump-announces-major-us-israel-strikes-on-iran-explosions-rock-tehran/article71882484.ece",
-     "headline": "Trump announces major US-Israel strikes on Iran; explosions rock Tehran",
-     "summary": "The renewed military campaign raises fears of wider regional escalation, with Tehran reporting explosions and Israel preparing for possible missile attacks",
-     "published_ts": 1798849832
+     "url": "https://www.thehindubusinessline.com/news/world/us-embassy-in-saudi-capital-is-on-fire-after-being-struck-in-attack-2-officials-say/article71883022.ece",
+     "headline": "US embassy in Saudi capital is on fire after being struck in attack, 2 officials say",
+     "summary": "",
+     "published_ts": 1798880930
     },
     {
      "source": "BBC News",
@@ -390,10 +390,10 @@
     },
     {
      "source": "The Hindu BusinessLine",
-     "url": "https://www.thehindubusinessline.com/news/world/us-iran-conflict-heres-what-has-changed-and-what-lies-ahead/article71882496.ece",
-     "headline": "US-Iran conflict: Here’s what has changed and what lies ahead",
-     "summary": "Political changes in Washington and Israel, mounting economic pressure and regional diplomatic efforts are reshaping the prospects for renewed fighting",
-     "published_ts": 1798849795
+     "url": "https://www.thehindubusinessline.com/economy/logistics/us-strikes-on-iran-disrupts-flights-air-india-warns-of-delays-and-cancellations/article71882567.ece",
+     "headline": "US strikes on Iran disrupts flights, Air India warns of delays and cancellations",
+     "summary": "“The safety of our guests and crew remains our highest priority. We are closely monitoring the situation in the region and will share updates as it evolves,” Air India said",
+     "published_ts": 1798880899
     },
     {
      "source": "BBC News",
@@ -404,19 +404,47 @@
     },
     {
      "source": "The Hindu BusinessLine",
-     "url": "https://www.thehindubusinessline.com/markets/ifsca-notifies-ipo-free-direct-listing-framework-for-unlisted-firms-at-gift-city/article71881374.ece",
-     "headline": "IFSCA notifies IPO-free direct listing framework for unlisted firms at GIFT City",
-     "summary": "The new framework sets financial eligibility, valuation, disclosure and public shareholding requirements for companies seeking access to GIFT City’s international financial markets",
-     "published_ts": 1798824153
+     "url": "https://www.thehindubusinessline.com/news/world/us-drops-mother-of-all-bombs-amid-fresh-strikes-over-iran-report/article71882571.ece",
+     "headline": "US drops ‘Mother of all Bombs’ amid fresh strikes over Iran: Report",
+     "summary": "The MOAB, which is the largest non-nuclear bomb in the US arsenal, has not been used in 10 years since operations in Afghanistan",
+     "published_ts": 1798880865
     }
    ],
    "technology": [
+    {
+     "source": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/technology/plaud-informs-users-about-hack-confirms-some-files-were-affected/article71882810.ece",
+     "headline": "Plaud informs users about hack, confirms some files were affected",
+     "summary": "Plaud is a subscription-based AI voice recorder and AI note taker device, designed to help users document and summarise calls, meetings, and other spoken interactions",
+     "published_ts": 1798872338
+    },
+    {
+     "source": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/technology/binance-wallet-suspends-crypto-relay-services-after-security-incident/article71882552.ece",
+     "headline": "Binance Wallet suspends crypto relay services after security incident",
+     "summary": "Relay Protocol enables users to transfer ​and swap cryptocurrencies ‌between different blockchain networks",
+     "published_ts": 1798862647
+    },
+    {
+     "source": "The Hindu",
+     "url": "https://www.thehindu.com/sci-tech/technology/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours/article71882555.ece",
+     "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+     "summary": "The requirements took effect as the ⁠state’s Responsible AI Safety and Education Act went into force",
+     "published_ts": 1798861821
+    },
     {
      "source": "The Hindu",
      "url": "https://www.thehindu.com/news/national/parliamentary-committee-asks-govt-to-consider-new-law-for-womens-online-safety/article71880369.ece",
      "headline": "Parliamentary committee asks govt. to consider new law for women’s online safety",
      "summary": "Cybercrimes impacting women and children are presently addressed through different laws, resulting in procedural delays and enforcement gaps",
      "published_ts": 1798818610
+    },
+    {
+     "source": "The Hindu",
+     "url": "https://www.thehindu.com/videos/watch-new-sim-binding-rules-come-into-effect-what-changes-for-whatsapp-and-telegram/article71880810.ece",
+     "headline": "Watch: New SIM-binding rules come into effect: What changes for WhatsApp and Telegram",
+     "summary": "",
+     "published_ts": 1798813886
     },
     {
      "source": "The Hindu",
@@ -452,34 +480,6 @@
      "headline": "AI dreams take stage at CES exhibit but fears lurk in background",
      "summary": "This year will be dominated by AI, with manufacturers from around the world touting the technology's extraordinary promise against the background of growing questions over whether AI is more a danger than help",
      "published_ts": 1798778896
-    },
-    {
-     "source": "The Hindu",
-     "url": "https://www.thehindu.com/sci-tech/technology/meta-to-pay-texas-150-million-over-cambridge-analytica-scandal/article71878905.ece",
-     "headline": "Meta to pay Texas $150 million over Cambridge Analytica scandal",
-     "summary": "The scandal led to a $5 billion fine against the company, imposed in 2019 by the Federal Trade Commission, the U.S. consumer protection agency",
-     "published_ts": 1798777098
-    },
-    {
-     "source": "The Hindu",
-     "url": "https://www.thehindu.com/sci-tech/technology/hackers-race-to-weaponise-recently-discovered-ios-vulnerabilities-researchers-say/article71878919.ece",
-     "headline": "Hackers race to weaponise recently discovered iOS vulnerabilities, researchers say",
-     "summary": "The exploit, if successfully developed, could be delivered to phones ⁠via compromised websites and would not require any downloads or clicks, the researchers ⁠said",
-     "published_ts": 1798776396
-    },
-    {
-     "source": "The Hindu",
-     "url": "https://www.thehindu.com/sci-tech/technology/why-meta-ai-glasses-are-banned-in-the-netherlands-explained/article71875912.ece",
-     "headline": "Why Meta AI glasses are banned in the Netherlands | Explained",
-     "summary": "The Dutch court’s verdict comes with serious implications for the legal position of Meta’s AI glasses, not just in the Netherlands, but across the European Union",
-     "published_ts": 1798771288
-    },
-    {
-     "source": "The Hindu",
-     "url": "https://www.thehindu.com/news/cities/Delhi/delhi-hc-directs-meta-to-remove-instagram-reel-alleging-maggots-in-ketchup/article71877227.ece",
-     "headline": "Delhi HC directs Meta to remove Instagram reel alleging maggots in ketchup",
-     "summary": "The suit was filed by G.D. Foods Mfg. (India) Pvt. Ltd., which manufactures and markets food products under the TOPS brand, against Meta and the unidentified account holder",
-     "published_ts": 1798738252
     }
    ],
    "sports": [
@@ -492,10 +492,10 @@
     },
     {
      "source": "BBC Sport",
-     "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-     "headline": "Littler to face Humphries in huge semi-final clash",
-     "summary": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
-     "published_ts": 1798848222
+     "url": "https://www.bbc.co.uk/sport/darts/articles/cm877j51n4djo?at_medium=RSS&at_campaign=rss",
+     "headline": "Littler 'might not' play in 2027 Premier League",
+     "summary": "World number one Luke Littler says he \"might not\" play in this year's Premier League Darts and will make a decision in the coming days.",
+     "published_ts": 1798876765
     },
     {
      "source": "The Hindu",
@@ -506,10 +506,10 @@
     },
     {
      "source": "BBC Sport",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
-     "headline": "Moyes 'knows Everton DNA' - but can he stop their slump?",
-     "summary": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
-     "published_ts": 1798847499
+     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ck30gy7z12m9o?at_medium=RSS&at_campaign=rss",
+     "headline": "Babysitters & nappy-changing owner - England captain's rugby return",
+     "summary": "Eleven weeks after giving birth to her daughter, Zoe Stratford is preparing to make her return to rugby - and make her Sale Sharks debut in the process.",
+     "published_ts": 1798875060
     },
     {
      "source": "The Hindu",
@@ -520,10 +520,10 @@
     },
     {
      "source": "BBC Sport",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
-     "headline": "Key man Rice is Arsenal's 'thermostat', says Arteta",
-     "summary": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
-     "published_ts": 1798845476
+     "url": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo?at_medium=RSS&at_campaign=rss",
+     "headline": "Raducanu helps GB win on her return from injury",
+     "summary": "Emma Raducanu returns from a near-seven month injury lay-off to help Great Britain start their United Cup campaign with a clean sweep against France.",
+     "published_ts": 1798873167
     },
     {
      "source": "The Hindu",
@@ -534,10 +534,10 @@
     },
     {
      "source": "BBC Sport",
-     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o?at_medium=RSS&at_campaign=rss",
-     "headline": "Knight shines as Gloucester beat Bristol in snow",
-     "summary": "Will Knight's scintillating form continues as he scores four tries for Gloucester as they rout rivals Bristol 34-5.",
-     "published_ts": 1798844794
+     "url": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
+     "headline": "The sidearm men - meet England's secret weapons",
+     "summary": "How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.",
+     "published_ts": 1798872080
     },
     {
      "source": "The Hindu",
@@ -548,10 +548,10 @@
     },
     {
      "source": "BBC Sport",
-     "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
-     "headline": "My family received death threats - Calvert-Lewin",
-     "summary": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
-     "published_ts": 1798844455
+     "url": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&at_campaign=rss",
+     "headline": "Who am I? Plus today's other quizzes",
+     "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+     "published_ts": 1798871828
     }
    ],
    "entertainment": [
@@ -560,14 +560,14 @@
      "url": "https://www.thehindu.com/entertainment/music/sangita-kalanidhi-conferred-on-veena-exponent-jayanthi-kumaresh/article71881130.ece",
      "headline": "Sangita Kalanidhi conferred on veena exponent Jayanthi Kumaresh",
      "summary": "Jayanthi Kumaresh announces launch of Saraswathi Veena Research Grant, jointly with the Music Academy",
-     "published_ts": 1798829736
+     "published_ts": 1798869316
     },
     {
      "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
-     "headline": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
-     "summary": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
-     "published_ts": 1798811313
+     "url": "https://www.bbc.co.uk/news/articles/c90kk3nxrxl5o?at_medium=RSS&at_campaign=rss",
+     "headline": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+     "summary": "The opener of the latest series has attracted positive reviews from critics.",
+     "published_ts": 1798867649
     },
     {
      "source": "The Hindu",
@@ -578,10 +578,10 @@
     },
     {
      "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/c86229g1n7deo?at_medium=RSS&at_campaign=rss",
-     "headline": "Lana Del Rey reveals release date for two new albums",
-     "summary": "The US star has also shared the tracklists on what will be her first studio albums since 2023.",
-     "published_ts": 1798802382
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+     "headline": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+     "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+     "published_ts": 1798857232
     },
     {
      "source": "The Hindu",
@@ -592,10 +592,10 @@
     },
     {
      "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo?at_medium=RSS&at_campaign=rss",
-     "headline": "The Who to return with first album in nearly eight years in 2027",
-     "summary": "Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.",
-     "published_ts": 1798796446
+     "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
+     "headline": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+     "summary": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
+     "published_ts": 1798811313
     },
     {
      "source": "The Hindu",
@@ -606,10 +606,10 @@
     },
     {
      "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cmrly355k56ko?at_medium=RSS&at_campaign=rss",
-     "headline": "Ian Charleson: Who was the man who inspired acclaimed new film Elsinore?",
-     "summary": "Andrew Scott is gaining Oscar-buzz for his performance as the Edinburgh-born actor who died from a complication of Aids in 1990.",
-     "published_ts": 1798795354
+     "url": "https://www.bbc.co.uk/news/articles/c86229g1n7deo?at_medium=RSS&at_campaign=rss",
+     "headline": "Lana Del Rey reveals release date for two new albums",
+     "summary": "The US star has also shared the tracklists on what will be her first studio albums since 2023.",
+     "published_ts": 1798802382
     },
     {
      "source": "The Hindu",
@@ -620,10 +620,10 @@
     },
     {
      "source": "BBC News",
-     "url": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
-     "headline": "Poker player, pilot and part-time wrestler among new Traitors contestants",
-     "summary": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
-     "published_ts": 1798769231
+     "url": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo?at_medium=RSS&at_campaign=rss",
+     "headline": "The Who to return with first album in nearly eight years in 2027",
+     "summary": "Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.",
+     "published_ts": 1798796446
     }
    ]
   },
@@ -631,78 +631,134 @@
    "top": [
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/videos/karnataka-government-releases-second-list-of-corporation-and-board-appointments-92-congress-leaders-get-posts-1279843.html",
-     "headline": "ವಿವಿಧ ನಿಗಮ-ಮಂಡಳಿ, ಪ್ರಾಧಿಕಾರಗಳಿಗೆ 2ನೇ ಪಟ್ಟಿ ಬಿಡುಗಡೆ: 92 ಕಾಂಗ್ರೆಸ್​ ಮುಖಂಡರಿಗೆ ಅವಕಾಶ",
-     "summary": "ಕರ್ನಾಟಕ ಸರ್ಕಾರವು ವಿವಿಧ ನಿಗಮ-ಮಂಡಳಿ ಹಾಗೂ ಪ್ರಾಧಿಕಾರಗಳಿಗೆ 92 ಕಾಂಗ್ರೆಸ್ ಮುಖಂಡರನ್ನು ನಿರ್ದೇಶಕರು ಮತ್ತು ಸದಸ್ಯರಾಗಿ ನೇಮಕ ಮಾಡಿದೆ. ಈ ಸಂಬಂಧ ಅಧಿಕೃತ ಆದೇಶ ಹೊರಡಿಸಲಾಗಿದ್ದು, ಸರ್ಕಾರದ ಅಧೀನ ಕಾರ್ಯದರ್ಶಿ ಪಟ್ಟಿಯನ್ನು ಬಿಡುಗಡೆ ಮಾಡಿದ್ದಾರೆ. ಇದು ನಿಗಮ-ಮಂಡಳಿ ನೇಮಕಾತಿಯ ಎರಡನೇ ಪಟ್ಟಿಯಾಗಿದೆ.",
-     "published_ts": 1798855119
+     "url": "https://tv9kannada.com/national/pm-modi-to-chair-ccs-meeting-today-to-review-west-asia-war-1279999.html",
+     "headline": "ಅಮೆರಿಕ-ಇರಾನ್ ಸಂಘರ್ಷ; ಪಶ್ಚಿಮ ಏಷ್ಯಾ ಪರಿಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಲು ಪ್ರಧಾನಿ ಮೋದಿ ಅಧ್ಯಕ್ಷತೆಯಲ್ಲಿ ಇಂದು ಮಹತ್ವದ ಸಭೆ",
+     "summary": "ಅಮೆರಿಕ ಮತ್ತು ಇಸ್ರೇಲ್ ಇರಾನ್ ಮೇಲೆ ಹೊಸದಾಗಿ ಜಂಟಿ ದಾಳಿ ನಡೆಸಿದ ಬೆನ್ನಲ್ಲೇ, ಯುದ್ಧದ ಪರಿಸ್ಥಿತಿ ಹಾಗೂ ಭಾರತ ಮತ್ತು ಭಾರತೀಯ ನಾಗರಿಕರ ಮೇಲೆ ಅದರ ಪರಿಣಾಮಗಳನ್ನು ಪರಿಶೀಲಿಸಲು ಪ್ರಧಾನಿ ಮೋದಿ ಇಂದು ಭಾರತದ ಅತ್ಯುನ್ನತ ಭದ್ರತಾ ಸಮಿತಿಯಾದ ಭದ್ರತೆ ಕುರಿತ ಸಂಪುಟ ಸಮಿತಿ ಸಭೆಯ ಅಧ್ಯಕ್ಷತೆ ವಹಿಸಲಿದ್ದಾರೆ.",
+     "published_ts": 1798879058
     },
     {
      "source": "Oneindia Kannada",
-     "url": "https://kannada.oneindia.com/news/karnataka/new-building-construction-rules-introduced-in-bengaluru-gba-limits-dk-shivakumar-announces-major-c-479551.html",
-     "headline": "ಬೆಂಗಳೂರಿನಲ್ಲಿ ಮನೆ, ಕಟ್ಟಡ ನಿರ್ಮಿಸುವವರಿಗೆ ಗುಡ್‌ನ್ಯೂಸ್‌; ಹೊಸ ಮಾದರಿಯ ನಿಯಮ ಜಾರಿಗೆ – ಡಿಕೆಶಿ ಘೋಷಣೆ",
-     "summary": "ಬೆಂಗಳೂರು: ಬೆಂಗಳೂರು ನಗರದಲ್ಲಿ ಜಿಬಿಎ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ಕಟ್ಟಡ ನಿರ್ಮಾಣಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ಹೊಸ ಮಾದರಿಯ ನಿಯಮಗಳನ್ನು ಜಾರಿಗೆ ತರಲಾಗಿದೆ. ಕಟ್ಟಡಗಳ ಸೆಟ್ ಬ್ಯಾಕ್, ಎತ್ತರ ಹಾಗೂ ಪ್ರೀಮಿಯಂ ಎಫ್ಎಆರ್ ಸೇರಿದಂತೆ ಹಲವು ನಿಯಮಗಳನ್ನು ಸಡಿಲಿಸಲಾಗಿದೆ ಎಂದು ಸಿಎಂ ಡಿ ಕೆ ಶಿವಕುಮಾರ್ ಹೇಳಿದರು.",
-     "published_ts": 1798853056
+     "url": "https://kannada.oneindia.com/news/sports/viren-nyanit-inspired-by-vaibhav-sooryavanshi-15-year-old-cricketer-dreams-of-playing-for-rcb-479591.html",
+     "headline": "ಸೂರ್ಯವಂಶಿ ಸ್ಫೂರ್ತಿ, ಆರ್‌ಸಿಬಿ ಪರ ಆಡುವ ಕನಸು: 15 ವರ್ಷದ ಕ್ರಿಕೆಟರ್ ಬಿಚ್ಚಿಟ್ಟ ಮಹಾದಾಸೆ ಭಾರಿ ವೈರಲ್",
+     "summary": "Viren: ಟೀಮ್ ಇಂಡಿಯಾ ಉದಯೋನ್ಮುಖ ಪ್ರತಿಭೆ ವೈಭವ್ ಸೂರ್ಯವಂಶಿಯನ್ನ ಸ್ಫೂರ್ತಿಯಾಗಿ ತೆಗೆದುಕೊಂಡ ಯುವ ಕ್ರಿಕೆಟಿಗನೊಬ್ಬ ಐಪಿಎಲ್‌ನಲ್ಲಿ ರಾಯಲ್‌ ಚಾಲೆಂಜರ್ಸ್‌ ಬೆಂಗಳೂರು ತಂಡದ ಪರ ಆಡುವ ಮಹಾದಾಸೆಯನ್ನು ವ್ಯಕ್ತಪಡಿಸಿದ್ದಾರೆ. ಇದು ಸದ್ಯ ಸಾಮಾಜಿಕ ಜಾಲತಾಣದಲ್ಲಿ ಸಖತ್ ಸದ್ದು ಮಾಡುತ್ತಿದೆ.",
+     "published_ts": 1798880265
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/videos/hemavathi-express-canal-project-section-144-imposed-in-tumakurus-gubbi-amidst-massive-protests-1279840.html",
-     "headline": "ಇಂದು ಶಾಲಾ-ಕಾಲೇಜುಗಳಿಗೆ ರಜೆ: ಹೇಮಾವತಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಕೆನಾಲ್ ಯೋಜನೆ ವಿರುದ್ಧ ಬೃಹತ್ ಪ್ರತಿಭಟನೆ",
-     "summary": "ತುಮಕೂರು ಜಿಲ್ಲೆಯ ಗುಬ್ಬಿ ತಾಲೂಕಿನಲ್ಲಿ ಹೇಮಾವತಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಕೆನಾಲ್ ಯೋಜನೆ ವಿರುದ್ಧ ಬೃಹತ್ ಪ್ರತಿಭಟನೆ ನಡೆಯಲಿದೆ. ಪರಿಸ್ಥಿತಿ ಉದ್ವಿಗ್ನಗೊಳ್ಳದಂತೆ ತಡೆಯಲು ಜಿಲ್ಲಾಡಳಿತವು ಗುಬ್ಬಿ ತಾಲೂಕಿನಾದ್ಯಂತ ನಿಷೇಧಾಜ್ಞೆ ಜಾರಿಗೊಳಿಸಿದೆ.",
-     "published_ts": 1798854091
+     "url": "https://tv9kannada.com/sports/cricket-news/ind-vs-zim-1st-odi-indias-probable-playing-xi-vs-zimbabwe-1279973.html",
+     "headline": "ಆರಂಭಿಕ ಜೋಡಿ ಬದಲಾವಣೆ: ಹೀಗಿರಲಿದೆ ಟೀಮ್ ಇಂಡಿಯಾ ಪ್ಲೇಯಿಂಗ್ 11",
+     "summary": "ಭಾರತ ಮತ್ತು ಝಿಂಬಾಬ್ವೆ ನಡುವಿನ 3 ಪಂದ್ಯಗಳ ಏಕದಿನ ಸರಣಿಯು ಜನವರಿ 3, 2027 ರಿಂದ ಆರಂಭವಾಗಲಿದೆ. ಮೊದಲ ಪಂದ್ಯವು ಕೋಲ್ಕತ್ತಾದಲ್ಲಿ ನಡೆದರೆ, ಎರಡನೇ ಪಂದ್ಯ ಹೈದರಾಬಾದ್​ನಲ್ಲಿ ಜರುಗಲಿದೆ. ಇನ್ನು ಮೂರನೇ ಪಂದ್ಯವು ಮುಂಬೈನಲ್ಲಿ ನಡೆಯಲಿದೆ. ಈ ಸರಣಿಯಿಂದ ಶುಭ್​ಮನ್ ಗಿಲ್ ಸೇರಿದಂತೆ ಪ್ರಮುಖ ಆಟಗಾರರು ಹೊರಗುಳಿದಿದ್ದಾರೆ.",
+     "published_ts": 1798878744
     },
     {
      "source": "Oneindia Kannada",
-     "url": "https://kannada.oneindia.com/news/sports/virat-kohli-eyes-sachin-tendulkars-eden-gardens-record-needs-just-66-runs-know-full-details-479547.html",
-     "headline": "431.. 496.. ಈಡನ್ ಗಾರ್ಡನ್ಸ್‌ನಲ್ಲಿ ಸಚಿನ್ ತೆಂಡೂಲ್ಕರ್ ದಾಖಲೆ ಮುರಿಯಲು ವಿರಾಟ್‌ ಕೊಹ್ಲಿ ಸಜ್ಜು.. 66 ರನ್‌ಗಳಷ್ಟೇ ಬಾಕಿ",
-     "summary": "Virat Kohli: ಭಾರತ ಮತ್ತು ಜಿಂಬಾಬ್ವೆ ನಡುವಿನ ಮೂರು ಪಂದ್ಯಗಳ ಏಕದಿನ ಸರಣಿಯ ಮೊದಲ ಪಂದ್ಯಕ್ಕೆ ಕೋಲ್ಕತ್ತಾದ ಐತಿಹಾಸಿಕ ಈಡನ್ ಗಾರ್ಡನ್ಸ್ ಮೈದಾನ ಸಜ್ಜಾಗುತ್ತಿದೆ. ಈ ವೇಳೆ ಟೀಮ್ ಇಂಡಿಯಾ ಸ್ಟಾರ್ ಆಟಗಾರ ವಿರಾಟ್ ಕೊಹ್ಲಿ ಮತ್ತೊಂದು ಮಹತ್ವದ ಮೈಲಿಗಲ್ಲು ಸಾಧಿಸುವ ಸಾಧ್ಯತೆಯಿದೆ.",
-     "published_ts": 1798821417
+     "url": "https://kannada.oneindia.com/news/india/goa-23year-old-deepak-nishad-earns-rs-15-47-lakh-in-2026-editing-videos-for-foreign-clients-online-479587.html",
+     "headline": "ಕೆಲಸವಿಲ್ಲ, ಆಫೀಸ್ ಇಲ್ಲ! ಆದ್ರೆ 23ರ ಯುವಕ ವಿದೇಶಿ ಕ್ಲೈಂಟ್‌ಗಳಿಂದ ಗಳಿಸಿದ್ದು ಬರೋಬ್ಬರಿ ₹15.47 ಲಕ್ಷ, ಅದ್ಹೇಗೆ?",
+     "summary": "ಪಣಜಿ: ಇಂದಿನ ಡಿಜಿಟಲ್ ಯುಗದಲ್ಲಿ ಕೈತುಂಬಾ ಹಣ ಗಳಿಸಬೇಕು ಎಂದರೆ ಬರಿ ದೊಡ್ಡ ಕಂಪನಿ ಕೆಲಸವೇಬೇಕು ಎಂದೆನಿಲ್ಲ, ಬದಲಾಗಿ ಸರಿಯಾದ ಕೌಶಲ ನಮ್ಮಲ್ಲಿದ್ದರೆ ಸಾಕು ಎಂಬುದನ್ನ ಗೋವಾದ 23 ವರ್ಷದ ಯುವಕ ದೀಪಕ್ ನಿಷಾದ್ ಸಾಬೀತುಪಡಿಸಿದ್ದಾರೆ.",
+     "published_ts": 1798879658
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/entertainment/sandalwood/dhruva-sarja-welcomes-new-year-resting-on-chiranjeevi-sarja-memorial-emotional-video-goes-viral-1279838.html",
-     "headline": "ಚಿರು ಸ್ಮಾರಕದ ಮೇಲೆ ಮಲಗಿ ಹೊಸ ವರ್ಷ ಸ್ವಾಗತಿಸಿದ ಧ್ರುವ ಸರ್ಜಾ; ಅಣ್ಣನ ಮೇಲಿನ ಪ್ರೀತಿಗೆ ನೆಟ್ಟಿಗರು ಭಾವುಕ",
-     "summary": "ಕನ್ನಡ ಚಿತ್ರರಂಗದ ಧ್ರುವ ಸರ್ಜಾ ಹೊಸ ವರ್ಷದ ಸಂಭ್ರಮದಲ್ಲೂ ಅಣ್ಣ ಚಿರಂಜೀವಿ ಸರ್ಜಾ ಅವರನ್ನು ನೆನೆದು ಫಾರ್ಮ್‌ಹೌಸ್‌ನಲ್ಲಿರುವ ಸ್ಮಾರಕದ ಮೇಲೆ ಮಲಗಿ ವಿಶ್ರಾಂತಿ ಪಡೆದಿದ್ದಾರೆ.",
-     "published_ts": 1798853824
+     "url": "https://tv9kannada.com/karnataka/bengaluru/bengaluru-gba-elections-draft-voter-list-2024-released-women-voters-lead-1279995.html",
+     "headline": "ಗ್ರೇಟರ್ ಬೆಂಗಳೂರು ಪ್ರಾಧಿಕಾರದ 5 ನಗರಪಾಲಿಕೆಗಳ ಕರಡು ಮತದಾರರ ಪಟ್ಟಿ ಪ್ರಕಟ; 49.78 ಲಕ್ಷ ಮತದಾರರಲ್ಲಿ ಮಹಿಳೆಯರದ್ದೇ ಮೇಲುಗೈ",
+     "summary": "ಗ್ರೇಟರ್ ಬೆಂಗಳೂರು ಪ್ರಾಧಿಕಾರ ಚುನಾವಣೆಗೆ ಕರಡು ಮತದಾರರ ಪಟ್ಟಿ ಬಿಡುಗಡೆಯಾಗಿದೆ. ಐದು ನಗರಪಾಲಿಕೆಗಳಲ್ಲಿ ಒಟ್ಟು 49.78 ಲಕ್ಷ ಮತದಾರರಿದ್ದು, ವಿಶೇಷವಾಗಿ ಮಹಿಳೆಯರ ಸಂಖ್ಯೆ ಪುರುಷರಿಗಿಂತ 1.54 ಲಕ್ಷ ಹೆಚ್ಚಿದೆ. ಆಕ್ಷೇಪಣೆ ಸಲ್ಲಿಸಲು ಜನವರಿ 9 ಕೊನೆಯ ದಿನಾಂಕವಾಗಿದ್ದು, ಅಂತಿಮ ಪಟ್ಟಿ ಜನವರಿ 27 ರಂದು ಪ್ರಕಟವಾಗಲಿದೆ.",
+     "published_ts": 1798878099
     },
     {
      "source": "Oneindia Kannada",
-     "url": "https://kannada.oneindia.com/news/sports/parthiv-patel-praises-wonder-kid-vaibhav-sooryavanshi-reveals-what-makes-the-15-year-old-special-479545.html",
-     "headline": "ವೈಭವ್ ಸೂರ್ಯವಂಶಿ ಧೈರ್ಯಕ್ಕೆ ಸಲಾಂ: ಆರ್‌ಸಿಬಿ ಮಾಜಿ ಆಟಗಾರ ಪಾರ್ಥಿವ್ ಪಟೇಲ್",
-     "summary": "Vaibhav Sooryavanshi: ಟೀಮ್ ಇಂಡಿಯಾ ಕ್ರಿಕೆಟ್‌ನ ಯುವ ಪ್ರತಿಭೆ 15 ವರ್ಷದ ವೈಭವ್ ಸೂರ್ಯವಂಶಿ ಅವರು ಆಕ್ರಮಣಕಾರಿ ಬ್ಯಾಟಿಂಗ್‌ನಿಂದಲೇ ಹೆಸರಾಗಿದ್ದಾರೆ. ಇದೀಗ ಇವರ ಕುರಿತು ಮಾಜಿ ಕ್ರಿಕೆಟರ್ ಪಾರ್ಥಿವ್ ಪಟೇಲ್ ಅವರು ಮಹತ್ವದ ಹೇಳಿಕೆ ನೀಡಿ ಗಮನ ಸೆಳೆದಿದ್ದಾರೆ. ಇಲ್ಲಿದೆ ನೋಡಿ ಈ ಕುರಿತ ಸಂಪೂರ್ಣ ಮಾಹಿತಿ.",
-     "published_ts": 1798819940
+     "url": "https://kannada.oneindia.com/news/business/gold-rate-today-january-2-2027-gold-prices-rise-by-150-for-10-grams-of-22-carat-gold-in-bengalu-479585.html",
+     "headline": "Gold Rate Today: ಚಿನ್ನ ಖರೀದಿಸುವವರಿಗೆ ಶಾಕ್! ಜನವರಿ 2ರಂದು ಮತ್ತೆ ಏರಿಕೆಯಾಯ್ತು ಬಂಗಾರದ ಬೆಲೆ",
+     "summary": "ಬೆಂಗಳೂರು: ಹೊಸ ವರ್ಷ ಆರಂಭವಾಗುತ್ತಿದ್ದಂತೆ ಚಿನ್ನ ಖರೀದಿಸಲು ಯೋಜಿಸುತ್ತಿರುವ ಗ್ರಾಹಕರಿಗೆ ಬೆಲೆ ಏರಿಕೆಯ ಸುದ್ದಿ ಎದುರಾಗಿದೆ. 2027ರ ಜನವರಿ 2ರಂದು ಚಿನ್ನದ ಬೆಲೆಯಲ್ಲಿ ಏರಿಕೆಯಾಗಿದೆ. 22 ಕ್ಯಾರೆಟ್‌ನ 10 ಗ್ರಾಂ ಚಿನ್ನದ ಬೆಲೆಯಲ್ಲಿ ₹150 ಹೆಚ್ಚಳವಾಗಿದೆ.",
+     "published_ts": 1798878758
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/karnataka/mysuru/nhrc-issues-notice-to-mysuru-police-commissioner-over-head-constable-shivakumars-suspension-1279833.html",
-     "headline": "ಹನುಮ ಭಕ್ತಿಗೀತೆ ಹಾಡಿದ ಹೆಡ್‌ಕಾನ್ಸ್‌ಟೆಬಲ್ ಅಮಾನತು ಪ್ರಕರಣ: ಎನ್‌ಎಚ್‌ಆರ್‌ಸಿ ಎಂಟ್ರಿ, ಪೊಲೀಸ್ ಆಯುಕ್ತರಿಗೆ ನೋಟಿಸ್",
-     "summary": "ಹನುಮ ಜಯಂತಿ ಮೆರವಣಿಗೆಯಲ್ಲಿ ಭಕ್ತಿಗೀತೆ ಹಾಡಿದ್ದಕ್ಕೆ ಕರ್ತವ್ಯಲೋಪದ ಆರೋಪದಲ್ಲಿ ಅಮಾನತುಗೊಂಡಿದ್ದ ಮೈಸೂರು ಹೆಡ್‌ಕಾನ್ಸ್‌ಟೆಬಲ್ ಶಿವಕುಮಾರ್ ಪ್ರಕರಣಕ್ಕೆ ರಾಷ್ಟ್ರೀಯ ಮಾನವ ಹಕ್ಕುಗಳ ಆಯೋಗ ಎಂಟ್ರಿ ಕೊಟ್ಟಿದೆ.",
-     "published_ts": 1798853182
+     "url": "https://tv9kannada.com/sports/cricket-news/psl-2027-schedule-likely-to-change-due-to-south-asian-games-clash-1279929.html",
+     "headline": "PSLಗೆ ಮತ್ತೊಂದು ಬಿಗ್ ಶಾಕ್! ಏಪ್ರಿಲ್‌ನಲ್ಲಿ ಪಂದ್ಯಗಳು ನಡೆಯುವುದೇ ಅನುಮಾನ!",
+     "summary": "2027ರ ಪಾಕಿಸ್ತಾನ್ ಸೂಪರ್ ಲೀಗ್ (PSL 12) ಟೂರ್ನಿಯ ವೇಳಾಪಟ್ಟಿ ಮತ್ತು ಆತಿಥೇಯ ನಗರಗಳಲ್ಲಿ ಬದಲಾವಣೆಯಾಗುವ ಲಕ್ಷಣಗಳು ಗೋಚರಿಸುತ್ತಿವೆ. 2027ರ ಏಪ್ರಿಲ್ ತಿಂಗಳಲ್ಲಿ 14ನೇ ದಕ್ಷಿಣ ಏಷ್ಯಾ ಕ್ರೀಡಾಕೂಟವನ್ನು ಆಯೋಜಿಸಲು ಪಾಕಿಸ್ತಾನ ಒಲಿಂಪಿಕ್ ಅಸೋಸಿಯೇಷನ್ ಸಜ್ಜಾಗಿರುವುದೇ ಪಿಸಿಬಿಯ ಈ ಹೊಸ ಸಂಕಷ್ಟಕ್ಕೆ ಕಾರಣವಾಗಿದೆ.",
+     "published_ts": 1798877270
     },
     {
      "source": "Oneindia Kannada",
-     "url": "https://kannada.oneindia.com/news/sports/suryakumar-yadav-picks-ishan-kishan-and-sanju-samson-as-his-best-cricketers-of-2026-know-details-479541.html",
-     "headline": "ಕೊಹ್ಲಿ, ರೋಹಿತ್, ವೈಭವ್ ಔಟ್‌.. ಸೂರ್ಯಕುಮಾರ್ ಯಾದವ್ ಮಣೆ ಹಾಕಿದ್ದು ಇವರಿಬ್ಬರಿಗೆ",
-     "summary": "Suryakumar Yadav: ಭಾರತದ ಮಾಜಿ ಟಿ20 ನಾಯಕ ಸೂರ್ಯಕುಮಾರ್ ಯಾದವ್ ಅವರು 2026ನೇ ಸಾಲಿನ ತಮ್ಮ ಅತ್ಯುತ್ತಮ ಕ್ರಿಕೆಟಿಗರ ಪಟ್ಟಿಯನ್ನು ಪ್ರಕಟಿಸಿದ್ದಾರೆ.",
-     "published_ts": 1798817071
+     "url": "https://kannada.oneindia.com/news/india/pariksha-pe-charcha-2027-10th-edition-registration-open-on-mygov-till-jan-23-for-students-parents-479583.html",
+     "headline": "Pariksha Pe Charcha 2027: ಪ್ರಧಾನಿ ಮೋದಿ ಜೊತೆ ಸಂವಾದಕ್ಕೆ ವಿದ್ಯಾರ್ಥಿಗಳು, ಶಿಕ್ಷಕರಿಗೆ ಆನ್‌ಲೈನ್ ನೋಂದಣಿ ಆರಂಭ",
+     "summary": "ನವದೆಹಲಿ: ವಿದ್ಯಾರ್ಥಿಗಳಲ್ಲಿರುವ ಪರೀಕ್ಷೆ ಭಯವನ್ನ ಹೋಗಲಾಡಿಸಿ, ಆತ್ಮವಿಶ್ವಾಸ ತುಂಬುವ ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಅವರ ಜನಪ್ರಿಯ ಸಂವಾದ ಕಾರ್ಯಕ್ರಮ 'ಪರೀಕ್ಷಾ ಪೆ ಚರ್ಚಾ 2027'ರ 10ನೇ ಆವೃತ್ತಿಗೆ ಆನ್‌ಲೈನ್ ನೋಂದಣಿ ಪ್ರಕ್ರಿಯೆ ಆರಂಭವಾಗಿದೆ.",
+     "published_ts": 1798877206
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/videos/dr-basavaraj-gurujis-daily-horoscope-zodiac-sign-predictions-for-january-2-2027-1279834.html",
-     "headline": "ಇಂದು ಈ ರಾಶಿಯವರಿಗೆ ಹಠದಿಂದ ಜಯ, ಧನ ಲಾಭ ಖಂಡಿತ; ಈ ವಿಚಾರಗಳಲ್ಲಿ ಯಶಸ್ಸು ಯಾರಿಗೆ?",
-     "summary": "2027ರ ಜನವರಿ 2ರ ಶನಿವಾರದ ದಿನಭವಿಷ್ಯವನ್ನು ಖ್ಯಾತ ಜ್ಯೋತಿಷಿ ಡಾ. ಬಸವರಾಜ ಗುರೂಜಿ ಪ್ರಸ್ತುತಪಡಿಸಿದ್ದಾರೆ. ಸ್ವಾತಿ ನಕ್ಷತ್ರದಲ್ಲಿ ಚಂದ್ರನ ಸಂಚಾರದೊಂದಿಗೆ ದ್ವಾದಶ ರಾಶಿಗಳ ಮೇಲೆ ಗ್ರಹಗತಿಗಳ ಪ್ರಭಾವ, ಆರ್ಥಿಕ ಸ್ಥಿತಿ, ಉದ್ಯೋಗ, ವೈವಾಹಿಕ ಜೀವನ ಮತ್ತು ಆರೋಗ್ಯದ ಕುರಿತು ವಿವರವಾದ ಫಲಗಳನ್ನು ನೀಡಲಾಗಿದೆ.",
-     "published_ts": 1798852724
+     "url": "https://tv9kannada.com/world/us-strikes-iran-trump-accuses-of-assassination-plots-chemical-weapons-1279979.html",
+     "headline": "ಇರಾನ್​ ಮೇಲೆ ಏಕಾಏಕಿ ಮತ್ತೆ ದಾಳಿ ಮಾಡಿದ್ದೇಕೆ? ಗಂಭೀರ ಆರೋಪದೊಂದಿಗೆ ಟ್ರಂಪ್ ಕೊಟ್ಟ ಸ್ಪಷ್ಟನೆ ಇಲ್ಲಿದೆ",
+     "summary": "ಅಮೆರಿಕದ ಅಧ್ಯಕ್ಷ ಡೊನಾಲ್ಡ್ ಟ್ರಂಪ್ ಹತ್ಯೆಗೆ ಸಂಚು ಮತ್ತು ರಾಸಾಯನಿಕ ಅಸ್ತ್ರಗಳ ಅಭಿವೃದ್ಧಿಯ ಗಂಭೀರ ಆರೋಪದ ಮೇಲೆ ಅಮೆರಿಕವು ಇರಾನ್ ವಿರುದ್ಧ ಮತ್ತೆ ಬೃಹತ್ ವೈಮಾನಿಕ ದಾಳಿಯನ್ನು ಆರಂಭಿಸಿದೆ. ಏಪ್ರಿಲ್ ಕದನ ವಿರಾಮದ ನಂತರ ಮಧ್ಯಪ್ರಾಚ್ಯದಲ್ಲಿ ಮತ್ತೆ ಯುದ್ಧದ ವಾತಾವರಣ ನಿರ್ಮಾಣವಾಗಿದೆ.",
+     "published_ts": 1798877075
     },
     {
      "source": "Oneindia Kannada",
-     "url": "https://kannada.oneindia.com/news/sports/vaibhav-sooryavanshi-feared-facing-mohammed-shami-in-nets-pacer-reveals-funny-story-huge-viral-479539.html",
-     "headline": "ಮೊಹಮ್ಮದ್ ಶಮಿ ಎದುರು ಬ್ಯಾಟ್ ಮಾಡಲು ವೈಭವ್ ಸೂರ್ಯವಂಶಿ ಹಿಂಜರಿಯುವುದೇಕೆ?",
-     "summary": "Vaibhav Sooryavanshi: ಟೀಮ್ ಇಂಡಿಯಾ ಕ್ರಿಕೆಟ್‌ನ ಯುವ ಪ್ರತಿಭೆ 15 ವರ್ಷದ ವೈಭವ್ ಸೂರ್ಯವಂಶಿ ಅವರು ಇತ್ತೀಚೆಗಷ್ಟೇ ನನಗೆ ವೇಗಿ ಮಹಮ್ಮದ್ ಶಮಿ ಅವರ ಬೌಲಿಂಗ್ ಎದರಿಸುವುದು ತುಸು ಕಷ್ಟ ಎಂದು ಹೇಳುವ ಮೂಲಕ ಅಚ್ಚರಿ ಮೂಡಿಸಿದ್ದರು. ಇದೀಗ ಈ ಬಗ್ಗೆ ಪ್ರತಿಕ್ರಿಯಿಸಿರುವ ಶಮಿ ಮಹತ್ವದ ಹೇಳಿಕೆ ನೀಡಿದ್ದಾರೆ.",
-     "published_ts": 1798813575
+     "url": "https://kannada.oneindia.com/news/karnataka/2-year-old-child-rescued-2-year-old-toddler-locked-inside-car-as-parents-visit-fair-passerby-resc-479581.html",
+     "headline": "ಜಾತ್ರೆಗೆ ಹೋದ ಪೋಷಕರಿಂದ ಕಾರಿನೊಳಗೆ ಲಾಕ್ ಆದ 2 ವರ್ಷದ ಮಗು; ಅಳುತ್ತಿದ್ದ ಕಂದನನ್ನು ರಕ್ಷಿಸಿದ ದಾರಿಹೋಕ!",
+     "summary": "ಜಾತ್ರೆಗೆ ತೆರಳಿದ್ದ ಪೋಷಕರು ಎರಡು ವರ್ಷದ ಪುಟ್ಟ ಮಗುವನ್ನು ಕಾರಿನೊಳಗೆ ಒಂಟಿಯಾಗಿ ಬಿಟ್ಟು ಹೋದ ಘಟನೆ ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳಲ್ಲಿ ಭಾರಿ ಚರ್ಚೆಗೆ ಗ್ರಾಸವಾಗಿದೆ. ಕಾರಿನ ಬಾಗಿಲು ಲಾಕ್ ಆಗಿದ್ದರಿಂದ ಒಳಗೆ ಸಿಲುಕಿದ್ದ ಮಗು ಅಳುತ್ತಾ ಪೋಷಕರಿಗಾಗಿ ಹುಡುಕಾಡುತ್ತಿತ್ತು.",
+     "published_ts": 1798877186
     }
    ],
    "india": [
     {
      "source": "TV9 Kannada",
+     "url": "https://tv9kannada.com/national/pm-modi-to-chair-ccs-meeting-today-to-review-west-asia-war-1279999.html",
+     "headline": "ಅಮೆರಿಕ-ಇರಾನ್ ಸಂಘರ್ಷ; ಪಶ್ಚಿಮ ಏಷ್ಯಾ ಪರಿಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಲು ಪ್ರಧಾನಿ ಮೋದಿ ಅಧ್ಯಕ್ಷತೆಯಲ್ಲಿ ಇಂದು ಮಹತ್ವದ ಸಭೆ",
+     "summary": "ಅಮೆರಿಕ ಮತ್ತು ಇಸ್ರೇಲ್ ಇರಾನ್ ಮೇಲೆ ಹೊಸದಾಗಿ ಜಂಟಿ ದಾಳಿ ನಡೆಸಿದ ಬೆನ್ನಲ್ಲೇ, ಯುದ್ಧದ ಪರಿಸ್ಥಿತಿ ಹಾಗೂ ಭಾರತ ಮತ್ತು ಭಾರತೀಯ ನಾಗರಿಕರ ಮೇಲೆ ಅದರ ಪರಿಣಾಮಗಳನ್ನು ಪರಿಶೀಲಿಸಲು ಪ್ರಧಾನಿ ಮೋದಿ ಇಂದು ಭಾರತದ ಅತ್ಯುನ್ನತ ಭದ್ರತಾ ಸಮಿತಿಯಾದ ಭದ್ರತೆ ಕುರಿತ ಸಂಪುಟ ಸಮಿತಿ ಸಭೆಯ ಅಧ್ಯಕ್ಷತೆ ವಹಿಸಲಿದ್ದಾರೆ.",
+     "published_ts": 1798879058
+    },
+    {
+     "source": "TV9 Kannada",
+     "url": "https://tv9kannada.com/national/safety-of-indians-highest-priority-ready-to-contribute-towards-peace-pm-modis-message-on-new-us-iran-attacks-1279971.html",
+     "headline": "‘ಭಾರತೀಯರು, ನಾವಿಕರ ಸುರಕ್ಷತೆ ಮೊದಲ ಆದ್ಯತೆ’; ಪಶ್ಚಿಮ ಏಷ್ಯಾ ಯುದ್ಧದ ಬೆನ್ನಲ್ಲೇ ಪ್ರಧಾನಿ ಮೋದಿ ಕಳವಳ",
+     "summary": "ಪಶ್ಚಿಮ ಏಷ್ಯಾದಲ್ಲಿ ಮತ್ತೆ ತೀವ್ರಗೊಂಡಿರುವ ಮಿಲಿಟರಿ ಸಂಘರ್ಷದ ಕುರಿತು ಪ್ರಧಾನಮಂತ್ರಿ ನರೇಂದ್ರ ಮೋದಿ ಇಂದು ತೀವ್ರ ಕಳವಳ ವ್ಯಕ್ತಪಡಿಸಿದ್ದಾರೆ.",
+     "published_ts": 1798876301
+    },
+    {
+     "source": "TV9 Kannada",
+     "url": "https://tv9kannada.com/national/you-will-shape-indias-future-pm-modi-to-71000-recruits-at-rozgar-mela-1279964.html",
+     "headline": "‘ನೀವು ರಾಷ್ಟ್ರದ ಭವಿಷ್ಯವನ್ನು ರೂಪಿಸುವಿರಿ’; ರೋಜ್‌ಗಾರ್ ಮೇಳದಲ್ಲಿ 71,000 ಜನರ ನೇಮಕಾತಿ ವೇಳೆ ಪ್ರಧಾನಿ ಮೋದಿ ಕರೆ",
+     "summary": "ನೇಮಕಾತಿ ಪತ್ರಗಳ ವಿತರಣೆಯ ಬಳಿಕ 21ನೇ ರೋಜ್‌ಗಾರ್ ಮೇಳವನ್ನು ಉದ್ದೇಶಿಸಿ ವರ್ಚುವಲ್ ಮೂಲಕ ಮಾತನಾಡಿದ ಪ್ರಧಾನಮಂತ್ರಿ ನರೇಂದ್ರ ಮೋದಿ, 21ನೇ ಶತಮಾನವು ಭಾರತದ ಅಭಿವೃದ್ಧಿಗೆ ಅತ್ಯಂತ ನಿರ್ಣಾಯಕ ಅವಧಿಯಾಗಲಿದೆ ಎಂದಿದ್ದಾರೆ.",
+     "published_ts": 1798873655
+    },
+    {
+     "source": "TV9 Kannada",
+     "url": "https://tv9kannada.com/business/iran-us-conflict-global-oil-prices-soar-indias-economy-faces-major-impact-1279955.html",
+     "headline": "ಇರಾನ್-ಅಮೆರಿಕ ಸಂಘರ್ಷದಿಂದ ಮತ್ತೆ ತೈಲ ಬೆಲೆ ಏರಿಕೆ ಭೀತಿ; ಬ್ಯಾರೆಲ್‌ಗೆ 100 ಡಾಲರ್ ದಾಟಿದರೆ ಭಾರತದ ಆರ್ಥಿಕತೆ ಮೇಲೆ ಏನು ಪರಿಣಾಮ?",
+     "summary": "ಇರಾನ್-ಅಮೆರಿಕ ಸಂಘರ್ಷದಿಂದ ಜಾಗತಿಕ ಕಚ್ಚಾ ತೈಲ ಬೆಲೆಗಳು ಬ್ಯಾರೆಲ್‌ಗೆ 100 ಡಾಲರ್ ದಾಟುವ ಸಾಧ್ಯತೆಯಿದೆ. ಕೊಲ್ಲಿ ರಾಷ್ಟ್ರಗಳಿಗೆ ಯುದ್ಧ ವ್ಯಾಪಿಸಿದರೆ ಜಾಗತಿಕ ಪೂರೈಕೆಗೆ ಭಾರಿ ಹೊಡೆತ ಬೀಳಲಿದೆ. ಆಮದು ತೈಲದ ಮೇಲೆ ಹೆಚ್ಚು ಅವಲಂಬಿತವಾಗಿರುವ ಭಾರತಕ್ಕೆ ಇದು ಆರ್ಥಿಕವಾಗಿ ದೊಡ್ಡ ಹೊಡೆತ.",
+     "published_ts": 1798872606
+    },
+    {
+     "source": "TV9 Kannada",
+     "url": "https://tv9kannada.com/national/bank-of-maharashtra-cyber-fraud-92-54-cr-scam-reveals-china-crypto-link-1279953.html",
+     "headline": "ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರ 92.54 ಕೋಟಿ ರೂ. ಸೈಬರ್ ವಂಚನೆ: ಚೀನಾ ಲಿಂಕ್‌ ಹೊಂದಿರುವ ಶ್ರುತಿ ಬಾಫ್ನಾ ಯಾರು? ಸಂಪೂರ್ಣ ವಿವರ ಇಲ್ಲಿದೆ",
+     "summary": "ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರದಲ್ಲಿ ನಡೆದ 92.54 ಕೋಟಿ ರೂ. ಸೈಬರ್ ವಂಚನೆಯ ಪ್ರಕರಣಕ್ಕೆ ಅಂತಾರಾಷ್ಟ್ರೀಯ ತಿರುವು ಸಿಕ್ಕಿದೆ. ಪುಣೆಯ ಶ್ರುತಿ ಬಾಫ್ನಾ ಚೀನೀ ಪ್ರಜೆಗಳಿಗೆ ಬ್ಯಾಂಕ್ ಖಾತೆ ಹಂಚಿ, ಕ್ರಿಪ್ಟೋಕರೆನ್ಸಿ ಪಡೆದು, ಅದನ್ನು ಹವಾಲಾ ಮೂಲಕ ನಗದಾಗಿ ಪರಿವರ್ತಿಸಿದ್ದಾರೆ.",
+     "published_ts": 1798872478
+    },
+    {
+     "source": "TV9 Kannada",
+     "url": "https://tv9kannada.com/world/indian-killed-in-dubai-by-interception-debris-of-missile-amid-us-iran-war-1279940.html",
+     "headline": "ಅಮೆರಿಕ-ಇರಾನ್ ಯುದ್ಧದ ವೇಳೆ ದುರಂತ; ದುಬೈನಲ್ಲಿ ಕ್ಷಿಪಣಿ ಅವಶೇಷ ಬಿದ್ದು ಭಾರತೀಯ ಸಾವು",
+     "summary": "ಅಮೆರಿಕ ಮತ್ತು ಇರಾನ್ ನಡುವಿನ ನಡೆಯುತ್ತಿರುವ ಸಂಘರ್ಷದ ನಡುವೆಯೇ, ಇಂದು ದುಬೈನಲ್ಲಿ ಕ್ಷಿಪಣಿಯ ಅವಶೇಷಗಳು ಬಿದ್ದ ಪರಿಣಾಮ ಭಾರತೀಯ ಪ್ರಜೆಯೊಬ್ಬರು ಪ್ರಾಣ ಕಳೆದುಕೊಂಡಿದ್ದಾರೆ. ಮೃತಪಟ್ಟವರ ಗುರುತನ್ನು ಇನ್ನೂ ಬಹಿರಂಗಪಡಿಸಲಾಗಿಲ್ಲ. ಈ ನಡುವೆ, ಈ ಘಟನೆಯಲ್ಲಿ ಇತರ ಇಬ್ಬರು ಗಾಯಗೊಂಡಿದ್ದು, ಅವರಿಗೆ ವೈದ್ಯಕೀಯ ನೆರವು ನೀಡಲಾಗುತ್ತಿದೆ.",
+     "published_ts": 1798869946
+    },
+    {
+     "source": "TV9 Kannada",
+     "url": "https://tv9kannada.com/national/india-says-committed-to-boosting-friendly-ties-with-the-maldives-after-muizzus-control-jibe-1279908.html",
+     "headline": "‘ಮಾಲ್ಡೀವ್ಸ್‌ನೊಂದಿಗೆ ದೀರ್ಘಕಾಲೀನ ಮತ್ತು ಸ್ನೇಹಪರ ಸಂಬಂಧ ಬಲಪಡಿಸಲು ಬದ್ಧ’; ಭಾರತದ ಸ್ಪಷ್ಟನೆ",
+     "summary": "ಮಾಲ್ಡೀವ್ಸ್ ಅಧ್ಯಕ್ಷ ಮೊಹಮ್ಮದ್ ಮುಯಿಝು ಅವರು 'ನೆರೆಯ ರಾಷ್ಟ್ರ'ವೊಂದು ತಮ್ಮ ದೇಶದ ಆಂತರಿಕ ವ್ಯವಹಾರಗಳಲ್ಲಿ ಹಸ್ತಕ್ಷೇಪ ನಡೆಸಲು ಯತ್ನಿಸುತ್ತಿದೆ ಎಂದು ಮಾಡಿದ ಟೀಕೆಯ ಬೆನ್ನಲ್ಲೇ, ಭಾರತ ಶುಕ್ರವಾರ ಪ್ರತಿಕ್ರಿಯೆ ನೀಡಿದ್ದು, ಮಾಲ್ಡೀವ್ಸ್‌ನೊಂದಿಗಿನ 'ಸ್ನೇಹಪರ ಮತ್ತು ದೀರ್ಘಕಾಲೀನ' ಸಂಬಂಧಗಳನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳಲು ಹಾಗೂ ಮತ್ತಷ್ಟು ಬಲಪಡಿಸಲು ಭಾರತ ಬದ್ಧವಾಗಿದೆ ಎಂದು ಸ್ಪಷ್ಟಪಡಿಸಿದೆ.",
+     "published_ts": 1798865349
+    },
+    {
+     "source": "TV9 Kannada",
+     "url": "https://tv9kannada.com/national/sabarimala-pilgrims-20-injured-in-bee-attack-near-pullumedu-forest-path-route-temporarily-closed-1279865.html",
+     "headline": "ಶಬರಿಮಲೆ ಯಾತ್ರಿಕರಿಗೆ ಮತ್ತೊಂದು ಆಘಾತ: ಪುಲ್ಲುಮೇಡು ಅರಣ್ಯ ಹಾದಿಯಲ್ಲಿ ಹೆಜ್ಜೇನು ದಾಳಿ, 20ಕ್ಕೂ ಹೆಚ್ಚು ಮಂದಿಗೆ ಗಾಯ",
+     "summary": "ಶಬರಿಮಲೆ ಯಾತ್ರಿಕರಿಗೆ ಮತ್ತೊಂದು ಸಂಕಷ್ಟ ಎದುರಾಗಿದೆ. ಕೇರಳದ ಪುಲ್ಲುಮೇಡು ಅರಣ್ಯ ಹಾದಿಯ ಎಂಜಿಆರ್ ಕಲ್ಲು ಸಮೀಪ ಹೆಜ್ಜೇನುಗಳ ದಾಳಿಗೆ ಸುಮಾರು 20 ಮಂದಿ ಗಾಯಗೊಂಡಿದ್ದಾರೆ.",
+     "published_ts": 1798857971
+    },
+    {
+     "source": "TV9 Kannada",
      "url": "https://tv9kannada.com/videos/karnataka-government-releases-second-list-of-corporation-and-board-appointments-92-congress-leaders-get-posts-1279843.html",
      "headline": "ವಿವಿಧ ನಿಗಮ-ಮಂಡಳಿ, ಪ್ರಾಧಿಕಾರಗಳಿಗೆ 2ನೇ ಪಟ್ಟಿ ಬಿಡುಗಡೆ: 92 ಕಾಂಗ್ರೆಸ್​ ಮುಖಂಡರಿಗೆ ಅವಕಾಶ",
      "summary": "ಕರ್ನಾಟಕ ಸರ್ಕಾರವು ವಿವಿಧ ನಿಗಮ-ಮಂಡಳಿ ಹಾಗೂ ಪ್ರಾಧಿಕಾರಗಳಿಗೆ 92 ಕಾಂಗ್ರೆಸ್ ಮುಖಂಡರನ್ನು ನಿರ್ದೇಶಕರು ಮತ್ತು ಸದಸ್ಯರಾಗಿ ನೇಮಕ ಮಾಡಿದೆ. ಈ ಸಂಬಂಧ ಅಧಿಕೃತ ಆದೇಶ ಹೊರಡಿಸಲಾಗಿದ್ದು, ಸರ್ಕಾರದ ಅಧೀನ ಕಾರ್ಯದರ್ಶಿ ಪಟ್ಟಿಯನ್ನು ಬಿಡುಗಡೆ ಮಾಡಿದ್ದಾರೆ. ಇದು ನಿಗಮ-ಮಂಡಳಿ ನೇಮಕಾತಿಯ ಎರಡನೇ ಪಟ್ಟಿಯಾಗಿದೆ.",
@@ -714,102 +770,95 @@
      "headline": "ಬೆಂಗಳೂರು-ಹೈದರಾಬಾದ್ ಹೈವೇಯಲ್ಲಿ ಭೀಕರ ಅಪಘಾತ; 7 ಅಯ್ಯಪ್ಪಸ್ವಾಮಿ ಭಕ್ತರ ಸಜೀವ ದಹನ",
      "summary": "ಹೈದರಾಬಾದ್-ಬೆಂಗಳೂರು ರಾಷ್ಟ್ರೀಯ ಹೆದ್ದಾರಿಯಲ್ಲಿ ಭೀಕರ ರಸ್ತೆ ಅಪಘಾತ ಸಂಭವಿಸಿದ್ದು, ವೇಗವಾಗಿ ಬಂದ ಲಾರಿಯೊಂದು ಕಾರುಗಳಿಗೆ ಡಿಕ್ಕಿ ಹೊಡೆದ ಪರಿಣಾಮ ಬೆಂಕಿ ಹೊತ್ತಿಕೊಂಡು ಮಕ್ಕಳು ಸೇರಿದಂತೆ 7 ಮಂದಿ ಶಬರಿಮಲೆ ಯಾತ್ರಿಕರು ಸಜೀವ ದಹನವಾಗಿರುವ ದಾರುಣ ಘಟನೆ ನಡೆದಿದೆ.",
      "published_ts": 1798824850
-    },
-    {
-     "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/national/india-condemns-pakistans-allegations-of-interference-in-bangladesh-1279812.html",
-     "headline": "ಬಾಂಗ್ಲಾದೇಶದಲ್ಲಿ ಭಾರತದ ಹಸ್ತಕ್ಷೇಪದ ಬಗ್ಗೆ ಪಾಕಿಸ್ತಾನ ಆರೋಪ; ವಿದೇಶಾಂಗ ಸಚಿವಾಲಯ ಸ್ಪಷ್ಟನೆ",
-     "summary": "ಬಾಂಗ್ಲಾದೇಶದ ಆಂತರಿಕ ವ್ಯವಹಾರಗಳಲ್ಲಿ ಭಾರತ ಹಸ್ತಕ್ಷೇಪ ಮಾಡುತ್ತಿದೆ ಹಾಗೂ ಅಲ್ಲಿನ ಅಶಾಂತಿಗೆ ಕಾರಣವಾಗುತ್ತಿದೆ ಎಂಬ ಪಾಕಿಸ್ತಾನದ ಆರೋಪಗಳನ್ನು ಭಾರತವು ತೀವ್ರವಾಗಿ ತಳ್ಳಿಹಾಕಿದೆ.",
-     "published_ts": 1798823625
-    },
-    {
-     "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/national/bangladesh-pm-tarique-rahman-calls-for-reset-in-india-ties-wishes-pm-modi-happy-new-year-1279777.html",
-     "headline": "ಹೊಸ ವರ್ಷಕ್ಕೆ ಭಾರತದೊಂದಿಗೆ ಸಂಬಂಧಗಳ ಪುನರಾರಂಭಕ್ಕೆ ಬಾಂಗ್ಲಾದೇಶದ ಪ್ರಧಾನಿ ಕರೆ; ಮೋದಿಗೆ ಕುರ್ತಾ ಉಡುಗೊರೆ",
-     "summary": "ಹೊಸ ವರ್ಷದ ಸಂದರ್ಭದಲ್ಲಿ ಶುಭಾಶಯಗಳನ್ನು ಕೋರಿದ ಬಾಂಗ್ಲಾದೇಶದ ಪ್ರಧಾನಿ ತಾರಿಕ್ ರೆಹಮಾನ್ ಅವರಿಗೆ ಪ್ರಧಾನಮಂತ್ರಿ ನರೇಂದ್ರ ಮೋದಿ ಇಂದು ಧನ್ಯವಾದ ಅರ್ಪಿಸಿದ್ದಾರೆ. ಉಭಯ ದೇಶಗಳ ಜನರ ಶಾಂತಿ, ಪ್ರಗತಿ ಮತ್ತು ಸಮೃದ್ಧಿಯ ಹಂಚಿಕೆಯ ಆಕಾಂಕ್ಷೆಗಳನ್ನು ಮುಂದುವರಿಸಲು ತಾವು ಎದುರು ನೋಡುತ್ತಿರುವುದಾಗಿ ತಿಳಿಸಿದ್ದಾರೆ.",
-     "published_ts": 1798816923
-    },
-    {
-     "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/national/pm-narendra-modi-will-address-rozgar-mela-on-january-2-distribute-over-71000-appointment-letters-1279769.html",
-     "headline": "ನಾಳೆ 21ನೇ ರೋಜ್‌ಗಾರ್ ಮೇಳದಲ್ಲಿ ಪ್ರಧಾನಿ ಮೋದಿ ಭಾಷಣ; 71,000ಕ್ಕೂ ಹೆಚ್ಚು ನೇಮಕಾತಿ ಪತ್ರಗಳ ವಿತರಣೆ",
-     "summary": "ನಾಳೆ (ಜನವರಿ 2) ನಡೆಯಲಿರುವ 21ನೇ ರೋಜ್‌ಗಾರ್ ಮೇಳದಲ್ಲಿ ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ 71,000ಕ್ಕೂ ಹೆಚ್ಚು ಸರ್ಕಾರಿ ಉದ್ಯೋಗಗಳ ನೇಮಕಾತಿ ಪತ್ರಗಳನ್ನು ವಿತರಿಸಲಿದ್ದಾರೆ. ಇದರೊಂದಿಗೆ, ಅಕ್ಟೋಬರ್ 2022ರಿಂದ ಆರಂಭವಾದ ರೋಜ್‌ಗಾರ್ ಮೇಳಗಳ ಮೂಲಕ ಒಟ್ಟು ಸುಮಾರು 13.45 ಲಕ್ಷ ಸರ್ಕಾರಿ ಉದ್ಯೋಗ ನೇಮಕಾತಿ ಪತ್ರಗಳನ್ನು ವಿತರಿಸಿದಂತಾಗುತ್ತದೆ.",
-     "published_ts": 1798814011
-    },
-    {
-     "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/national/delimitation-commission-chief-satish-chandra-sharma-writes-to-lok-sabha-speakers-and-assemblies-to-nominate-associate-members-1279759.html",
-     "headline": "ಕ್ಷೇತ್ರ ಪುನರ್​ವಿಂಗಡಣೆ ಆಯೋಗದ ಕಾರ್ಯಾರಂಭ; ಸಹ ಸದಸ್ಯರ ನಾಮನಿರ್ದೇಶನಕ್ಕೆ ಲೋಕಸಭೆ, ವಿಧಾನಸಭಾ ಸ್ಪೀಕರ್‌ಗಳಿಗೆ ಅಧ್ಯಕ್ಷರ ಪತ್ರ",
-     "summary": "ಭಾರತದ ಲೋಕಸಭೆ ಮತ್ತು ವಿಧಾನಸಭಾ ಕ್ಷೇತ್ರಗಳ ಗಡಿಗಳನ್ನು ಪುನರ್‌ನಿಗದಿಪಡಿಸುವ ಮಹತ್ವದ ಪ್ರಕ್ರಿಯೆಗೆ ಚಾಲನೆ ದೊರೆತಿದ್ದು, ಕ್ಷೇತ್ರ ಪುನರ್​ವಿಂಗಡಣಾ ಆಯೋಗವು ಇಂದಿನಿಂದ (ಜ. 1) ಅಧಿಕೃತವಾಗಿ ಕಾರ್ಯಾರಂಭ ಮಾಡಿದೆ.",
-     "published_ts": 1798811656
-    },
-    {
-     "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/national/telangana-police-issued-lookout-circular-for-ktrs-wife-shailima-in-ivf-oocyte-racket-case-1279726.html",
-     "headline": "ಐವಿಎಫ್ ಅಂಡಾಣು ಜಾಲ ಪ್ರಕರಣ; ತೆಲಂಗಾಣದ ಬಿಆರ್​ಎಸ್​ ನಾಯಕ ಕೆಟಿಆರ್ ಪತ್ನಿ ವಿರುದ್ಧ ಲುಕ್‌ಔಟ್ ನೋಟಿಸ್ ಜಾರಿ",
-     "summary": "ಹೈದರಾಬಾದ್‌ನಲ್ಲಿ ಬೆಳಕಿಗೆ ಬಂದಿರುವ ಅಕ್ರಮ ಅಂಡಾಣು ಜಾಲ ಪ್ರಕರಣಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ಭಾರತ್ ರಾಷ್ಟ್ರ ಸಮಿತಿ (ಬಿಆರ್​ಎಸ್​) ಕಾರ್ಯಾಧ್ಯಕ್ಷ ಕೆ.ಟಿ. ರಾಮರಾವ್ (ಕೆಟಿಆರ್) ಅವರ ಪತ್ನಿ ಕಲ್ವಕುಂಟ್ಲ ಶೈಲಿಮಾ ಅವರ ವಿರುದ್ಧ ಲುಕ್‌ಔಟ್ ಸುತ್ತೋಲೆ ಜಾರಿಗೊಳಿಸಲಾಗಿದೆ.",
-     "published_ts": 1798806804
-    },
-    {
-     "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/sports/cricket-news/mohammed-shami-politics-hasin-jahan-allegations-1279711.html",
-     "headline": "ಶಮಿ ಒಳ್ಳೆಯ ಗಂಡನೂ ಅಲ್ಲ, ತಂದೆಯೂ ಅಲ್ಲ; ಪತಿ ವಿರುದ್ಧ ಹಸಿನ್ ಜಹಾನ್ ಗಂಭೀರ ಆರೋಪ",
-     "summary": "ಮೊಹಮ್ಮದ್ ಶಮಿ ರಾಜಕೀಯ ಪ್ರವೇಶಕ್ಕೆ ಅವರ ಮಾಜಿ ಪತ್ನಿ ಹಸಿನ್ ಜಹಾನ್ ತೀವ್ರ ಆಕ್ಷೇಪ ವ್ಯಕ್ತಪಡಿಸಿದ್ದಾರೆ. ಶಮಿ ಉತ್ತಮ ಕ್ರಿಕೆಟಿಗ, ಆದರೆ ಒಳ್ಳೆಯ ವ್ಯಕ್ತಿಯಲ್ಲ, ಉತ್ತಮ ಪತಿಯಾಗಿ ಅಥವಾ ತಂದೆಯಾಗಿ ಸರಿ ಇಲ್ಲ ಎಂದು ಟೀಕಿಸಿದ್ದಾರೆ.",
-     "published_ts": 1798804150
-    },
-    {
-     "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/national/we-are-preparing-for-all-403-seats-up-congress-in-charge-rajendra-pal-gautam-says-1279718.html",
-     "headline": "’44 ಸ್ಥಾನಗಳನ್ನು ಒಪ್ಪಲಾಗದು, ಎಲ್ಲಾ 403 ಕ್ಷೇತ್ರಗಳಿಗೂ ಸಿದ್ಧತೆ’; ಎಸ್‌ಪಿ ಪ್ರಸ್ತಾಪ ತಿರಸ್ಕರಿಸಿದ ಕಾಂಗ್ರೆಸ್",
-     "summary": "ಮುಂಬರುವ 2027ರ ಉತ್ತರ ಪ್ರದೇಶ ವಿಧಾನಸಭಾ ಚುನಾವಣೆಗೆ ಸಮಾಜವಾದಿ ಪಕ್ಷ (ಎಸ್​ಪಿ) ಮತ್ತು ಕಾಂಗ್ರೆಸ್ ನಡುವಿನ ಸೀಟು ಹಂಚಿಕೆ ಮಾತುಕತೆಯಲ್ಲಿ ಬಿಕ್ಕಟ್ಟು ಮುಂದುವರಿದಿರುವ ಬೆನ್ನಲ್ಲೇ, \"ನಾವು ರಾಜ್ಯದ ಎಲ್ಲಾ 403 ವಿಧಾನಸಭಾ ಕ್ಷೇತ್ರಗಳಲ್ಲೂ ಸ್ಪರ್ಧಿಸಲು ಸಿದ್ಧತೆ ನಡೆಸುತ್ತಿದ್ದೇವೆ\" ಎಂದು ಉತ್ತರ ಪ್ರದೇಶ ಕಾಂಗ್ರೆಸ್ ಉಸ್ತುವಾರಿ ರಾಜೇಂದ್ರ ಪಾಲ್ ಗೌತಮ್ ಮಹತ್ವದ ಹೇಳಿಕೆ ನೀಡಿದ್ದಾರೆ.",
-     "published_ts": 1798804037
-    },
-    {
-     "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/national/pahalgam-terror-attack-hafiz-saeeds-trial-in-absentia-has-begun-says-nia-1279708.html",
-     "headline": "ಪಹಲ್ಗಾಮ್ ಭಯೋತ್ಪಾದಕ ದಾಳಿ ಪ್ರಕರಣ; ಹಫೀಜ್ ಸಯೀದ್ ವಿರುದ್ಧ ವಿಚಾರಣೆ ಆರಂಭಿಸಿದ ಎನ್‌ಐಎ",
-     "summary": "ಜಮ್ಮು ಮತ್ತು ಕಾಶ್ಮೀರದ ಪಹಲ್ಗಾಮ್‌ನಲ್ಲಿ 2025ರ ಏಪ್ರಿಲ್‌ನಲ್ಲಿ ನಡೆದ ಭಯೋತ್ಪಾದಕ ದಾಳಿಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಪಾಕಿಸ್ತಾನ ಮೂಲದ ಲಷ್ಕರ್-ಎ-ತೈಬಾ (ಎಲ್​ಇಟಿ) ಮುಖ್ಯಸ್ಥ ಹಫೀಜ್ ಸಯೀದ್ ಮತ್ತು ಆತನ ಇತರ ಸಹಚರರ ವಿರುದ್ಧ ರಾಷ್ಟ್ರೀಯ ತನಿಖಾ ಸಂಸ್ಥೆ (ಎನ್​ಐಎ) ವಿಚಾರಣೆಯನ್ನು ಆರಂಭಿಸಿದೆ. ಆರೋಪಿಗಳ ಅನುಪಸ್ಥಿತಿಯಲ್ಲೇ ಈ ವಿಚಾರಣೆ ನಡೆಯುತ್ತಿದೆ.",
-     "published_ts": 1798802660
     }
    ],
    "karnataka": [
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/videos/karnataka-government-releases-second-list-of-corporation-and-board-appointments-92-congress-leaders-get-posts-1279843.html",
-     "headline": "ವಿವಿಧ ನಿಗಮ-ಮಂಡಳಿ, ಪ್ರಾಧಿಕಾರಗಳಿಗೆ 2ನೇ ಪಟ್ಟಿ ಬಿಡುಗಡೆ: 92 ಕಾಂಗ್ರೆಸ್​ ಮುಖಂಡರಿಗೆ ಅವಕಾಶ",
-     "summary": "ಕರ್ನಾಟಕ ಸರ್ಕಾರವು ವಿವಿಧ ನಿಗಮ-ಮಂಡಳಿ ಹಾಗೂ ಪ್ರಾಧಿಕಾರಗಳಿಗೆ 92 ಕಾಂಗ್ರೆಸ್ ಮುಖಂಡರನ್ನು ನಿರ್ದೇಶಕರು ಮತ್ತು ಸದಸ್ಯರಾಗಿ ನೇಮಕ ಮಾಡಿದೆ. ಈ ಸಂಬಂಧ ಅಧಿಕೃತ ಆದೇಶ ಹೊರಡಿಸಲಾಗಿದ್ದು, ಸರ್ಕಾರದ ಅಧೀನ ಕಾರ್ಯದರ್ಶಿ ಪಟ್ಟಿಯನ್ನು ಬಿಡುಗಡೆ ಮಾಡಿದ್ದಾರೆ. ಇದು ನಿಗಮ-ಮಂಡಳಿ ನೇಮಕಾತಿಯ ಎರಡನೇ ಪಟ್ಟಿಯಾಗಿದೆ.",
-     "published_ts": 1798855119
+     "url": "https://tv9kannada.com/karnataka/dharwad/pralhad-joshi-slams-karnataka-congress-over-drought-relief-says-s1195-crore-sdrf-funds-unused-1280013.html",
+     "headline": "‘ಬರ ಪರಿಹಾರ ವಿಚಾರದಲ್ಲಿ ಕಾಂಗ್ರೆಸ್ ಆರೋಪ ಶುದ್ಧ ಸುಳ್ಳು, ರಾಜ್ಯದ ಖಾತೆಯಲ್ಲೇ 1,195 ಕೋಟಿ ರೂ. ಬಾಕಿ’: ಪ್ರಹ್ಲಾದ್ ಜೋಶಿ ವಾಗ್ದಾಳಿ",
+     "summary": "ಕರ್ನಾಟಕದ ಬರ ಪರಿಹಾರ ವಿಚಾರವಾಗಿ ಕಾಂಗ್ರೆಸ್ ಸರ್ಕಾರದ ವಿರುದ್ಧ ಕೇಂದ್ರ ಸಚಿವ ಪ್ರಹ್ಲಾದ್ ಜೋಶಿ ವಾಗ್ದಾಳಿ ನಡೆಸಿದ್ದಾರೆ. ಕೇಂದ್ರದ ವಿರುದ್ಧದ ಆರೋಪಗಳು ಶುದ್ಧ ಸುಳ್ಳು ಎಂದಿರುವ ಅವರು, ರಾಜ್ಯದ SDRF ಖಾತೆಯಲ್ಲೇ ₹1,195 ಕೋಟಿ ಹಣ ಬಳಕೆಯಾಗದೆ ಬಾಕಿ ಇದೆ ಎಂದು ಹೇಳಿದ್ದಾರೆ.",
+     "published_ts": 1798881624
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/videos/hemavathi-express-canal-project-section-144-imposed-in-tumakurus-gubbi-amidst-massive-protests-1279840.html",
-     "headline": "ಇಂದು ಶಾಲಾ-ಕಾಲೇಜುಗಳಿಗೆ ರಜೆ: ಹೇಮಾವತಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಕೆನಾಲ್ ಯೋಜನೆ ವಿರುದ್ಧ ಬೃಹತ್ ಪ್ರತಿಭಟನೆ",
-     "summary": "ತುಮಕೂರು ಜಿಲ್ಲೆಯ ಗುಬ್ಬಿ ತಾಲೂಕಿನಲ್ಲಿ ಹೇಮಾವತಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಕೆನಾಲ್ ಯೋಜನೆ ವಿರುದ್ಧ ಬೃಹತ್ ಪ್ರತಿಭಟನೆ ನಡೆಯಲಿದೆ. ಪರಿಸ್ಥಿತಿ ಉದ್ವಿಗ್ನಗೊಳ್ಳದಂತೆ ತಡೆಯಲು ಜಿಲ್ಲಾಡಳಿತವು ಗುಬ್ಬಿ ತಾಲೂಕಿನಾದ್ಯಂತ ನಿಷೇಧಾಜ್ಞೆ ಜಾರಿಗೊಳಿಸಿದೆ.",
-     "published_ts": 1798854091
+     "url": "https://tv9kannada.com/karnataka/bengaluru/bengaluru-gba-elections-draft-voter-list-2024-released-women-voters-lead-1279995.html",
+     "headline": "ಗ್ರೇಟರ್ ಬೆಂಗಳೂರು ಪ್ರಾಧಿಕಾರದ 5 ನಗರಪಾಲಿಕೆಗಳ ಕರಡು ಮತದಾರರ ಪಟ್ಟಿ ಪ್ರಕಟ; 49.78 ಲಕ್ಷ ಮತದಾರರಲ್ಲಿ ಮಹಿಳೆಯರದ್ದೇ ಮೇಲುಗೈ",
+     "summary": "ಗ್ರೇಟರ್ ಬೆಂಗಳೂರು ಪ್ರಾಧಿಕಾರ ಚುನಾವಣೆಗೆ ಕರಡು ಮತದಾರರ ಪಟ್ಟಿ ಬಿಡುಗಡೆಯಾಗಿದೆ. ಐದು ನಗರಪಾಲಿಕೆಗಳಲ್ಲಿ ಒಟ್ಟು 49.78 ಲಕ್ಷ ಮತದಾರರಿದ್ದು, ವಿಶೇಷವಾಗಿ ಮಹಿಳೆಯರ ಸಂಖ್ಯೆ ಪುರುಷರಿಗಿಂತ 1.54 ಲಕ್ಷ ಹೆಚ್ಚಿದೆ. ಆಕ್ಷೇಪಣೆ ಸಲ್ಲಿಸಲು ಜನವರಿ 9 ಕೊನೆಯ ದಿನಾಂಕವಾಗಿದ್ದು, ಅಂತಿಮ ಪಟ್ಟಿ ಜನವರಿ 27 ರಂದು ಪ್ರಕಟವಾಗಲಿದೆ.",
+     "published_ts": 1798878099
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/karnataka/mysuru/nhrc-issues-notice-to-mysuru-police-commissioner-over-head-constable-shivakumars-suspension-1279833.html",
-     "headline": "ಹನುಮ ಭಕ್ತಿಗೀತೆ ಹಾಡಿದ ಹೆಡ್‌ಕಾನ್ಸ್‌ಟೆಬಲ್ ಅಮಾನತು ಪ್ರಕರಣ: ಎನ್‌ಎಚ್‌ಆರ್‌ಸಿ ಎಂಟ್ರಿ, ಪೊಲೀಸ್ ಆಯುಕ್ತರಿಗೆ ನೋಟಿಸ್",
-     "summary": "ಹನುಮ ಜಯಂತಿ ಮೆರವಣಿಗೆಯಲ್ಲಿ ಭಕ್ತಿಗೀತೆ ಹಾಡಿದ್ದಕ್ಕೆ ಕರ್ತವ್ಯಲೋಪದ ಆರೋಪದಲ್ಲಿ ಅಮಾನತುಗೊಂಡಿದ್ದ ಮೈಸೂರು ಹೆಡ್‌ಕಾನ್ಸ್‌ಟೆಬಲ್ ಶಿವಕುಮಾರ್ ಪ್ರಕರಣಕ್ಕೆ ರಾಷ್ಟ್ರೀಯ ಮಾನವ ಹಕ್ಕುಗಳ ಆಯೋಗ ಎಂಟ್ರಿ ಕೊಟ್ಟಿದೆ.",
-     "published_ts": 1798853182
+     "url": "https://tv9kannada.com/videos/widespread-protest-erupts-in-gubbi-against-hemavathi-link-canal-project-shops-shut-section-144-imposed-1279974.html",
+     "headline": "“ನಮ್ಮ ನೀರು ನಮ್ಮ ಹಕ್ಕು” ಎಂದು ಸಿಡಿದೆದ್ದ ರೈತರು; ಗುಬ್ಬಿಯಲ್ಲಿ 1,000ಕ್ಕೂ ಹೆಚ್ಚು ಪೊಲೀಸರ ನಿಯೋಜನೆ, ಅಂಗಡಿಗಳು ಬಂದ್",
+     "summary": "ಗುಬ್ಬಿ ತಾಲೂಕಿನಲ್ಲಿ ಹೇಮಾವತಿ ಲಿಂಕ್ ಕೆನಾಲ್ ಕಾಮಗಾರಿ ವಿರೋಧಿಸಿ ಬೃಹತ್ ಪ್ರತಿಭಟನೆ ಭುಗಿಲೆದ್ದಿದೆ. ರೈತರು, ರಾಜಕೀಯ ನಾಯಕರು ಮತ್ತು ಸಂಘಟನೆಗಳ ಬೆಂಬಲದೊಂದಿಗೆ ಪಟ್ಟಣ ಸಂಪೂರ್ಣ ಬಂದ್ ಆಗಿದೆ.",
+     "published_ts": 1798875497
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/national/7-sabarimala-ayyappa-devotees-burnt-alive-as-truck-rams-2-cars-on-bengaluru-hyderabad-highway-1279824.html",
-     "headline": "ಬೆಂಗಳೂರು-ಹೈದರಾಬಾದ್ ಹೈವೇಯಲ್ಲಿ ಭೀಕರ ಅಪಘಾತ; 7 ಅಯ್ಯಪ್ಪಸ್ವಾಮಿ ಭಕ್ತರ ಸಜೀವ ದಹನ",
-     "summary": "ಹೈದರಾಬಾದ್-ಬೆಂಗಳೂರು ರಾಷ್ಟ್ರೀಯ ಹೆದ್ದಾರಿಯಲ್ಲಿ ಭೀಕರ ರಸ್ತೆ ಅಪಘಾತ ಸಂಭವಿಸಿದ್ದು, ವೇಗವಾಗಿ ಬಂದ ಲಾರಿಯೊಂದು ಕಾರುಗಳಿಗೆ ಡಿಕ್ಕಿ ಹೊಡೆದ ಪರಿಣಾಮ ಬೆಂಕಿ ಹೊತ್ತಿಕೊಂಡು ಮಕ್ಕಳು ಸೇರಿದಂತೆ 7 ಮಂದಿ ಶಬರಿಮಲೆ ಯಾತ್ರಿಕರು ಸಜೀವ ದಹನವಾಗಿರುವ ದಾರುಣ ಘಟನೆ ನಡೆದಿದೆ.",
-     "published_ts": 1798824850
+     "url": "https://tv9kannada.com/karnataka/mysuru/ex-minister-builds-temple-for-pet-monkey-chintu-with-idol-by-ram-lalla-sculptor-arun-yogiraj-marks-7th-death-anniversary-1279959.html",
+     "headline": "ಸಾಕು ಕೋತಿಗಾಗಿ ಗುಡಿ, ರಾಮಲಲ್ಲಾ ಶಿಲ್ಪಿ ಅರುಣ್ ಯೋಗಿರಾಜ್​ರಿಂದ ಮೂರ್ತಿ: ಸಾರಾ ಮಹೇಶ್-ಕೋತಿ ನಂಟಿನ ಹಿಂದಿದೆ ರೋಚಕ ಕಹಾನಿ",
+     "summary": "ಮಾಜಿ ಸಚಿವ ಸಾ.ರಾ.ಮಹೇಶ್ ಅವರು ಅಗಲಿದ ಸಾಕು ಕೋತಿ ಚಿಂಟು 7ನೇ ಪುಣ್ಯಸ್ಮರಣೆಯನ್ನು ಮೈಸೂರಿನ ದಟ್ಟಗಳ್ಳಿಯಲ್ಲಿರುವ ತಮ್ಮ ಜಮೀನಿನಲ್ಲಿ ಆಚರಿಸಿದ್ದಾರೆ. ಚಿಂಟು ನೆನಪಿಗಾಗಿ ಗುಡಿಲ ನಿರ್ಮಿಸಿ, ಹೋಮ ಹವನ ನಡೆಸುವುದರ ಜೊತೆಗೆ ಸಾವಿರಾರು ಜನರಿಗೆ ಊಟದ ವ್ಯವಸ್ಥೆ ಮಾಡಿದ್ದಾರೆ.",
+     "published_ts": 1798874628
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/karnataka/bengaluru/bengaluru-new-year-metro-bmtc-extended-service-boosts-revenue-by-crores-1279816.html",
-     "headline": "ಹೊಸ ವರ್ಷಾಚರಣೆಗೆ ಮ್ಯಾಡ್ ರಶ್; ಭರ್ಜರಿ ಲಾಭ ಮಾಡಿಕೊಂಡ ಬೆಂಗಳೂರಿನ ಬಸ್ಸು, ರೈಲುಗಳು",
-     "summary": "ಬೆಂಗಳೂರು ಹೊಸ ವರ್ಷಾಚರಣೆಗೆ ನಮ್ಮ ಮೆಟ್ರೋ ಮತ್ತು ಬಿಎಂಟಿಸಿ ತಮ್ಮ ಸೇವೆಗಳನ್ನು ತಡರಾತ್ರಿಯವರೆಗೂ ವಿಸ್ತರಿಸಿದ್ದವು. ಈ ವಿಶೇಷ ಸಾರಿಗೆ ವ್ಯವಸ್ಥೆಯಿಂದ ಜನರಿಗೆ ಅನುಕೂಲವಾಯಿತು ಹಾಗೂ ಎರಡೂ ಸಂಸ್ಥೆಗಳಿಗೆ ಭಾರಿ ಆದಾಯ ಹರಿದುಬಂತು.",
-     "published_ts": 1798823473
+     "url": "https://tv9kannada.com/videos/mild-earthquake-of-magnitude-2-9-hits-dakshina-kannada-at-126-am-tremors-felt-in-karnataka-kerala-border-villages-1279949.html",
+     "headline": "ದಕ್ಷಿಣ ಕನ್ನಡ ಜಿಲ್ಲೆಯಲ್ಲಿ ಮತ್ತೆ ಲಘು ಭೂಕಂಪನ: ಮಧ್ಯರಾತ್ರಿ 1:26ಕ್ಕೆ ಕಂಪಿಸಿದ ಭೂಮಿ",
+     "summary": "ದಕ್ಷಿಣ ಕನ್ನಡ ಜಿಲ್ಲೆಯಲ್ಲಿ ಮಧ್ಯರಾತ್ರಿ 1:26ಕ್ಕೆ ಲಘು ಭೂಕಂಪನ ಸಂಭವಿಸಿದೆ. ರಿಕ್ಟರ್ ಮಾಪಕದಲ್ಲಿ 2.9 ತೀವ್ರತೆ ದಾಖಲಾಗಿದ್ದು, ಭೂಮಿಯಿಂದ 10 ಕಿಲೋಮೀಟರ್ ಆಳದಲ್ಲಿ ಕಂಪನವಾಗಿದೆ. ಕೇರಳದ ಕಣ್ಣೂರಿನ ಉತ್ತರ ಭಾಗದಲ್ಲಿ ಕೇಂದ್ರ ಬಿಂದು ಪತ್ತೆಯಾಗಿದೆ. ಪದೇ ಪದೇ ಸಂಭವಿಸುತ್ತಿರುವ ಭೂಕಂಪನದಿಂದ ಸ್ಥಳೀಯರಲ್ಲಿ ಆತಂಕ ಹೆಚ್ಚಿದೆ.",
+     "published_ts": 1798871435
     }
    ],
    "international": [
+    {
+     "source": "TV9 Kannada",
+     "url": "https://tv9kannada.com/world/us-strikes-iran-trump-accuses-of-assassination-plots-chemical-weapons-1279979.html",
+     "headline": "ಇರಾನ್​ ಮೇಲೆ ಏಕಾಏಕಿ ಮತ್ತೆ ದಾಳಿ ಮಾಡಿದ್ದೇಕೆ? ಗಂಭೀರ ಆರೋಪದೊಂದಿಗೆ ಟ್ರಂಪ್ ಕೊಟ್ಟ ಸ್ಪಷ್ಟನೆ ಇಲ್ಲಿದೆ",
+     "summary": "ಅಮೆರಿಕದ ಅಧ್ಯಕ್ಷ ಡೊನಾಲ್ಡ್ ಟ್ರಂಪ್ ಹತ್ಯೆಗೆ ಸಂಚು ಮತ್ತು ರಾಸಾಯನಿಕ ಅಸ್ತ್ರಗಳ ಅಭಿವೃದ್ಧಿಯ ಗಂಭೀರ ಆರೋಪದ ಮೇಲೆ ಅಮೆರಿಕವು ಇರಾನ್ ವಿರುದ್ಧ ಮತ್ತೆ ಬೃಹತ್ ವೈಮಾನಿಕ ದಾಳಿಯನ್ನು ಆರಂಭಿಸಿದೆ. ಏಪ್ರಿಲ್ ಕದನ ವಿರಾಮದ ನಂತರ ಮಧ್ಯಪ್ರಾಚ್ಯದಲ್ಲಿ ಮತ್ತೆ ಯುದ್ಧದ ವಾತಾವರಣ ನಿರ್ಮಾಣವಾಗಿದೆ.",
+     "published_ts": 1798877075
+    },
+    {
+     "source": "TV9 Kannada",
+     "url": "https://tv9kannada.com/national/safety-of-indians-highest-priority-ready-to-contribute-towards-peace-pm-modis-message-on-new-us-iran-attacks-1279971.html",
+     "headline": "‘ಭಾರತೀಯರು, ನಾವಿಕರ ಸುರಕ್ಷತೆ ಮೊದಲ ಆದ್ಯತೆ’; ಪಶ್ಚಿಮ ಏಷ್ಯಾ ಯುದ್ಧದ ಬೆನ್ನಲ್ಲೇ ಪ್ರಧಾನಿ ಮೋದಿ ಕಳವಳ",
+     "summary": "ಪಶ್ಚಿಮ ಏಷ್ಯಾದಲ್ಲಿ ಮತ್ತೆ ತೀವ್ರಗೊಂಡಿರುವ ಮಿಲಿಟರಿ ಸಂಘರ್ಷದ ಕುರಿತು ಪ್ರಧಾನಮಂತ್ರಿ ನರೇಂದ್ರ ಮೋದಿ ಇಂದು ತೀವ್ರ ಕಳವಳ ವ್ಯಕ್ತಪಡಿಸಿದ್ದಾರೆ.",
+     "published_ts": 1798876301
+    },
+    {
+     "source": "TV9 Kannada",
+     "url": "https://tv9kannada.com/videos/israeli-fighter-jets-soar-over-central-israel-after-us-israel-joint-attack-against-iran-intensify-1279957.html",
+     "headline": "ಇರಾನ್ ಮೇಲೆ ದಾಳಿ; ಇಸ್ರೇಲ್ ವಾಯುಪಡೆಯ ಯುದ್ಧವಿಮಾನಗಳು ಟೇಕಾಫ್ ಆಗುವ ಮೊದಲ ವಿಡಿಯೋ ಬಿಡುಗಡೆ",
+     "summary": "ಅಮೆರಿಕ ಮತ್ತು ಇಸ್ರೇಲ್ ಜಂಟಿಯಾಗಿ ಇರಾನ್ ವಿರುದ್ಧ ಆರಂಭಿಸಿರುವ 'ಆಪರೇಷನ್ ಟ್ರೂ ಅಲಯನ್ಸ್' ಸೇನಾ ಕಾರ್ಯಾಚರಣೆಯ ಭಾಗವಾಗಿ, ಇಸ್ರೇಲ್ ರಕ್ಷಣಾ ಪಡೆಗಳು (IDF) ಇಸ್ರೇಲ್ ವಾಯುಪಡೆಯ ಯುದ್ಧವಿಮಾನಗಳು ಇರಾನ್ ಮೇಲೆ ದಾಳಿಗೆ ತೆರಳುತ್ತಿರುವ ಮೊದಲ ಅಧಿಕೃತ ವಿಡಿಯೋ ದೃಶ್ಯಾವಳಿಗಳನ್ನು ಬಿಡುಗಡೆ ಮಾಡಿವೆ.",
+     "published_ts": 1798872519
+    },
+    {
+     "source": "TV9 Kannada",
+     "url": "https://tv9kannada.com/world/indian-killed-in-dubai-by-interception-debris-of-missile-amid-us-iran-war-1279940.html",
+     "headline": "ಅಮೆರಿಕ-ಇರಾನ್ ಯುದ್ಧದ ವೇಳೆ ದುರಂತ; ದುಬೈನಲ್ಲಿ ಕ್ಷಿಪಣಿ ಅವಶೇಷ ಬಿದ್ದು ಭಾರತೀಯ ಸಾವು",
+     "summary": "ಅಮೆರಿಕ ಮತ್ತು ಇರಾನ್ ನಡುವಿನ ನಡೆಯುತ್ತಿರುವ ಸಂಘರ್ಷದ ನಡುವೆಯೇ, ಇಂದು ದುಬೈನಲ್ಲಿ ಕ್ಷಿಪಣಿಯ ಅವಶೇಷಗಳು ಬಿದ್ದ ಪರಿಣಾಮ ಭಾರತೀಯ ಪ್ರಜೆಯೊಬ್ಬರು ಪ್ರಾಣ ಕಳೆದುಕೊಂಡಿದ್ದಾರೆ. ಮೃತಪಟ್ಟವರ ಗುರುತನ್ನು ಇನ್ನೂ ಬಹಿರಂಗಪಡಿಸಲಾಗಿಲ್ಲ. ಈ ನಡುವೆ, ಈ ಘಟನೆಯಲ್ಲಿ ಇತರ ಇಬ್ಬರು ಗಾಯಗೊಂಡಿದ್ದು, ಅವರಿಗೆ ವೈದ್ಯಕೀಯ ನೆರವು ನೀಡಲಾಗುತ್ತಿದೆ.",
+     "published_ts": 1798869946
+    },
+    {
+     "source": "TV9 Kannada",
+     "url": "https://tv9kannada.com/world/time-has-come-to-create-a-new-reality-in-middle-east-us-and-israel-launch-joint-campaign-against-iran-1279930.html",
+     "headline": "ಇರಾನ್ ವಿರುದ್ಧ ಅಮೆರಿಕ-ಇಸ್ರೇಲ್ ಜಂಟಿ ಕಾರ್ಯಾಚರಣೆ; ‘ಮಧ್ಯಪ್ರಾಚ್ಯದಲ್ಲಿ ಹೊಸ ವಾಸ್ತವ ಸೃಷ್ಟಿಸುವ ಸಮಯ ಬಂದಿದೆ’ ಎಂದ ಐಸೆನ್‌ಕೋಟ್",
+     "summary": "10 ತಿಂಗಳಿಂದ ಇರಾನ್-ಇಸ್ರೇಲ್-ಅಮೆರಿಕದ ನಡುವೆ ನಡೆಯುತ್ತಿರುವ ಸಂಘರ್ಷದಲ್ಲಿ ಕೆಲವು ತಿಂಗಳುಗಳ ವಿರಾಮದ ನಂತರ, ಅಮೆರಿಕ ಮತ್ತು ಇಸ್ರೇಲ್ ಇಂದು ಇರಾನ್ ವಿರುದ್ಧ ಹೊಸ ಜಂಟಿ ದಾಳಿಗಳನ್ನು ನಡೆಸಿದ್ದು, ದೊಡ್ಡ ಮಟ್ಟದ ಸೇನಾ ಕಾರ್ಯಾಚರಣೆಯನ್ನು ಕೈಗೆತ್ತಿಕೊಂಡಿವೆ.",
+     "published_ts": 1798868720
+    },
+    {
+     "source": "TV9 Kannada",
+     "url": "https://tv9kannada.com/national/india-says-committed-to-boosting-friendly-ties-with-the-maldives-after-muizzus-control-jibe-1279908.html",
+     "headline": "‘ಮಾಲ್ಡೀವ್ಸ್‌ನೊಂದಿಗೆ ದೀರ್ಘಕಾಲೀನ ಮತ್ತು ಸ್ನೇಹಪರ ಸಂಬಂಧ ಬಲಪಡಿಸಲು ಬದ್ಧ’; ಭಾರತದ ಸ್ಪಷ್ಟನೆ",
+     "summary": "ಮಾಲ್ಡೀವ್ಸ್ ಅಧ್ಯಕ್ಷ ಮೊಹಮ್ಮದ್ ಮುಯಿಝು ಅವರು 'ನೆರೆಯ ರಾಷ್ಟ್ರ'ವೊಂದು ತಮ್ಮ ದೇಶದ ಆಂತರಿಕ ವ್ಯವಹಾರಗಳಲ್ಲಿ ಹಸ್ತಕ್ಷೇಪ ನಡೆಸಲು ಯತ್ನಿಸುತ್ತಿದೆ ಎಂದು ಮಾಡಿದ ಟೀಕೆಯ ಬೆನ್ನಲ್ಲೇ, ಭಾರತ ಶುಕ್ರವಾರ ಪ್ರತಿಕ್ರಿಯೆ ನೀಡಿದ್ದು, ಮಾಲ್ಡೀವ್ಸ್‌ನೊಂದಿಗಿನ 'ಸ್ನೇಹಪರ ಮತ್ತು ದೀರ್ಘಕಾಲೀನ' ಸಂಬಂಧಗಳನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳಲು ಹಾಗೂ ಮತ್ತಷ್ಟು ಬಲಪಡಿಸಲು ಭಾರತ ಬದ್ಧವಾಗಿದೆ ಎಂದು ಸ್ಪಷ್ಟಪಡಿಸಿದೆ.",
+     "published_ts": 1798865349
+    },
+    {
+     "source": "TV9 Kannada",
+     "url": "https://tv9kannada.com/world/us-israel-attack-iran-mother-of-all-bombs-used-khamenei-targeted-middle-east-war-1279888.html",
+     "headline": "ಇರಾನ್ ಮೇಲೆ ಅಮೆರಿಕ-ಇಸ್ರೇಲ್ ಭೀಕರ ದಾಳಿ:’ಮದರ್ ಆಫ್ ಆಲ್ ಬಾಂಬ್ಸ್’ ಪ್ರಯೋಗ ; ಸುಪ್ರೀಂ ಲೀಡರ್ ಮೊಜ್ತಬಾ ಖಮೇನಿ ಟಾರ್ಗೆಟ್",
+     "summary": "ಅಮೆರಿಕ ಮತ್ತು ಇಸ್ರೇಲ್ ಇರಾನ್ ಮೇಲೆ \"ಮದರ್ ಆಫ್ ಆಲ್ ಬಾಂಬ್ಸ್\" ಬಳಸಿ ಭೀಕರ ವೈಮಾನಿಕ ದಾಳಿ ನಡೆಸಿವೆ. ಸುಪ್ರೀಂ ಲೀಡರ್ ಮೊಜ್ತಬಾ ಖಮೇನಿ ಅವರನ್ನು ಗುರಿಯಾಗಿಸಲಾಗಿದ್ದು, ಹಲವೆಡೆ ಸ್ಫೋಟಗಳು ಸಂಭವಿಸಿವೆ. ಇದಕ್ಕೆ ಪ್ರತಿಯಾಗಿ, ಇರಾನ್ ಅಮೆರಿಕ-ಇಸ್ರೇಲ್ ನೆಲೆಗಳ ಮೇಲೆ ಕ್ಷಿಪಣಿ-ಡ್ರೋನ್ ದಾಳಿ ನಡೆಸಿ ಪ್ರತಿದಾಳಿ ಆರಂಭಿಸಿದೆ.",
+     "published_ts": 1798861478
+    },
     {
      "source": "TV9 Kannada",
      "url": "https://tv9kannada.com/national/india-condemns-pakistans-allegations-of-interference-in-bangladesh-1279812.html",
@@ -830,30 +879,23 @@
      "headline": "ನಾನು ಬದುಕಿರಬೇಕು, ಮನೆಗೆ ಮರಳಬೇಕು: ಕಾಂಬೋಡಿಯಾ ಸ್ಕ್ಯಾಮ್ ಜಾಲದಿಂದ ಪಾರಾಗಲು ಚಾಟ್​ಜಿಪಿಟಿ ನೆರವು ಕೇಳಿದ ವ್ಯಕ್ತಿ",
      "summary": "ಕಾಂಬೋಡಿಯಾದ ಸೈಬರ್ ವಂಚನೆ ಜಾಲದಲ್ಲಿ ಸಿಲುಕಿದ ಚೀನಾ ವ್ಯಕ್ತಿ ಚೆಂಗ್, ಚಾಟ್​ಜಿಪಿಟಿ ಸಹಾಯದಿಂದ ಗುಲಾಮಗಿರಿಯಿಂದ ಪಾರಾದ ರೋಚಕ ಕಥೆ ಇದು. ಕೆಲಸದ ಆಮಿಷವೊಡ್ಡಿ ಕರೆತಂದು, ಮಾನವ ಕಳ್ಳಸಾಗಣೆ ಮತ್ತು ಎಐ ಆಧಾರಿತ ವಂಚನೆಗೆ ಬಳಸಲಾಗುತ್ತಿತ್ತು. ಚಾಟ್​ಜಿಪಿಟಿಯ ಸಲಹೆ ಪಡೆದು ಚೆಂಗ್ ಅಪಾಯಕಾರಿ ಸನ್ನಿವೇಶದಿಂದ ಹೊರಬಂದರು.",
      "published_ts": 1798795711
-    },
-    {
-     "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/world/iran-explosions-reported-us-denies-attack-amid-rising-middle-east-tensions-1279539.html",
-     "headline": "ದಕ್ಷಿಣ ಇರಾನ್‌ನಲ್ಲಿ ಸ್ಫೋಟದ ಸದ್ದು: ದಾಳಿ ವರದಿಯನ್ನು ತಳ್ಳಿಹಾಕಿದ ಅಮೆರಿಕ, ಇರಾನ್",
-     "summary": "ದಕ್ಷಿಣ ಇರಾನ್‌ನಲ್ಲಿ ಸ್ಫೋಟದ ಸದ್ದು ಕೇಳಿದ್ದು, ಅಮೆರಿಕ ಮತ್ತು ಇರಾನ್ ಎರಡೂ ವೈಮಾನಿಕ ದಾಳಿ ವರದಿಗಳನ್ನು ತಳ್ಳಿಹಾಕಿವೆ. ಇದೇ ವೇಳೆ, ಓಮಾನ್ ಬಳಿ ಟ್ಯಾಂಕರ್‌ಗೆ ಉತ್ಕ್ಷೇಪಕ ಅಪ್ಪಳಿಸಿದ್ದು, ಮಧ್ಯಪ್ರಾಚ್ಯದಲ್ಲಿ ಆತಂಕ ಹೆಚ್ಚಿಸಿದೆ. ಇವೆರಡಕ್ಕೂ ಸಂಬಂಧವಿಲ್ಲ ಎನ್ನಲಾಗಿದ್ದರೂ, ಹಾರ್ಮುಜ್ ಜಲಸಂಧಿಯ ಭದ್ರತೆ ಕುರಿತು ಪ್ರಶ್ನೆಗಳು ಮೂಡಿವೆ.",
-     "published_ts": 1798779895
-    },
-    {
-     "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/world/bangladesh-youth-organ-trafficking-job-scam-lures-to-pakistan-for-forced-kidney-removal-1279527.html",
-     "headline": "ಉದ್ಯೋಗದ ಆಮಿಷವೊಡ್ಡಿ ಬಾಂಗ್ಲಾದೇಶದ ಯುವಕರನ್ನು ಪಾಕಿಸ್ತಾನಕ್ಕೆ ಕರೆದೊಯ್ದು ಕಿಡ್ನಿ ಕದ್ದ ಗ್ಯಾಂಗ್",
-     "summary": "ವಿದೇಶದಲ್ಲಿ ಉತ್ತಮ ಉದ್ಯೋಗದ ಆಮಿಷವೊಡ್ಡಿ ಬಾಂಗ್ಲಾದೇಶದ ಯುವಕರನ್ನು ಪಾಕಿಸ್ತಾನಕ್ಕೆ ಕರೆದೊಯ್ದು, ಬಲವಂತವಾಗಿ ಅವರ ಮೂತ್ರಪಿಂಡಗಳನ್ನು ಕದಿಯುವ ಆಘಾತಕಾರಿ ಜಾಲ ಬಯಲಾಗಿದೆ. ತಿಂಗಳಿಗೆ 750 ಡಾಲರ್ ಸಂಬಳದ ಸುಳ್ಳು ಭರವಸೆ ನೀಡಿ, ವೈದ್ಯಕೀಯ ವೀಸಾದ ನೆಪದಲ್ಲಿ ಅಂಗಾಂಗ ಕಸಿ ಮಾಡಲಾಗುತ್ತಿದೆ.",
-     "published_ts": 1798778333
-    },
-    {
-     "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/world/trumps-copper-tariff-15percent-duty-on-imports-us-industry-boost-or-global-shock-1279480.html",
-     "headline": "ತಾಮ್ರ ಆಮದಿನ ಮೇಲೆ ಟ್ರಂಪ್ ಶೇ.15 ಸುಂಕ ಅಸ್ತ್ರ: 2028ರಿಂದ ಶೇ.30ಕ್ಕೆ ಏರಿಕೆ",
-     "summary": "ಡೊನಾಲ್ಡ್ ಟ್ರಂಪ್ ಅಮೆರಿಕಕ್ಕೆ ಆಮದಾಗುವ ತಾಮ್ರ ಮತ್ತು ಮಿಶ್ರಲೋಹಗಳ ಮೇಲೆ 15% ಸುಂಕ ವಿಧಿಸಿದ್ದಾರೆ. 2028ರ ವೇಳೆಗೆ ಇದು ಶೇ.30 ಕ್ಕೆ ಏರಲಿದೆ. ಅಮೆರಿಕದ ತಾಮ್ರ ಉದ್ಯಮ ಬಲಪಡಿಸುವುದು, ವಿದೇಶಿ ಅವಲಂಬನೆ ಕಡಿಮೆ ಮಾಡುವುದು ಮತ್ತು ದೇಶೀಯ ಉತ್ಪಾದನೆಗೆ ಉತ್ತೇಜನ ನೀಡುವುದು ಇದರ ಉದ್ದೇಶ.",
-     "published_ts": 1798769917
     }
    ],
    "business": [
+    {
+     "source": "TV9 Kannada",
+     "url": "https://tv9kannada.com/business/iran-us-conflict-global-oil-prices-soar-indias-economy-faces-major-impact-1279955.html",
+     "headline": "ಇರಾನ್-ಅಮೆರಿಕ ಸಂಘರ್ಷದಿಂದ ಮತ್ತೆ ತೈಲ ಬೆಲೆ ಏರಿಕೆ ಭೀತಿ; ಬ್ಯಾರೆಲ್‌ಗೆ 100 ಡಾಲರ್ ದಾಟಿದರೆ ಭಾರತದ ಆರ್ಥಿಕತೆ ಮೇಲೆ ಏನು ಪರಿಣಾಮ?",
+     "summary": "ಇರಾನ್-ಅಮೆರಿಕ ಸಂಘರ್ಷದಿಂದ ಜಾಗತಿಕ ಕಚ್ಚಾ ತೈಲ ಬೆಲೆಗಳು ಬ್ಯಾರೆಲ್‌ಗೆ 100 ಡಾಲರ್ ದಾಟುವ ಸಾಧ್ಯತೆಯಿದೆ. ಕೊಲ್ಲಿ ರಾಷ್ಟ್ರಗಳಿಗೆ ಯುದ್ಧ ವ್ಯಾಪಿಸಿದರೆ ಜಾಗತಿಕ ಪೂರೈಕೆಗೆ ಭಾರಿ ಹೊಡೆತ ಬೀಳಲಿದೆ. ಆಮದು ತೈಲದ ಮೇಲೆ ಹೆಚ್ಚು ಅವಲಂಬಿತವಾಗಿರುವ ಭಾರತಕ್ಕೆ ಇದು ಆರ್ಥಿಕವಾಗಿ ದೊಡ್ಡ ಹೊಡೆತ.",
+     "published_ts": 1798872606
+    },
+    {
+     "source": "TV9 Kannada",
+     "url": "https://tv9kannada.com/national/bank-of-maharashtra-cyber-fraud-92-54-cr-scam-reveals-china-crypto-link-1279953.html",
+     "headline": "ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರ 92.54 ಕೋಟಿ ರೂ. ಸೈಬರ್ ವಂಚನೆ: ಚೀನಾ ಲಿಂಕ್‌ ಹೊಂದಿರುವ ಶ್ರುತಿ ಬಾಫ್ನಾ ಯಾರು? ಸಂಪೂರ್ಣ ವಿವರ ಇಲ್ಲಿದೆ",
+     "summary": "ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರದಲ್ಲಿ ನಡೆದ 92.54 ಕೋಟಿ ರೂ. ಸೈಬರ್ ವಂಚನೆಯ ಪ್ರಕರಣಕ್ಕೆ ಅಂತಾರಾಷ್ಟ್ರೀಯ ತಿರುವು ಸಿಕ್ಕಿದೆ. ಪುಣೆಯ ಶ್ರುತಿ ಬಾಫ್ನಾ ಚೀನೀ ಪ್ರಜೆಗಳಿಗೆ ಬ್ಯಾಂಕ್ ಖಾತೆ ಹಂಚಿ, ಕ್ರಿಪ್ಟೋಕರೆನ್ಸಿ ಪಡೆದು, ಅದನ್ನು ಹವಾಲಾ ಮೂಲಕ ನಗದಾಗಿ ಪರಿವರ್ತಿಸಿದ್ದಾರೆ.",
+     "published_ts": 1798872478
+    },
     {
      "source": "TV9 Kannada",
      "url": "https://tv9kannada.com/business/boarding-pass-stamping-ended-digital-pass-allowed-key-changes-in-rules-at-immigration-counter-1279764.html",
@@ -895,23 +937,16 @@
      "headline": "ಹೊಸ ವರ್ಷಕ್ಕೆ ವಿಮಾನಯಾನ ಸಂಸ್ಥೆಗಳಿಗೆ ಗುಡ್‌ನ್ಯೂಸ್: ಜೆಟ್ ಇಂಧನ ದರ ಲೀಟರ್‌ಗೆ 19.68 ರೂ. ಇಳಿಕೆ",
      "summary": "ಹೊಸ ವರ್ಷದ ಆರಂಭದಲ್ಲಿ ಜೆಟ್ ಇಂಧನ (ATF) ದರ 19.68 ರೂ. ಲೀಟರ್ ಇಳಿಕೆಯಾಗಿದ್ದು, ವಿಮಾನಯಾನ ಸಂಸ್ಥೆಗಳಿಗೆ ಸಿಹಿ ಸುದ್ದಿಯಾಗಿದೆ. ಇದರಿಂದ ವಿಮಾನಯಾನ ಸಂಸ್ಥೆಗಳ ನಿರ್ವಹಣಾ ವೆಚ್ಚ ಕಡಿಮೆಯಾಗಿ, ಭವಿಷ್ಯದಲ್ಲಿ ವಿಮಾನ ಟಿಕೆಟ್ ದರ ಇಳಿಕೆಯಾಗುವ ಸಾಧ್ಯತೆಯಿದೆ.",
      "published_ts": 1798776221
-    },
-    {
-     "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/business/aadhaar-email-update-on-mobile-app-fee-waiver-extended-to-2027-dec-31st-1279447.html",
-     "headline": "ಆಧಾರ್ ಇಮೇಲ್ ಅಪ್​ಡೇಟ್; ಮೊಬೈಲ್ ಆ್ಯಪ್​ನಲ್ಲಿ ಶುಲ್ಕ ವಿನಾಯಿತಿ ಸೌಲಭ್ಯ ಒಂದು ವರ್ಷ ವಿಸ್ತರಣೆ",
-     "summary": "ಆಧಾರ್ ಆ್ಯಪ್​ನಲ್ಲಿ ಶುಲ್ಕರಹಿತವಾಗಿ ಇಮೇಲ್ ಅಪ್​ಡೇಟ್ ಮಾಡಲು 2026ರ ಡಿಸೆಂಬರ್ 31ರವರೆಗೂ ಇದ್ದ ಕಾಲಾವಕಾಶ ವಿಸ್ತರಿಸಲಾಗಿದೆ. 2027ರ ಡಿಸೆಂಬರ್ 31ರವರೆಗೂ 75 ರೂ ಶುಲ್ಕ ಕಟ್ಟದೆಯೇ ಇಮೇಲ್ ಅಪ್​ಡೇಟ್ ಮಾಡಲು ಅವಕಾಶ ಕೊಡಲಾಗಿದೆ. ಆಧಾರ್ ಮೊಬೈಲ್ ಆ್ಯಪ್​ನಲ್ಲಿ 56 ಲಕ್ಷಕ್ಕೂ ಅಧಿಕ ಬಳಕೆದಾರರು ಇಮೇಲ್ ಅಪ್​ಡೇಟ್ ಮಾಡಿದ್ದಾರೆ.",
-     "published_ts": 1798740640
-    },
-    {
-     "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/business/government-announces-interest-rates-for-post-office-small-savings-schemes-including-ppf-ssy-and-others-1279402.html",
-     "headline": "ಪಿಪಿಎಫ್ ಇತ್ಯಾದಿ ಸಣ್ಣ ಉಳಿತಾಯ ಯೋಜನೆಗಳು: 2027ರ ಜನವರಿ-ಮಾರ್ಚ್ ಕ್ವಾರ್ಟರ್​ಗೆ ಬಡ್ಡಿದರ ಪ್ರಕಟ",
-     "summary": "ಅಂಚೆ ಕಚೇರಿ ಸಣ್ಣ ಉಳಿತಾಯ ಯೋಜನೆಗಳಿಗೆ ಈ ಹಣಕಾಸು ವರ್ಷದ ಕೊನೆಯ ತ್ರೈಮಾಸಿಕ ಅವಧಿಗೆ ಬಡ್ಡಿದರಗಳನ್ನು ಸರ್ಕಾರ ಪ್ರಕಟಿಸಿದೆ. ಪಿಪಿಎಫ್, ಸುಕನ್ಯಾ ಸಮೃದ್ಧಿ ಯೋಜನೆ, ಕಿಸಾನ್ ವಿಕಾಸ್ ಪತ್ರ, ಹಿರಿಯ ನಾಗರಿಕರ ಉಳಿತಾಯ ಯೋಜನೆ ಮೊದಲಾದ ಸೇವಿಂಗ್ಸ್ ಸ್ಕೀಮ್ಸ್​ಗೆ ಬಡ್ಡಿದರ ನಿಗದಿ ಮಾಡಲಾಗಿದೆ.",
-     "published_ts": 1798729494
     }
    ],
    "technology": [
+    {
+     "source": "Gizbot Kannada",
+     "url": "https://kannada.gizbot.com/news/vi-97-unlimited-weekend-data-plan-benefits-fup-guide-2027-011-53299.html",
+     "headline": "Vi ₹97 ಅನ್‌ಲಿಮಿಟೆಡ್ ಡೇಟಾ ಪ್ಲಾನ್: ರೀಚಾರ್ಜ್ ಮಾಡುವ ಮುನ್ನ ಈ ಸತ್ಯ ತಿಳಿಯಿರಿ!",
+     "summary": "Thinking about the Vi ₹97 unlimited weekend data plan? ರೀಚಾರ್ಜ್ ಮಾಡುವ ಮುನ್ನ ಈ ಪ್ಲಾನ್‌ನ ಮಿತಿಗಳು ಮತ್ತು ನಿಯಮಗಳನ್ನು ತಿಳಿದುಕೊಳ್ಳುವುದು ಬಹಳ ಮುಖ್ಯ.",
+     "published_ts": 1798867926
+    },
     {
      "source": "Gizbot Kannada",
      "url": "https://kannada.gizbot.com/news/amazon-flipkart-bank-offers-fix-offer-not-applied-errors-2027-011-53289.html",
@@ -925,206 +960,150 @@
      "headline": "ಏರ್‌ಟೆಲ್ ಬಳಕೆದಾರರಿಗೆ ಶಾಕ್: ₹39 ಡೇಟಾ ಪ್ಯಾಕ್ ವ್ಯಾಲಿಡಿಟಿ ಕಡಿತ, OTT ಪ್ಲಾನ್ ಬೆಲೆ ಏರಿಕೆ!",
      "summary": "Airtel has updated its prepaid plans in 2027, reducing the validity of the ₹39 data booster and increasing the 'Housefull' OTT pack price. ಏರ್‌ಟೆಲ್‌ನ ಈ ಹೊಸ ಬದಲಾವಣೆಗಳು ನಿಮ್ಮ ರೀಚಾರ್ಜ್ ವೆಚ್ಚದ ಮೇಲೆ ಹೇಗೆ ಪರಿಣಾಮ ಬೀರುತ್ತವೆ ಎಂಬುದನ್ನು ಇಲ್ಲಿ ತಿಳಿಯಿರಿ.",
      "published_ts": 1798780281
-    },
-    {
-     "source": "Gizbot Kannada",
-     "url": "https://kannada.gizbot.com/news/hdfc-easyemi-amazon-offers-ending-dec-31-2026-how-to-claim-instant-discount-011-53275.html",
-     "headline": "ಅಮೆಜಾನ್‌ನಲ್ಲಿ HDFC ಆಫರ್ ಇಂದೇ ಕೊನೆ: ಶಾಪಿಂಗ್ ಮಾಡುವ ಮುನ್ನ ಈ 5 ತಪ್ಪು ಮಾಡಬೇಡಿ!",
-     "summary": "Don't miss the HDFC EasyEMI discount on Amazon ending tonight. ಅಮೆಜಾನ್‌ನಲ್ಲಿ ಶಾಪಿಂಗ್ ಮಾಡುವಾಗ ಡಿಸ್ಕೌಂಟ್ ಪಡೆಯಲು ಈ 5 ಪ್ರಮುಖ ಟಿಪ್ಸ್ ಮತ್ತು ಚೆಕ್‌ಲಿಸ್ಟ್ ತಪ್ಪದೇ ಪಾಲಿಸಿ.",
-     "published_ts": 1798717337
-    },
-    {
-     "source": "Gizbot Kannada",
-     "url": "https://kannada.gizbot.com/news/airtel-recharge-plan-changes-2026-39-data-pack-validity-cut-300-ott-voucher-hike-011-53263.html",
-     "headline": "ಏರ್‌ಟೆಲ್ ಬಳಕೆದಾರರೇ ಎಚ್ಚರ! ₹39 ಡೇಟಾ ಪ್ಯಾಕ್ ಮತ್ತು ₹300 ಒಟಿಟಿ ವೋಚರ್‌ನಲ್ಲಿ ಸೈಲೆಂಟ್ ಬದಲಾವಣೆ",
-     "summary": "Airtel has silently updated its recharge plans, reducing validity for the ₹39 data pack and increasing the OTT voucher price. ರೀಚಾರ್ಜ್ ಮಾಡುವ ಮುನ್ನ ಈ ಬದಲಾವಣೆಗಳನ್ನು ಗಮನಿಸಿ, ಇಲ್ಲದಿದ್ದರೆ ನಿಮ್ಮ ಹಣ ವ್ಯರ್ಥವಾಗಬಹುದು.",
-     "published_ts": 1798693335
-    },
-    {
-     "source": "Gizbot Kannada",
-     "url": "https://kannada.gizbot.com/news/amazon-flipkart-bank-offers-ending-dec-30-2026-checkout-traps-011-53257.html",
-     "headline": "ಅಮೆಜಾನ್, ಫ್ಲಿಪ್‌ಕಾರ್ಟ್ ಆಫರ್‌ಗಳು: ಡಿಸೆಂಬರ್ 30 ರಂದು ಮುಗಿಯುವ ಡೀಲ್‌ಗಳ ಬಗ್ಗೆ ಎಚ್ಚರ, ಇಲ್ಲದಿದ್ದರೆ ನಷ್ಟ!",
-     "summary": "Don't miss out on major savings before the year ends. ಅಮೆಜಾನ್ ಮತ್ತು ಫ್ಲಿಪ್‌ಕಾರ್ಟ್‌ನಲ್ಲಿ ಡಿಸೆಂಬರ್ 30, 2026 ರಂದು ಮುಕ್ತಾಯಗೊಳ್ಳುವ ಬ್ಯಾಂಕ್ ಆಫರ್‌ಗಳು ಮತ್ತು ಇಎಂಐ ಡೀಲ್‌ಗಳ ಬಗ್ಗೆ ಸಂಪೂರ್ಣ ಮಾಹಿತಿ ಇಲ್ಲಿದೆ.",
-     "published_ts": 1798630340
-    },
-    {
-     "source": "Gizbot Kannada",
-     "url": "https://kannada.gizbot.com/news/jio-discontinues-popular-199-prepaid-plan-best-alternatives-2026-011-53251.html",
-     "headline": "ಜಿಯೋ ಗ್ರಾಹಕರಿಗೆ ಶಾಕ್: ಜನಪ್ರಿಯ ₹199 ಪ್ಲಾನ್ ಸ್ಥಗಿತ, ಈಗ ಯಾವುದು ಬೆಸ್ಟ್ ಆಯ್ಕೆ?",
-     "summary": "Reliance Jio has quietly discontinued its popular ₹199 prepaid plan, forcing users to switch to costlier options. ಜಿಯೋದ ಈ ಹಠಾತ್ ಬದಲಾವಣೆಯಿಂದ ನಿಮ್ಮ ಮಂತ್ಲಿ ಬಜೆಟ್ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಲಿದ್ದು, ಈಗಿರುವ ಬೆಸ್ಟ್ ಪ್ಲಾನ್‌ಗಳ ಮಾಹಿತಿ ಇಲ್ಲಿದೆ.",
-     "published_ts": 1798607530
-    },
-    {
-     "source": "Gizbot Kannada",
-     "url": "https://kannada.gizbot.com/news/flipkart-bank-offers-2026-icici-instant-discount-vs-sbi-cashback-011-53237.html",
-     "headline": "ಫ್ಲಿಪ್‌ಕಾರ್ಟ್ ಆಫರ್: ಐಸಿಐಸಿಐ ಇನ್‌ಸ್ಟಂಟ್ ಡಿಸ್ಕೌಂಟ್ vs ಎಸ್‌ಬಿಐ ಕ್ಯಾಶ್‌ಬ್ಯಾಕ್, ಯಾವುದು ಲಾಭದಾಯಕ?",
-     "summary": "Confused by Flipkart bank offers? Learn the difference between instant discounts and cashback before you buy. ಫ್ಲಿಪ್‌ಕಾರ್ಟ್‌ನಲ್ಲಿ ಮೊಬೈಲ್ ಖರೀದಿಸುವಾಗ ಐಸಿಐಸಿಐ ಮತ್ತು ಎಸ್‌ಬಿಐ ಆಫರ್‌ಗಳ ನಡುವಿನ ವ್ಯತ್ಯಾಸವನ್ನು ಇಲ್ಲಿ ತಿಳಿಯಿರಿ.",
-     "published_ts": 1798546328
-    },
-    {
-     "source": "Gizbot Kannada",
-     "url": "https://kannada.gizbot.com/news/bsnl-107-recharge-plan-2026-validity-changes-and-warnings-011-53231.html",
-     "headline": "BSNL ₹107 ಪ್ಲಾನ್: ರೀಚಾರ್ಜ್ ಮಾಡುವ ಮುನ್ನ ಈ ಎಚ್ಚರಿಕೆ ಮರೆಯದಿರಿ, ಇಲ್ಲದಿದ್ದರೆ ಸಿಮ್ ಬಂದ್!",
-     "summary": "Thinking of the BSNL ₹107 recharge? Don't pay until you check these critical validity changes for 2026. ರೀಚಾರ್ಜ್ ಮಾಡುವ ಮುನ್ನ ನಿಮ್ಮ ಸಿಮ್ ವ್ಯಾಲಿಡಿಟಿ ಮತ್ತು ಪ್ಲಾನ್ ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸುವುದು ಅತ್ಯಗತ್ಯ.",
-     "published_ts": 1798521741
-    },
-    {
-     "source": "Gizbot Kannada",
-     "url": "https://kannada.gizbot.com/news/amazon-payday-sale-december-2026-calculate-final-price-avoid-payment-traps-011-53223.html",
-     "headline": "ಅಮೆಜಾನ್ ಸೇಲ್: ಆಫರ್ ಬೆಲೆ ನೋಡಿ ಮೋಸ ಹೋಗ್ಬೇಡಿ, ಪೇಮೆಂಟ್ ಮಾಡುವ ಮುನ್ನ ಈ ಲೆಕ್ಕಾಚಾರ ಮಿಸ್ ಮಾಡ್ಬೇಡಿ!",
-     "summary": "Don't get fooled by Amazon's effective price claims during the December 2026 sale. ಅಮೆಜಾನ್ ಸೇಲ್‌ನಲ್ಲಿ ಬ್ಯಾಂಕ್ ಆಫರ್ ಮತ್ತು ಕೂಪನ್‌ಗಳನ್ನು ಸರಿಯಾಗಿ ಲೆಕ್ಕ ಹಾಕಿ ಹಣ ಉಳಿಸುವುದು ಹೇಗೆ ಎಂದು ತಿಳಿಯಿರಿ.",
-     "published_ts": 1798459340
-    },
-    {
-     "source": "Gizbot Kannada",
-     "url": "https://kannada.gizbot.com/news/jio-unlimited-5g-recharge-rules-2026-is-349-plan-mandatory-011-53217.html",
-     "headline": "ಜಿಯೋ ಅನ್‌ಲಿಮಿಟೆಡ್ 5ಜಿ: ₹349 ಪ್ಲಾನ್ ಕಡ್ಡಾಯವೇ? ಕಡಿಮೆ ಖರ್ಚಿನಲ್ಲಿ ಪಡೆಯುವ ಸೀಕ್ರೆಟ್ ಟ್ರಿಕ್ ಇಲ್ಲಿದೆ!",
-     "summary": "Want unlimited 5G on Jio? The rules have changed in December 2026. ಜಿಯೋ ಅನ್‌ಲಿಮಿಟೆಡ್ 5ಜಿ ಪಡೆಯಲು ₹349 ಪ್ಲಾನ್ ಕಡ್ಡಾಯವೇ ಅಥವಾ ₹290 ಕಾಂಬೋ ಸೂತ್ರ ಕೆಲಸ ಮಾಡುತ್ತದೆಯೇ? ಸಂಪೂರ್ಣ ಮಾಹಿತಿ ಇಲ್ಲಿದೆ.",
-     "published_ts": 1798434740
     }
    ],
    "sports": [
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/sports/cricket-news/virat-kohli-india-zimbabwe-odi-series-practice-fan-controversy-1279805.html",
-     "headline": "ಕೊಹ್ಲಿಯನ್ನು ನೋಡಲು ಮುಗಿಬಿದ್ದ ಅಭಿಮಾನಿ; ತಡೆದ ಪೊಲೀಸರಿಗೇ ಕಚ್ಚಿದ ಮಹಿಳೆ",
-     "summary": "ಜಿಂಬಾಬ್ವೆ ಸರಣಿಗೆ ಕೋಲ್ಕತ್ತಾದ ಈಡನ್ ಗಾರ್ಡನ್ಸ್‌ನಲ್ಲಿ ವಿರಾಟ್ ಕೊಹ್ಲಿ ಅಭ್ಯಾಸ ನಡೆಸುತ್ತಿದ್ದಾಗ ಅಚ್ಚರಿಯ ಘಟನೆ ನಡೆದಿದೆ. ಕೊಹ್ಲಿಯನ್ನು ನೋಡಲು ಮುಗಿಬಿದ್ದ ಮಹಿಳಾ ಅಭಿಮಾನಿಯೊಬ್ಬರು ಪೊಲೀಸರಿಗೆ ಕಚ್ಚಿದ್ದಾರೆ. ಇದು ಕ್ರಿಕೆಟಿಗರ ಖಾಸಗಿತನಕ್ಕೆ ಧಕ್ಕೆ ಕುರಿತು ಮತ್ತೆ ಚರ್ಚೆಗೆ ಕಾರಣವಾಗಿದೆ.",
-     "published_ts": 1798822846
+     "url": "https://tv9kannada.com/sports/cricket-news/ind-vs-zim-1st-odi-indias-probable-playing-xi-vs-zimbabwe-1279973.html",
+     "headline": "ಆರಂಭಿಕ ಜೋಡಿ ಬದಲಾವಣೆ: ಹೀಗಿರಲಿದೆ ಟೀಮ್ ಇಂಡಿಯಾ ಪ್ಲೇಯಿಂಗ್ 11",
+     "summary": "ಭಾರತ ಮತ್ತು ಝಿಂಬಾಬ್ವೆ ನಡುವಿನ 3 ಪಂದ್ಯಗಳ ಏಕದಿನ ಸರಣಿಯು ಜನವರಿ 3, 2027 ರಿಂದ ಆರಂಭವಾಗಲಿದೆ. ಮೊದಲ ಪಂದ್ಯವು ಕೋಲ್ಕತ್ತಾದಲ್ಲಿ ನಡೆದರೆ, ಎರಡನೇ ಪಂದ್ಯ ಹೈದರಾಬಾದ್​ನಲ್ಲಿ ಜರುಗಲಿದೆ. ಇನ್ನು ಮೂರನೇ ಪಂದ್ಯವು ಮುಂಬೈನಲ್ಲಿ ನಡೆಯಲಿದೆ. ಈ ಸರಣಿಯಿಂದ ಶುಭ್​ಮನ್ ಗಿಲ್ ಸೇರಿದಂತೆ ಪ್ರಮುಖ ಆಟಗಾರರು ಹೊರಗುಳಿದಿದ್ದಾರೆ.",
+     "published_ts": 1798878744
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/sports/cricket-news/saim-ayub-264-runs-list-a-cricket-record-pakistan-1279785.html",
-     "headline": "20 ಸಿಕ್ಸರ್, 18 ಬೌಂಡರಿ; 141 ಎಸೆತಗಳಲ್ಲಿ 264 ರನ್ ಚಚ್ಚಿದ ಸ್ಯಾಮ್ ಅಯ್ಯೂಬ್",
-     "summary": "ಕಳಪೆ ಫಾರ್ಮ್‌ನಿಂದಾಗಿ ತಂಡದಲ್ಲಿ ಸ್ಥಾನ ಕಳೆದುಕೊಂಡಿದ್ದ ಯುವ ಬ್ಯಾಟರ್ ಸ್ಯಾಮ್ ಅಯ್ಯೂಬ್, ಪ್ರೆಸಿಡೆಂಟ್ಸ್ ಕಪ್‌ನಲ್ಲಿ ಅಜೇಯ 264 ರನ್ ಸಿಡಿಸಿ ಹೊಸ ದಾಖಲೆ ಬರೆದಿದ್ದಾರೆ. ಲಿಸ್ಟ್ ಎ ಕ್ರಿಕೆಟ್‌ನಲ್ಲಿ ಪಾಕಿಸ್ತಾನ ಪರ ಅತಿ ಹೆಚ್ಚು ರನ್ ಗಳಿಸಿದ ಮೊದಲ ಆಟಗಾರ ಎನಿಸಿದ್ದಾರೆ.",
-     "published_ts": 1798819934
+     "url": "https://tv9kannada.com/sports/cricket-news/psl-2027-schedule-likely-to-change-due-to-south-asian-games-clash-1279929.html",
+     "headline": "PSLಗೆ ಮತ್ತೊಂದು ಬಿಗ್ ಶಾಕ್! ಏಪ್ರಿಲ್‌ನಲ್ಲಿ ಪಂದ್ಯಗಳು ನಡೆಯುವುದೇ ಅನುಮಾನ!",
+     "summary": "2027ರ ಪಾಕಿಸ್ತಾನ್ ಸೂಪರ್ ಲೀಗ್ (PSL 12) ಟೂರ್ನಿಯ ವೇಳಾಪಟ್ಟಿ ಮತ್ತು ಆತಿಥೇಯ ನಗರಗಳಲ್ಲಿ ಬದಲಾವಣೆಯಾಗುವ ಲಕ್ಷಣಗಳು ಗೋಚರಿಸುತ್ತಿವೆ. 2027ರ ಏಪ್ರಿಲ್ ತಿಂಗಳಲ್ಲಿ 14ನೇ ದಕ್ಷಿಣ ಏಷ್ಯಾ ಕ್ರೀಡಾಕೂಟವನ್ನು ಆಯೋಜಿಸಲು ಪಾಕಿಸ್ತಾನ ಒಲಿಂಪಿಕ್ ಅಸೋಸಿಯೇಷನ್ ಸಜ್ಜಾಗಿರುವುದೇ ಪಿಸಿಬಿಯ ಈ ಹೊಸ ಸಂಕಷ್ಟಕ್ಕೆ ಕಾರಣವಾಗಿದೆ.",
+     "published_ts": 1798877270
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/sports/cricket-news/mohammed-shami-vaibhav-sooryavanshi-cricket-wicket-dhokha-reaction-1279773.html",
-     "headline": "ಅಣ್ಣಾ, ನನಗೆ ಮೋಸ ಮಾಡಿದ್ರಿ ಎಂದ ವೈಭವ್; ಶಮಿ ಬಿಚ್ಚಿಟ್ರು ಸ್ವಾರಸ್ಯಕರ ಘಟನೆ",
-     "summary": "ಮೊಹಮ್ಮದ್ ಶಮಿ ಯುವ ಆಟಗಾರ ವೈಭವ್ ಸೂರ್ಯವಂಶಿ ಅವರನ್ನು ತಮ್ಮ ಬೌಲಿಂಗ್ ಚಾತುರ್ಯದಿಂದ ಹೇಗೆ ಔಟ್ ಮಾಡಿದರು ಎಂಬುದನ್ನು ನೆನಪಿಸಿಕೊಂಡಿದ್ದಾರೆ. ಹೈದರಾಬಾದ್‌ನಲ್ಲಿ ನಡೆದ ಪಂದ್ಯವೊಂದರಲ್ಲಿ ಶಮಿ ಬೌಲಿಂಗ್ ಯೋಜನೆಯನ್ನು ಬದಲಿಸಿ ವೈಭವ್ ವಿಕೆಟ್ ಪಡೆದರು.",
-     "published_ts": 1798816217
+     "url": "https://tv9kannada.com/sports/cricket-news/ind-vs-zim-2027-odi-series-full-schedule-timings-squads-and-live-streaming-1279963.html",
+     "headline": "ಭಾರತ vs ಝಿಂಬಾಬ್ವೆ ಪಂದ್ಯ ಯಾವ ಚಾನೆಲ್‌ನಲ್ಲಿ ನೇರ ಪ್ರಸಾರ? ಇಲ್ಲಿದೆ ಮಾಹಿತಿ",
+     "summary": "IND vs ZIM 2027 ODI Series: ಬರೋಬ್ಬರಿ 25 ವರ್ಷಗಳ ಸುದೀರ್ಘ ಕಾಯುವಿಕೆಯ ಬಳಿಕ ಭಾರತೀಯ ನೆಲದಲ್ಲಿ ಮತ್ತೊಂದು ಐತಿಹಾಸಿಕ ಕ್ರಿಕೆಟ್ ಸರಣಿಗೆ ವೇದಿಕೆ ಸಜ್ಜಾಗಿದೆ! ಹೌದು, 2002ರ ಬಳಿಕ ಇದೇ ಮೊದಲ ಬಾರಿಗೆ ಝಿಂಬಾಬ್ವೆ ತಂಡವು ದ್ವಿಪಕ್ಷೀಯ ಏಕದಿನ ಸರಣಿಯನ್ನಾಡಲು ಭಾರತಕ್ಕೆ ಆಗಮಿಸಿದೆ.",
+     "published_ts": 1798874220
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/sports/cricket-news/rohit-sharma-odi-records-india-vs-zimbabwe-300th-match-1279756.html",
-     "headline": "ಜಿಂಬಾಬ್ವೆ ಸರಣಿಯಲ್ಲಿ ರೋಹಿತ್‌ಗೆ ಡಬಲ್ ಧಮಾಕಾ: 181 ರನ್ ಗಳಿಸಿದ್ರೆ ಹೊಸ ಇತಿಹಾಸ",
-     "summary": "2027ರ ಜನವರಿ 3ರಿಂದ ಭಾರತ-ಜಿಂಬಾಬ್ವೆ ಸರಣಿಯಲ್ಲಿ ರೋಹಿತ್ ಶರ್ಮಾ 300ನೇ ODI ಪಂದ್ಯ ಆಡಲಿದ್ದಾರೆ. 181 ರನ್ ಗಳಿಸಿದರೆ ಜಯವರ್ಧನೆ ಹಿಂದಿಕ್ಕಿ ಏಕದಿನದಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ರನ್ ಗಳಿಸಿದ 6ನೇ ಆಟಗಾರರಾಗಲಿದ್ದಾರೆ.",
-     "published_ts": 1798813860
+     "url": "https://tv9kannada.com/photo-gallery/cricket-photos/ind-vs-zim-1st-odi-virat-kohli-66-runs-away-from-breaking-sachin-tendulkars-eden-gardens-record-1279910.html",
+     "headline": "ಸಚಿನ್ ‘ಕೋಲ್ಕತ್ತಾ’ ದಾಖಲೆ ಮೇಲೆ ವಿರಾಟ್ ಕೊಹ್ಲಿ ಕಣ್ಣು!",
+     "summary": "ವರ್ಷದ ಮೊದಲ ಏಕದಿನ ಪಂದ್ಯದಲ್ಲೇ ಟೀಮ್ ಇಂಡಿಯಾದ ರನ್ ಮೆಷಿನ್ ವಿರಾಟ್ ಕೊಹ್ಲಿ ಐತಿಹಾಸಿಕ ದಾಖಲೆಯೊಂದನ್ನು ಬರೆಯಲು ಸಜ್ಜಾಗಿದ್ದಾರೆ.",
+     "published_ts": 1798871023
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/sports/cricket-news/india-asia-cup-participation-bcci-decision-1279740.html",
-     "headline": "ಭಾರತವಿಲ್ಲದೆ ಏಷ್ಯಾಕಪ್ ನಡೆಸಲು ಹಿಂದೇಟು; ಎಸಿಸಿ ಸಭೆಯಲ್ಲಿ ಭುಗಿಲೆದ್ದ ಅಸಮಾಧಾನ",
-     "summary": "ಈ ವರ್ಷದ ಏಷ್ಯಾಕಪ್‌ಗೆ ಭಾರತದ ಪಾಲ್ಗೊಳ್ಳುವಿಕೆ ಅನಿಶ್ಚಿತವಾಗಿದ್ದು, ಬಿಸಿಸಿಐ ಸರ್ಕಾರಿ ಅನುಮತಿಗೆ ಕಾಯುತ್ತಿದೆ. ಬಾಂಗ್ಲಾದೇಶ ಆತಿಥ್ಯದ ಬಗ್ಗೆಯೂ ಗೊಂದಲವಿದೆ. ಎಸಿಸಿ ಅಧ್ಯಕ್ಷ ಮೊಹ್ಸಿನ್ ನಖ್ವಿ ಈ ವಿಚಾರದಿಂದ ತೀವ್ರ ಚಿಂತಿತರಾಗಿದ್ದಾರೆ.",
-     "published_ts": 1798808966
+     "url": "https://tv9kannada.com/sports/cricket-news/travis-head-eyes-record-rs-138-crore-psl-deal-in-2028-1279895.html",
+     "headline": "ಬರೋಬ್ಬರಿ 138 ಕೋಟಿ ರೂ. ಆಫರ್: ಪಿಎಸ್‌ಎಲ್​ನತ್ತ ಟ್ರಾವಿಸ್ ಹೆಡ್ ಚಿತ್ತ!",
+     "summary": "ಐಪಿಎಲ್‌ನ ಸ್ಟಾರ್ ಆಟಗಾರ ಟ್ರಾವಿಸ್ ಹೆಡ್ ಪಾಕಿಸ್ತಾನ್ ಸೂಪರ್ ಲೀಗ್‌ನತ್ತ ಮುಖ ಮಾಡುತ್ತಾರಾ? ಮುಲ್ತಾನ್ ಸುಲ್ತಾನ್ಸ್ ಫ್ರಾಂಚೈಸಿ ನೀಡಿರುವ ಬರೋಬ್ಬರಿ 138 ಕೋಟಿ ರೂ.ಗಳ ದಾಖಲೆಯ ಆಫರ್ ಕುರಿತು ಸ್ವತಃ ಹೆಡ್ ಮಹತ್ವದ ಸುಳಿವು ನೀಡಿದ್ದಾರೆ.",
+     "published_ts": 1798867319
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/sports/cricket-news/mohammed-shami-politics-hasin-jahan-allegations-1279711.html",
-     "headline": "ಶಮಿ ಒಳ್ಳೆಯ ಗಂಡನೂ ಅಲ್ಲ, ತಂದೆಯೂ ಅಲ್ಲ; ಪತಿ ವಿರುದ್ಧ ಹಸಿನ್ ಜಹಾನ್ ಗಂಭೀರ ಆರೋಪ",
-     "summary": "ಮೊಹಮ್ಮದ್ ಶಮಿ ರಾಜಕೀಯ ಪ್ರವೇಶಕ್ಕೆ ಅವರ ಮಾಜಿ ಪತ್ನಿ ಹಸಿನ್ ಜಹಾನ್ ತೀವ್ರ ಆಕ್ಷೇಪ ವ್ಯಕ್ತಪಡಿಸಿದ್ದಾರೆ. ಶಮಿ ಉತ್ತಮ ಕ್ರಿಕೆಟಿಗ, ಆದರೆ ಒಳ್ಳೆಯ ವ್ಯಕ್ತಿಯಲ್ಲ, ಉತ್ತಮ ಪತಿಯಾಗಿ ಅಥವಾ ತಂದೆಯಾಗಿ ಸರಿ ಇಲ್ಲ ಎಂದು ಟೀಕಿಸಿದ್ದಾರೆ.",
-     "published_ts": 1798804150
+     "url": "https://tv9kannada.com/sports/cricket-news/india-probable-squad-for-bgt-2027-vs-australia-1279887.html",
+     "headline": "ಆಸ್ಟ್ರೇಲಿಯಾ ವಿರುದ್ಧದ ಸರಣಿಗೆ ಸಂಭಾವ್ಯ ಟೀಮ್ ಇಂಡಿಯಾ ಹೀಗಿದೆ",
+     "summary": "ಆಸ್ಟ್ರೇಲಿಯಾ ವಿರುದ್ಧದ 5 ಪಂದ್ಯಗಳ ಬಾರ್ಡರ್-ಗವಾಸ್ಕರ್ ಟ್ರೋಫಿ (BGT) ಟೆಸ್ಟ್ ಸರಣಿಗೆ ಟೀಮ್ ಇಂಡಿಯಾ ಸಜ್ಜಾಗುತ್ತಿದೆ. ಜನವರಿ 21 ರಂದು ನಾಗ್ಪುರದಲ್ಲಿ ಮೊದಲ ಟೆಸ್ಟ್ ಆರಂಭವಾಗಲಿದ್ದು, ಶುಭ್​ಮನ್ ಗಿಲ್ ನಾಯಕತ್ವದಲ್ಲಿ ಯುವ ಹಾಗೂ ಅನುಭವಿ ಆಟಗಾರರನ್ನೊಳಗೊಂಡ ಬಲಿಷ್ಠ ಪಡೆಯನ್ನು ಕಣಕ್ಕಿಳಿಸಲು ಬಿಸಿಸಿಐ ಸಿದ್ಧತೆ ನಡೆಸಿದೆ.",
+     "published_ts": 1798863802
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/photo-gallery/cricket-photos/virat-kohli-india-zimbabwe-odi-series-schedule-squad-1279693.html",
-     "headline": "ಈಡನ್ ಗಾರ್ಡನ್ಸ್‌ನಲ್ಲಿ ಕೊಹ್ಲಿ ಅಬ್ಬರಕ್ಕೆ ಕ್ಷಣಗಣನೆ; ಕೋಲ್ಕತ್ತಾಗೆ ಬಂದಿಳಿದ ಸ್ಟಾರ್",
-     "summary": "ಭಾರತ-ಜಿಂಬಾಬ್ವೆ ನಡುವಿನ ಮೂರು ಪಂದ್ಯಗಳ ಏಕದಿನ ಸರಣಿ ಜನವರಿ 3ರಿಂದ ಆರಂಭ. ವಿರಾಟ್ ಕೊಹ್ಲಿ ಕೋಲ್ಕತ್ತಾಗೆ ಆಗಮಿಸಿದ್ದು, ಅಭಿಮಾನಿಗಳಲ್ಲಿ ಉತ್ಸಾಹ ಹೆಚ್ಚಿಸಿದೆ. ಈ ಸರಣಿ 2027ರ ವಿಶ್ವಕಪ್‌ಗೆ ಸಿದ್ಧತೆಗೆ ಉತ್ತಮ ವೇದಿಕೆಯಾಗಿದೆ.",
-     "published_ts": 1798802138
+     "url": "https://tv9kannada.com/sports/cricket-news/mohammed-shami-defends-virat-kohli-and-rohit-sharma-slams-team-india-management-1279880.html",
+     "headline": "ವಿರಾಟ್ ಕೊಹ್ಲಿ, ರೋಹಿತ್ ಶರ್ಮಾ ನನ್ನಂತೆ ಮನೆಯಲ್ಲಿರುತ್ತಿದ್ದರು: ಮೊಹಮ್ಮದ್ ಶಮಿ!",
+     "summary": "ವಿರಾಟ್ ಕೊಹ್ಲಿ ಮತ್ತು ರೋಹಿತ್ ಶರ್ಮಾ ಅವರ ಭವಿಷ್ಯದ ಕುರಿತು ಹುಟ್ಟಿಕೊಂಡಿರುವ ಊಹಾಪೋಹಗಳಿಗೆ ಮೊಹಮ್ಮದ್ ಶಮಿ ತಮ್ಮದೇ ಶೈಲಿಯಲ್ಲಿ ಮುಟ್ಟಿ ನೋಡಿಕೊಳ್ಳುವಂತೆ ಉತ್ತರಿಸಿದ್ದಾರೆ.",
+     "published_ts": 1798860872
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/sports/cricket-news/imran-khan-autographed-bat-sells-18-crore-pkr-1279670.html",
-     "headline": "ಇಮ್ರಾನ್ ಖಾನ್ ಸಹಿಯ ಬ್ಯಾಟ್‌ಗೆ 6 ಕೋಟಿ ರೂ. ಬೆಲೆ; ಖರೀದಿಸಿದ ಮಹಿಳೆ ಫುಲ್ ಖುಷ್",
-     "summary": "ಇಮ್ರಾನ್ ಖಾನ್ ಸಹಿ ಹಾಕಿರುವ ಕ್ರಿಕೆಟ್ ಬ್ಯಾಟ್ ಕರಾಚಿಯಲ್ಲಿ ₹18 ಕೋಟಿ ಪಾಕಿಸ್ತಾನಿ ರೂಪಾಯಿಗೆ ಹರಾಜಾಗಿದೆ. ಕ್ಯಾನ್ಸರ್ ಆಸ್ಪತ್ರೆ ನಿರ್ಮಾಣಕ್ಕೆ ಹಣ ಸಂಗ್ರಹಿಸುವುದೇ ಇದರ ಹಿಂದಿನ ಉದ್ದೇಶ. ಶೌಕತ್ ಖಾನಮ್ ಮೆಮೋರಿಯಲ್ ಕ್ಯಾನ್ಸರ್ ಆಸ್ಪತ್ರೆಗೆ ದೇಣಿಗೆ ಸಂಗ್ರಹಿಸಲು ಈ ಹರಾಜು ನಡೆಸಲಾಗಿದೆ.",
-     "published_ts": 1798799902
+     "url": "https://tv9kannada.com/sports/cricket-news/ind-vs-zim-gambhir-out-5-players-unavailable-check-all-squad-changes-1279875.html",
+     "headline": "ಗಂಭೀರ್ ಔಟ್, 5 ಆಟಗಾರರು ಅಲಭ್ಯ: ಟೀಮ್ ಇಂಡಿಯಾದಲ್ಲಿ ಮಹತ್ವದ ಬದಲಾವಣೆ",
+     "summary": "ಝಿಂಬಾಬ್ವೆ ವಿರುದ್ಧದ ಏಕದಿನ ಸರಣಿಗೆ ಭಾರತ ತಂಡದಲ್ಲಿ ಹಲವು ಮಹತ್ವದ ಬದಲಾವಣೆಗಳಾಗಿವೆ. ಟೆಸ್ಟ್ ಸರಣಿಯ ತಯಾರಿಗಾಗಿ ಹೆಡ್ ಕೋಚ್ ಗೌತಮ್ ಗಂಭೀರ್ ಹಾಗೂ 5 ಸ್ಟಾರ್ ಆಟಗಾರರಿಗೆ ವಿಶ್ರಾಂತಿ ನೀಡಲಾಗಿದ್ದು, ಹೊಸ ಕೋಚ್ ಮತ್ತು ನೂತನ ನಾಯಕನ ಸಾರಥ್ಯದಲ್ಲಿ ಟೀಮ್ ಇಂಡಿಯಾ ಕಣಕ್ಕಿಳಿಯುತ್ತಿದೆ. ತಂಡದಲ್ಲಾದ ಪ್ರಮುಖ ಬದಲಾವಣೆಗಳ ಪಟ್ಟಿ ಇಲ್ಲಿದೆ.",
+     "published_ts": 1798859764
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/sports/cricket-news/vrinda-dinesh-double-century-rcb-wpl-record-1279658.html",
-     "headline": "ಆರ್‌ಸಿಬಿ ಜರ್ಸಿ ತೊಡುವ ಮುನ್ನವೇ ಅಬ್ಬರ; ಕನ್ನಡತಿ ವೃಂದಾ ದಿನೇಶ್ ಭರ್ಜರಿ ದ್ವಿಶತಕ",
-     "summary": "ಕರ್ನಾಟಕದ ಯುವ ಬ್ಯಾಟರ್ ವೃಂದಾ ದಿನೇಶ್ ಸೀನಿಯರ್ ಮಹಿಳಾ ಏಕದಿನ ಟ್ರೋಫಿಯಲ್ಲಿ ಅಸ್ಸಾಂ ವಿರುದ್ಧ ಅಜೇಯ 201 ರನ್ ಸಿಡಿಸಿ ಮಿಂಚಿದ್ದಾರೆ. ಕೇವಲ 136 ಎಸೆತಗಳಲ್ಲಿ ಈ ಸಾಧನೆ ಮಾಡಿದ ವೃಂದಾ, ಲಿಸ್ಟ್ ಎ ಕ್ರಿಕೆಟ್‌ನಲ್ಲಿ ದ್ವಿಶತಕ ಗಳಿಸಿದ ಮೂರನೇ ಭಾರತೀಯ ಮಹಿಳಾ ಆಟಗಾರ್ತಿಯೆಂಬ ಹೆಗ್ಗಳಿಕೆಗೆ ಪಾತ್ರರಾಗಿದ್ದಾರೆ.",
-     "published_ts": 1798796906
+     "url": "https://tv9kannada.com/sports/cricket-news/india-wont-win-2027-odi-world-cup-subramaniam-badrinath-1279866.html",
+     "headline": "ಭಾರತ ಏಕದಿನ ವಿಶ್ವಕಪ್ ಗೆಲ್ಲಲ್ಲ: ಟೀಮ್ ಇಂಡಿಯಾ ಮಾಜಿ ಆಟಗಾರನ ಹೇಳಿಕೆ!",
+     "summary": "2027ರ ಅಕ್ಟೋಬರ್ ಮತ್ತು ನವೆಂಬರ್ ತಿಂಗಳಿನಲ್ಲಿ ಸೌತ್ ಆಫ್ರಿಕಾ, ಝಿಂಬಾಬ್ವೆ ಹಾಗೂ ನಮೀಬಿಯಾ ಜಂಟಿ ಆತಿಥ್ಯದಲ್ಲಿ ಐಸಿಸಿ ಪುರುಷರ ಏಕದಿನ ವಿಶ್ವಕಪ್ ಟೂರ್ನಿ ನಡೆಯಲಿದೆ. ಈ ಮೆಗಾ ಟೂರ್ನಿಗೆ ಇನ್ನು ಕೆಲವೇ ತಿಂಗಳುಗಳು ಬಾಕಿ ಇರುವಾಗಲೇ ಭಾರತದ ಮಾಜಿ ಕ್ರಿಕೆಟಿಗ ಸುಬ್ರಮಣಿಯಂ ಬದ್ರಿನಾಥ್ ಅಚ್ಚರಿಯ ಹೇಳಿಕೆಯೊಂದನ್ನು ನೀಡಿದ್ದಾರೆ.",
+     "published_ts": 1798858238
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/sports/cricket-news/team-india-qualifies-2028-olympics-t20-cricket-rules-1279647.html",
-     "headline": "128 ವರ್ಷಗಳ ಬಳಿಕ ಒಲಿಂಪಿಕ್ಸ್‌ಗೆ ಕ್ರಿಕೆಟ್; ಭಾರತಕ್ಕೆ ನೇರ ಪ್ರವೇಶ, ಪಾಕಿಸ್ತಾನಕ್ಕೆ ಶಾಕ್!",
-     "summary": "2026ರ ನಂತರ ಟೀಂ ಇಂಡಿಯಾ 2028ರ ಲಾಸ್ ಏಂಜಲೀಸ್ ಒಲಿಂಪಿಕ್ಸ್ T20 ಕ್ರಿಕೆಟ್‌ಗೆ ನೇರ ಅರ್ಹತೆ ಗಳಿಸಿದೆ. 128 ವರ್ಷಗಳ ನಂತರ ಕ್ರಿಕೆಟ್ ಒಲಿಂಪಿಕ್ಸ್‌ಗೆ ಮರಳುತ್ತಿರುವುದು ವಿಶೇಷ. ಭಾರತ, ಆಸ್ಟ್ರೇಲಿಯಾ ಸೇರಿದಂತೆ 5 ತಂಡಗಳಿಗೆ ನೇರ ಪ್ರವೇಶ ಸಿಕ್ಕಿದ್ದು, ಪಾಕಿಸ್ತಾನ, ಶ್ರೀಲಂಕಾದಂತಹ ತಂಡಗಳಿಗೆ ಅವಕಾಶ ಸಿಕ್ಕಿಲ್ಲ.",
-     "published_ts": 1798795611
+     "url": "https://tv9kannada.com/photo-gallery/cricket-photos/saim-ayub-264-full-list-of-records-broken-in-presidents-cup-1279848.html",
+     "headline": "20 ಸಿಕ್ಸರ್, 18 ಫೋರ್: ಸೈಮ್ ಅಯ್ಯೂಬ್ ಸಿಡಿಲಬ್ಬರಕ್ಕೆ ದಾಖಲೆಗಳು ಧೂಳೀಪಟ",
+     "summary": "Saim Ayub Records: ಜನವರಿ 1ರಂದು ಪಾಕಿಸ್ತಾನದ ಪ್ರೆಸಿಡೆಂಟ್ಸ್ ಕಪ್ ಏಕದಿನ ಟೂರ್ನಿಯಲ್ಲಿ ಹೈದರಾಬಾದ್ ಕಿಂಗ್ಸ್‌ಮೆನ್ ಅಕಾಡೆಮಿ ಮತ್ತು ಘನಿ ಗ್ಲಾಸ್ ತಂಡಗಳ ನಡುವೆ ನಡೆದ ಪಂದ್ಯದಲ್ಲಿ ರನ್ ಸುನಾಮಿಯೇ ಎದ್ದಿದೆ.",
+     "published_ts": 1798856740
     }
    ],
    "entertainment": [
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/entertainment/sandalwood/dhruva-sarja-welcomes-new-year-resting-on-chiranjeevi-sarja-memorial-emotional-video-goes-viral-1279838.html",
-     "headline": "ಚಿರು ಸ್ಮಾರಕದ ಮೇಲೆ ಮಲಗಿ ಹೊಸ ವರ್ಷ ಸ್ವಾಗತಿಸಿದ ಧ್ರುವ ಸರ್ಜಾ; ಅಣ್ಣನ ಮೇಲಿನ ಪ್ರೀತಿಗೆ ನೆಟ್ಟಿಗರು ಭಾವುಕ",
-     "summary": "ಕನ್ನಡ ಚಿತ್ರರಂಗದ ಧ್ರುವ ಸರ್ಜಾ ಹೊಸ ವರ್ಷದ ಸಂಭ್ರಮದಲ್ಲೂ ಅಣ್ಣ ಚಿರಂಜೀವಿ ಸರ್ಜಾ ಅವರನ್ನು ನೆನೆದು ಫಾರ್ಮ್‌ಹೌಸ್‌ನಲ್ಲಿರುವ ಸ್ಮಾರಕದ ಮೇಲೆ ಮಲಗಿ ವಿಶ್ರಾಂತಿ ಪಡೆದಿದ್ದಾರೆ.",
-     "published_ts": 1798853824
+     "url": "https://tv9kannada.com/entertainment/sandalwood/shakahari-actress-nidhi-hegde-opens-up-on-the-challenges-of-writing-subtitles-for-movie-1279966.html",
+     "headline": "ನಟಿಯಿಂದ ಸಿನಿಮಾ ‘ಸಬ್‌ಟೈಟಲ್’ ಕಸರತ್ತು; ಭಾವನೆಗಳ ಭಾಷಾಂತರದ ಸವಾಲು ಬಿಚ್ಚಿಟ್ಟ ನಿಧಿ ಹೆಗಡೆ",
+     "summary": "‘ಶಾಖಾಹಾರಿ’ ಹಾಗೂ ‘ನೀಲಿಹಕ್ಕಿ’ ಖ್ಯಾತಿಯ ನಟಿ ನಿಧಿ ಹೆಗಡೆ, ‘ಮದರ್ ಪ್ರಾಮಿಸ್’ ಚಿತ್ರಕ್ಕೆ ಇಂಗ್ಲಿಷ್ ಸಬ್‌ಟೈಟಲ್ ಬರೆದಿದ್ದರು. ಇದು ಕೇವಲ ಪದಗಳ ಅನುವಾದವಲ್ಲ, ಭಾವನೆಗಳನ್ನು ದಾಟಿಸುವ ಸವಾಲು ಎಂದಿರುವ ಅವರು, ಹಾಸ್ಯ ದೃಶ್ಯಗಳ ಪಂಚ್ ಹಾಗೂ ಸಮಯದ ಮಿತಿ ನಿಭಾಯಿಸಿದ ತಮ್ಮ ವಿಶೇಷ ಅನುಭವವನ್ನು ಇಲ್ಲಿ ಹಂಚಿಕೊಂಡಿದ್ದಾರೆ.",
+     "published_ts": 1798875213
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/entertainment/jr-ntrs-lugger-character-revealed-in-prashanth-neels-dragon-movie-update-1279822.html",
-     "headline": "‘ಡ್ರ್ಯಾಗನ್’ನಲ್ಲಿ ‘ಲೂಗರ್’ ಆದ ಜೂ. ಎನ್‌ಟಿಆರ್: ಏನಿದರ ಅರ್ಥ?",
-     "summary": "‘ಡ್ರ್ಯಾಗನ್’ ಸಿನಿಮಾದ ಟೀಸರ್ ಈ ಹಿಂದೆಯೇ ಬಿಡುಗಡೆಯಾಗಿದ್ದು, ಸಖತ್ ಗಮನ ಸೆಳೆದಿದೆ. ವಿಶೇಷವಾಗಿ ಜೂ. ಎನ್‌ಟಿಆರ್ ಅವರ ಖತರ್ನಾಕ್ ಲುಕ್ ಗಮನ ಸೆಳೆದಿತ್ತು. ಜೊತೆಗೆ ನೀಲ್ ಅವರು ಜೂ. ಎನ್‌ಟಿಆರ್ ಬಗ್ಗೆ ಹೇಳಿದ್ದ ಮಾತೊಂದು ಸಖತ್ ವೈರಲ್ ಆಗಿತ್ತು. ‘ಜೂ. ಎನ್‌ಟಿಆರ್, ವಿಶ್ವದ ಅತ್ಯಂತ ದುಬಾರಿ ವಿಲನ್’ ಎಂದು ನೀಲ್ ಹೇಳಿದ್ದರು.",
-     "published_ts": 1798824733
+     "url": "https://tv9kannada.com/videos/kadabidiki-fame-h-n-shebannavar-on-bigg-boss-film-dreams-and-guiding-young-artists-1279948.html",
+     "headline": "ಬಿಗ್ ಬಾಸ್​ನಲ್ಲಿ ಸ್ಪರ್ಧಿಸ್ತೀರಾ? ಉತ್ತರಿಸಿದ ‘ಕಡಿಬಿಡಿಕಿ’ ಖ್ಯಾತಿಯ ಶೇಬನ್ನವರ ಕವಿಗಳು",
+     "summary": "ಕಡಬಿಡಿಕಿ ಖ್ಯಾತಿಯ ಜಾನಪದ ಕಲಾವಿದ ಎಚ್.ಎನ್. ಶೇಬಣ್ಣನವರ್ ತಮ್ಮ 26 ವರ್ಷಗಳ ಕಲಾಸೇವೆಯ ಕುರಿತು ಮಾತನಾಡಿದ್ದಾರೆ.",
+     "published_ts": 1798870596
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/entertainment/keerthy-suresh-turns-director-national-award-winners-filmmaking-debut-1279813.html",
-     "headline": "ನಟಿಯಾಗಿ ಯಶಸ್ವಿಯಾಗಿರುವ ಕೀರ್ತಿ ಸುರೇಶ್, ನಿರ್ದೇಶಕಿಯಾಗಲು ಸಜ್ಜು",
-     "summary": "ಕೀರ್ತಿ ಸುರೇಶ್ ನಟನೆ ಮಾಡಿರುವ ‘ಜನವರಿ 12 ವಿಡುದಲ’ ಸಿನಿಮಾ ರಿಲೀಸ್ ಆಗಲಿದ್ದು, ಆ ಸಿನಿಮಾದ ಪ್ರಚಾರ ಕಾರ್ಯಕ್ರಮದಲ್ಲಿ ನಿರ್ದೇಶಕ ಅನಿಲ್ ರಾವಿಪುಡಿ ಮಾತನಾಡುತ್ತಾ, ಕೀರ್ತಿ ಸುರೇಶ್ ನಿರ್ದೇಶನಕ್ಕೆ ಪದಾರ್ಪಣೆ ಮಾಡಲು ಸಿದ್ಧತೆ ನಡೆಸುತ್ತಿದ್ದಾರೆ ಎಂದು ಹೇಳಿದ್ದಾರೆ.",
-     "published_ts": 1798823137
+     "url": "https://tv9kannada.com/entertainment/superstar-rajinikanth-welcomes-new-year-2027-with-fans-outside-chennai-poes-garden-residence-1279937.html",
+     "headline": "ಹೊಸ ವರ್ಷದ ಆರಂಭದಲ್ಲೇ ಅಭಿಮಾನಿಗಳ ಭೇಟಿ ಮಾಡಿ ಸರ್​​ಪ್ರೈಸ್ ಕೊಟ್ಟ ರಜನಿಕಾಂತ್",
+     "summary": "ಸೂಪರ್‌ಸ್ಟಾರ್ ರಜನಿಕಾಂತ್ ಅವರು 2027ರ ಹೊಸ ವರ್ಷವನ್ನು ಅಭಿಮಾನಿಗಳ ಜೊತೆ ಆಚರಿಸಿದ್ದಾರೆ. ಚೆನ್ನೈನ ಪೋಯಸ್ ಗಾರ್ಡನ್ ನಿವಾಸದ ಬಳಿ ಸೇರಿದ್ದ ನೂರಾರು ಅಭಿಮಾನಿಗಳಿಗೆ ಅವರು ಶುಭಾಶಯ ಕೋರಿದರು. ಇತ್ತೀಚೆಗಷ್ಟೇ ತಿರುವಣ್ಣಾಮಲೈನ ರಮಣ ಆಶ್ರಮಕ್ಕೆ ಭೇಟಿ ನೀಡಿದ್ದ ರಜನಿಕಾಂತ್, ‘ಜೈಲರ್ 2’ ಸಿನಿಮಾದ ಯಶಸ್ಸಿನ ಬಳಿಕ ಸಂಭ್ರಮದಲ್ಲಿದ್ದಾರೆ.",
+     "published_ts": 1798869342
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/entertainment/2027-indian-movies-most-anticipated-pan-india-blockbusters-bollywood-films-1279791.html",
-     "headline": "2027ರ ಬಹುನಿರೀಕ್ಷಿತ ಭಾರತೀಯ ಸಿನಿಮಾಗಳಿವು",
-     "summary": "2026 ಭಾರತೀಯ ಚಿತ್ರರಂಗದ ಪಾಲಿಗೆ ಒಳ್ಳೆಯ ವರ್ಷವೇ ಆಗಿತ್ತು. ‘ಧುರಂಧರ್ 2’, ‘ರಾಮಾಯಣ’, ‘ಹನುಮಾನ್ ಅಂಶ್’ ಸೇರಿದಂತೆ ಇನ್ನೂ ಕೆಲವು ಸಿನಿಮಾಗಳು ಬ್ಲಾಕ್‌ಬಸ್ಟರ್ ಆದವು. ಅದರಂತೆ 2027 ಸಹ ಭಾರತೀಯ ಸಿನಿಮಾ ಪ್ರೇಕ್ಷಕರಿಗೆ ಭರ್ಜರಿ ಮನರಂಜನೆಯ ರಸದೌತಣ ನೀಡಲು ಸಜ್ಜಾಗಿದೆ. 2027ರ ಬಹು ನಿರೀಕ್ಷಿತ ಸಿನಿಮಾಗಳ ಪಟ್ಟಿ ಇಲ್ಲಿದೆ...",
-     "published_ts": 1798820163
+     "url": "https://tv9kannada.com/photo-gallery/bigg-boss-agniparikshe-pair-manju-and-lakshmi-spark-dating-rumors-with-cryptic-new-year-post-1279919.html",
+     "headline": "‘ಈ ಪ್ರೀತಿ ಬೇರೆ ರೀತಿ’; ಕುತೂಹಲ ಮೂಡಿಸಿದ ಮಾಡರ್ನ್ ಮಹಾಕವಿ ಮಂಜು ಪೋಸ್ಟ್",
+     "summary": "‘ಬಿಗ್ ಬಾಸ್ ಅಗ್ನಿಪರೀಕ್ಷೆ’ ಜೋಡಿ ಮಂಜು ಮತ್ತು ಲಕ್ಷ್ಮಿ ಹೊಸ ವರ್ಷದಂದು ಒಟ್ಟಾಗಿ ಫೋಟೋ ಹಂಚಿಕೊಂಡು ಕುತೂಹಲ ಮೂಡಿಸಿದ್ದಾರೆ. ಒಂದೇ ರೀತಿಯ ಟ್ಯಾಟೂ ಹಾಕಿಸಿಕೊಂಡು ಸುದ್ದಿಯಲ್ಲಿದ್ದ ಇವರು, ಇದೀಗ ‘ಈ ಪ್ರೀತಿ ಬೇರೆ ರೀತಿ’ ಎಂಬ ಕ್ಯಾಪ್ಷನ್ ನೀಡಿದ್ದಾರೆ. ಈ ಮೂಲಕ ಪ್ರೀತಿಯಲ್ಲಿರುವ ಬಗ್ಗೆ ಪರೋಕ್ಷ ಸುಳಿವು ನೀಡಿದಂತಾಗಿದೆ.",
+     "published_ts": 1798868310
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/videos/viral-north-karnataka-song-kadabadiki-writer-hn-shebannavar-interview-1279787.html",
-     "headline": "ಕೇರಳದಲ್ಲಿ ವೈರಲ್ ಆಗಿರುವ ಜವಾರಿ ಹಾಡಿನ ಕರ್ತೃ ಶೇಬಣ್ಣ ಸಂದರ್ಶನ: ವಿಡಿಯೋ",
-     "summary": "ಉತ್ತರ ಕರ್ನಾಟಕದ ಜವಾರಿ ಹಾಡು ‘ಕಡಿಬಿಡಿಕಿ’ ನೆರೆಯ ಆಂಧ್ರ, ಕೇರಳ ರಾಜ್ಯಗಳಲ್ಲಿ ಸಖತ್ ವೈರಲ್ ಆಗಿದೆ. ಅಲ್ಲಿ ಹೊಸ ವರ್ಷದ ಪಾರ್ಟಿಗಳಲ್ಲಂತೂ ಈ ಹಾಡು ರಿಪೀಟ್​​ನಲ್ಲಿ ಪ್ಲೇ ಆಗಿದೆ. ‘ಕಡಿಬಿಡಿಕಿ’ ಹಾಡು ಬರೆದಿರುವ ಎಚ್​​​ಎನ್ ಷೇಬಣ್ಣವರ್ ಟಿವಿ9 ಪಾಡ್​​ಕಾಸ್ಟ್​​ನಲ್ಲಿ ಭಾಗಿ ಆಗಿದ್ದರು. ವಿಡಿಯೋ ನೋಡಿ....",
-     "published_ts": 1798817532
+     "url": "https://tv9kannada.com/entertainment/sandalwood/hd-kumaraswamy-gifts-hmt-gandaberunda-watch-to-bigg-boss-telugu-season-10-winner-mukesh-1279902.html",
+     "headline": "ಎಚ್‌ಡಿಕೆ ದೊಡ್ಡ ಅಭಿಮಾನಿ ಎಂದ ಮುಕೇಶ್‌ಗೆ ಸರ್ಪ್ರೈಸ್; ತೆಲುಗು ಬಿಗ್ ಬಾಸ್ ವಿನ್ನರ್‌ಗೆ HMT ವಾಚ್ ಗಿಫ್ಟ್",
+     "summary": "‘ಬಿಗ್ ಬಾಸ್ ತೆಲುಗು ಸೀಸನ್ 10’ರ ವಿನ್ನರ್, ಮೈಸೂರಿನ ಯುವಕ ಮುಕೇಶ್‌ಗೆ ಕೇಂದ್ರ ಸಚಿವ ಎಚ್.ಡಿ. ಕುಮಾರಸ್ವಾಮಿ ಭರ್ಜರಿ ಸರ್ಪ್ರೈಸ್ ನೀಡಿದ್ದಾರೆ.",
+     "published_ts": 1798864582
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/entertainment/bollywood/salman-khan-and-iulia-vantur-is-this-instagram-photo-their-relationship-reveal-1279767.html",
-     "headline": "ಗರ್ಲ್‌ಫ್ರೆಂಡ್ ಜೊತೆ ಚಿತ್ರ ಹಂಚಿಕೊಂಡ ಸಲ್ಮಾನ್ ಖಾನ್: ಯಾರದು?",
-     "summary": "ಇದೀಗ ಹೊಸ ವರ್ಷದಂದು ಅಭಿಮಾನಿಗಳಿಗೆ ಶಾಕ್ ನೀಡಿರುವ ಸಲ್ಮಾನ್ ಖಾನ್, ಗರ್ಲ್‌ಫ್ರೆಂಡ್ ಜೊತೆಗಿನ ಚಿತ್ರ ಹಂಚಿಕೊಂಡಿದ್ದಾರೆ. ಆದರೆ ಗರ್ಲ್‌ಫ್ರೆಂಡ್‌ನ ಪೂರ್ತಿ ಮುಖವನ್ನು ಸಲ್ಮಾನ್ ಖಾನ್ ತೋರಿಸಿಲ್ಲ. ಚಿತ್ರ ನೋಡಿ ಥ್ರಿಲ್ ಆಗಿರುವ ಅಭಿಮಾನಿಗಳು ಸಲ್ಮಾನ್ ಖಾನ್ ಈ ವರ್ಷ ಪಕ್ಕಾ ಮದುವೆ ಆಗಲಿದ್ದಾರೆ ಎಂದಿದ್ದಾರೆ.",
-     "published_ts": 1798816426
+     "url": "https://tv9kannada.com/entertainment/mamitha-baiju-crosses-rs-1000-crore-box-office-mark-in-2026-without-a-single-pan-india-film-1279852.html",
+     "headline": "ರಶ್ಮಿಕಾ, ಸಾಯಿ ಪಲ್ಲವಿಗೇ ಶಾಕ್ ಕೊಟ್ಟ ಮಮಿತಾ; ಪ್ಯಾನ್ ಇಂಡಿಯಾ ಸಿನಿಮಾ ಇಲ್ಲದೆ 1,000 ಕೋಟಿ ಕ್ಲಬ್",
+     "summary": "ಭಾರತೀಯ ಚಿತ್ರರಂಗದಲ್ಲಿ ರಶ್ಮಿಕಾ ಮಂದಣ್ಣ ಮತ್ತು ಸಾಯಿ ಪಲ್ಲವಿ ನಂತರ ಮಮಿತಾ ಬೈಜು ಹೆಸರು ಜೋರಾಗಿ ಕೇಳಿಬರುತ್ತಿದೆ. 2026ರಲ್ಲಿ ತೆರೆಕಂಡ ಇವರ ಪ್ರಾದೇಶಿಕ ಸಿನಿಮಾಗಳೇ ಒಟ್ಟಾರೆಯಾಗಿ 1,000 ಕೋಟಿ ರೂಪಾಯಿ ಗಡಿ ದಾಟಿವೆ. ಪ್ಯಾನ್ ಇಂಡಿಯಾ ಸಿನಿಮಾ ಇಲ್ಲದೆಯೇ ಈ ಯುವ ನಟಿ ಹೊಸ ಇತಿಹಾಸ ಬರೆದಿದ್ದಾರೆ.",
+     "published_ts": 1798862737
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/entertainment/sandalwood/darling-krishna-on-father-movie-unique-story-and-why-he-accepted-it-after-becoming-a-dad-1279762.html",
-     "headline": "ತಂದೆ ಆದಮೇಲೆ ‘ಫಾದರ್’ ಸಿನಿಮಾ ಒಪ್ಪಿಕೊಳ್ಳೋ ಧೈರ್ಯ ಬಂತು: ಡಾರ್ಲಿಂಗ್ ಕೃಷ್ಣ",
-     "summary": "Darlin Krishna about Father Movie: ‘ಫಾದರ್’ ಸಿನಿಮಾ ಇಂದು (ಜನವರಿ 1) ರಿಲೀಸ್ ಆಗಿದೆ. ಈ ಸಿನಿಮಾವನ್ನು ಒಪ್ಪಿಕೊಳ್ಳುವ ಮುನ್ನ ಬಹಳ ಯೋಚನೆ ಮಾಡಿದ್ದಾಗಿ ನಟ ಡಾರ್ಲಿಂಗ್ ಕೃಷ್ಣ ಹೇಳಿದ್ದಾರೆ. ಒಂದು ಸಮಯದಲ್ಲಂತೂ ಈ ಸಿನಿಮಾ ಬೇಡ ಎಂದುಕೊಂಡಿದ್ದರಂತೆ. ಆದರೆ, ತಂದೆ ಆದಬಳಿಕ ‘ಫಾದರ್’ ಸಿನಿಮಾ ಒಪ್ಪಿಕೊಳ್ಳುವ ಧೈರ್ಯ ಬಂತಂತೆ.",
-     "published_ts": 1798812664
+     "url": "https://tv9kannada.com/entertainment/rashmika-mandannas-mysaa-box-office-day-1-collection-falls-short-amid-negative-reviews-1279883.html",
+     "headline": "ಹುಸಿಯಾದ ರಶ್ಮಿಕಾ ಮಂದಣ್ಣ ನಿರೀಕ್ಷೆ; ಮೊದಲ ದಿನ ಗಳಿಕೆಯಲ್ಲಿ ‘ಮೈಸಾ’ಗೆ ಹಿನ್ನಡೆ",
+     "summary": "ರಶ್ಮಿಕಾ ಮಂದಣ್ಣ ನಟನೆಯ ‘ಮೈಸಾ’ ಚಿತ್ರ ಮೊದಲ ದಿನ 3.90 ಕೋಟಿ ರೂಪಾಯಿ ನೆಟ್ ಗಳಿಸಿ ನಿರೀಕ್ಷೆ ಹುಸಿಗೊಳಿಸಿದೆ. ತೆಲುಗಿನಲ್ಲಿ ಉತ್ತಮ ಆರಂಭ ಪಡೆದರೂ ಹಿಂದಿ ಹಾಗೂ ತಮಿಳು ಭಾಷೆಗಳಲ್ಲಿ ಸಿನಿಮಾ ಸೊರಗಿದೆ.",
+     "published_ts": 1798860965
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/entertainment/vishnu-vishals-plea-why-tamil-actors-lack-support-for-hit-films-like-irandu-vaanam-1279728.html",
-     "headline": "ತೆಲುಗು ಹೀರೋಗಳ ರೀತಿ ತಮಿಳು ಹೀರೋಗಳು ಬೆಂಬಲ ಕೊಡಲ್ಲ: ನಟ ಬೇಸರ",
-     "summary": "ತಮಿಳಿನಲ್ಲಿ ‘ಇರಂಡು ವಾನಂ’ ಎಂದಿರುವ ಈ ಸಿನಿಮಾ ತೆಲುಗಿನಲ್ಲಿ ‘ರೆಂಡು ಆಕಾಶಾಲು’ ಹೆಸರಿನಲ್ಲಿ ರಿಲೀಸ್ ಆಗಿದೆ. ತೆಲುಗಿನಲ್ಲಿ ಒಳ್ಳೆಯ ಜನಪ್ರೀತಿ ಸಿನಿಮಾಕ್ಕೆ ಧಕ್ಕುತ್ತಿದೆ. ಮಹೇಶ್ ಬಾಬು ಸೇರಿದಂತೆ ಕೆಲವು ಸ್ಟಾರ್ ನಟರು ಸಿನಿಮಾದ ಬಗ್ಗೆ ಟ್ವೀಟ್ ಮಾಡಿ ಬೆಂಬಲ ವ್ಯಕ್ತಪಡಿಸಿದ್ದಾರೆ.",
-     "published_ts": 1798808289
+     "url": "https://tv9kannada.com/videos/music-director-abhinandan-kashyap-offers-playback-singing-opportunity-to-suspended-mysuru-head-constable-shivakumar-1279872.html",
+     "headline": "ಹೆಡ್ ಕಾನ್‌ಸ್ಟೇಬಲ್ ಶಿವಕುಮಾರ್​ಗೆ ಹಾಡುವ ಅವಕಾಶ ಕೊಟ್ಟ ಕನ್ನಡದ ಮ್ಯೂಸಿಕ್ ಡೈರೆಕ್ಟರ್",
+     "summary": "ಮೈಸೂರಿನಲ್ಲಿ ಹನುಮನ ಹಾಡು ಹಾಡಿದ್ದಕ್ಕೆ ಅಮಾನತುಗೊಂಡಿದ್ದ ಹೆಡ್ ಕಾನ್ಸ್ಟೇಬಲ್ ಶಿವಕುಮಾರ್ ಅವರಿಗೆ ಈಗ ಸ್ಯಾಂಡಲ್‌ವುಡ್‌ನಿಂದ ಮತ್ತೊಂದು ದೊಡ್ಡ ಆಫರ್ ಸಿಕ್ಕಿದೆ. ಯುವ ನಿರ್ದೇಶಕ ಅಭಿನಂದನ್ ಕಶ್ಯಪ್ ತಮ್ಮ ಮುಂದಿನ ಚಿತ್ರಗಳಲ್ಲಿ ಹಾಡಲು ಅವಕಾಶ ನೀಡಿದ್ದಾರೆ.",
+     "published_ts": 1798858847
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/videos/darling-krishna-talks-about-his-new-movie-father-1279724.html",
-     "headline": "‘ಫಾದರ್’ ಸಿನಿಮಾ ಬಗ್ಗೆ ನಟ ಡಾರ್ಲಿಂಗ್ ಕೃಷ್ಣ ಮಾತು: ವಿಡಿಯೋ ನೋಡಿ",
-     "summary": "ಡಾರ್ಲಿಂಗ್ ಕೃಷ್ಣ, ಅಮೃತಾ ಐಯ್ಯಂಗಾರ್, ಪ್ರಕಾಶ್ ರೈ ನಟನೆ ಮಾಡಿ ಆರ್ ಚಂದ್ರು ನಿರ್ಮಾಣ ಮಾಡಿರುವ ‘ಫಾದರ್’ ಸಿನಿಮಾ ಹೊಸ ವರ್ಷದಂದು ರಿಲೀಸ್ ಆಗಿದೆ. ಅಪ್ಪ-ಮಗನ ನಡುವಿನ ಬಂಧದ ಬಗ್ಗೆ ಭಾವುಕ ಕತೆ ಹೊಂದಿರುವ ಸಿನಿಮಾ ಇದಾಗಿದೆ.",
-     "published_ts": 1798805626
+     "url": "https://tv9kannada.com/entertainment/nushrratt-bharuccha-spends-93-days-in-bed-after-spinal-fracture-in-bali-revisits-2026-memories-1279856.html",
+     "headline": "ಬೆನ್ನುಮೂಳೆ ಮುರಿತದಿಂದ 93 ದಿನಗಳಿಂದ ಹಾಸಿಗೆಯಲ್ಲೇ ಇದ್ದಾರೆ ನುಶ್ರತ್ ಭರೂಚಾ",
+     "summary": "ಬಾಲಿಯಲ್ಲಿ ನಡೆದ ಅಪಘಾತದಿಂದ ಬೆನ್ನುಮೂಳೆ ಮುರಿತಕ್ಕೆ ಒಳಗಾಗಿರುವ ನಟಿ ನುಶ್ರತ್ ಭರೂಚಾ ಕಳೆದ 93 ದಿನಗಳಿಂದ ಹಾಸಿಗೆಯಲ್ಲೇ ಇದ್ದಾರೆ. ಈ ಕಠಿಣ ಸಮಯವನ್ನು ಎದುರಿಸಲು 2026ರ ತಮ್ಮ ಹಳೆಯ ಸಿಹಿ ನೆನಪುಗಳೇ ಸಹಾಯ ಮಾಡುತ್ತಿವೆ ಎಂದು ಅವರು ಇನ್‌ಸ್ಟಾಗ್ರಾಮ್‌ನಲ್ಲಿ ಭಾವುಕ ವಿಡಿಯೋ ಹಂಚಿಕೊಂಡಿದ್ದಾರೆ.",
+     "published_ts": 1798857161
     },
     {
      "source": "TV9 Kannada",
-     "url": "https://tv9kannada.com/entertainment/rashmika-mandanna-starrer-mysaa-movie-twitter-review-1279704.html",
-     "headline": "ರಶ್ಮಿಕಾ ನಟನೆಯ ‘ಮೈಸಾ’ ಸಿನಿಮಾ ಹೇಗಿದೆ? ಇಲ್ಲಿದೆ ಟ್ವಿಟ್ಟರ್ ವಿಮರ್ಶೆ",
-     "summary": "ಇದೊಂದು ಮಹಿಳಾ ಪ್ರಧಾನ ಸಿನಿಮಾ ಆಗಿದ್ದು, ರಶ್ಮಿಕಾ ಮಂದಣ್ಣ ಹಿಂದೆಂದೂ ಕಾಣಿಸಿಕೊಳ್ಳದ ರೀತಿ ಸಖತ್ ಮಾಸ್ ಅವತಾರದಲ್ಲಿ ನಟಿಸಿದ್ದಾರೆ. ಸಿನಿಮಾದಲ್ಲಿ ಸಖತ್ ಆಕ್ಷನ್ ದೃಶ್ಯಗಳಲ್ಲಿ ರಶ್ಮಿಕಾ ಮಂದಣ್ಣ ಕಾಣಿಸಿಕೊಂಡಿದ್ದಾರೆ.",
-     "published_ts": 1798801437
+     "url": "https://tv9kannada.com/entertainment/bollywood/salman-khan-sparks-fan-concern-after-sharing-photo-with-bruised-eye-on-instagram-1279844.html",
+     "headline": "ಸಲ್ಮಾನ್ ಖಾನ್ ಕಣ್ಣಿಗೆ ತೀವ್ರ ಪೆಟ್ಟು; ಅಭಿಮಾನಿಗಳಿಗೆ ತೀವ್ರ ಆತಂಕ",
+     "summary": "ಬಾಲಿವುಡ್ ನಟ ಸಲ್ಮಾನ್ ಖಾನ್ ಇನ್‌ಸ್ಟಾಗ್ರಾಮ್‌ನಲ್ಲಿ ಕಣ್ಣಿಗೆ ಗಾಯವಾದ ಫೋಟೋ ಹಂಚಿಕೊಂಡು ಅಭಿಮಾನಿಗಳಲ್ಲಿ ಆತಂಕ ಮೂಡಿಸಿದ್ದಾರೆ. ಕಣ್ಣಿನ ಸುತ್ತ ಊತ ಹಾಗೂ ಮೆಡಿಕಲ್ ಟೇಪ್ ಹಾಕಿರುವ ಈ ಫೋಟೋ ವೈರಲ್ ಆಗಿದೆ. ಇದರ ಬೆನ್ನಲ್ಲೇ ಮ್ಯಾನೇಜರ್ ಜೋರ್ಡಿ ಪಟೇಲ್ ನೀಡಿದ ನಿಗೂಢ ಪೋಸ್ಟ್ ಕುತೂಹಲ ಕೆರಳಿಸಿದೆ.",
+     "published_ts": 1798855483
     }
    ]
   },
@@ -1133,81 +1112,81 @@
     {
      "source": "BBC Hindi",
      "url": "https://www.bbc.co.uk/hindi/live/cm200xv7qg72t?at_medium=RSS&at_campaign=rss",
-     "headline": "ईरान की ओर से दागी गईं मिसाइलों से इसराइल में 40 से ज़्यादा लोग घायल",
-     "summary": "इसराइल की दमकल और बचाव सेवा के प्रवक्ता के मुताबिक़, गूश दान के एक शहर में मिसाइल का मलबा मिला है. वहां मामूली नुक़सान हुआ है और बचाव दल हालात संभाल रहे हैं.",
-     "published_ts": 1798855329
+     "headline": "अमेरिका और इसराइल के हमलों में ईरान में 22 लोगों की मौत, 95 से ज़्यादा घायल",
+     "summary": "ईरानी अधिकारियों के मुताबिक़, अमेरिका और इसराइल के ताज़ा हमलों में फ़ार्स प्रांत, मशहद और ख़ुर्रमशहर में कम से कम 22 लोगों की मौत हुई है.",
+     "published_ts": 1798881649
     },
     {
      "source": "Aaj Tak",
-     "url": "https://www.aajtak.in/india/news/video/middle-east-conflict-escalates-as-war-impacts-india-and-civilian-life-in-israel-ytvd-2736554-2027-01-02?utm_source=rssfeed",
-     "headline": "इजरायल-ईरान तनाव से भारत की चिंता बढ़ी",
-     "summary": "पश्चिम एशिया में इजरायल, ईरान और अमेरिका के बीच सैन्य संघर्ष तेज होने से वैश्विक संकट गहरा गया है. तेल अवीव में सायरन बजते ही लोग सुरक्षा के लिए बंकरों में शरण ले रहे हैं. इस युद्ध का असर भारत पर भी पड़ रहा है.",
-     "published_ts": 1798854944
+     "url": "https://www.aajtak.in/world/story/us-israel-attack-iran-mojtaba-khamenei-missile-sites-targeted-ntc-acwi-dskc-2736922-2027-01-02?utm_source=rssfeed",
+     "headline": "अमेरिका-इजरायल की टार्गेट किलिंग; ईरान में मोजतबा समेत निशाने पर कौन-कौन था?",
+     "summary": "अमेरिका और इजरायल ने ईरान के मिसाइल लॉन्च साइट, एयर डिफेंस सिस्टम और कमांड सेंटर्स पर हमला किया. इजरायली सेना ने कहा कि हमले के वक्त मोजतबा खामेनेई उस इमारत में मौजूद थे जिस पर बमबारी हुई.",
+     "published_ts": 1798881478
     },
     {
      "source": "BBC Hindi",
      "url": "https://www.bbc.com/hindi/articles/crz6639n9g33o?at_medium=RSS&at_campaign=rss",
-     "headline": "अमेरिका और इसराइल का ईरान पर हमला, तेल अवीव की ओर दाग़ी गईं मिसाइलें, अब तक क्या पता",
-     "summary": "अमेरिका और इसराइल ने ईरान पर हवाई हमले किए हैं. ईरान के कई शहरों में धमाके सुनाई दिए हैं. इसके जवाब में ईरान ने भी इसराइल पर हमले किए हैं.",
-     "published_ts": 1798854962
+     "headline": "तेहरान से तेल अवीव तक धमाके, ईरान पर ताज़ा हमलों के बारे में अब तक क्या पता",
+     "summary": "अमेरिका और इसराइल के हमलों में ईरान में कई लोगों की मौत हुई है. इसके जवाब में ईरान ने भी मध्य-पूर्व के देशों में अमेरिकी ठिकानों पर हमले के दावे किए हैं. इसराइल से भी लोगों के घायल होने की ख़बर आई है.",
+     "published_ts": 1798877284
     },
     {
      "source": "Aaj Tak",
-     "url": "https://www.aajtak.in/india/news/video/us-military-says-operations-ongoing-following-strikes-on-iran-ytvd-2736552-2027-01-02?utm_source=rssfeed",
-     "headline": "ईरान और अमेरिका के बीच तनाव बढ़ा",
-     "summary": "पश्चिम एशिया में अमेरिका, इजराइल और ईरान के बीच तनाव अत्यधिक बढ़ गया है. अमेरिका ने कहा है कि ईरान पर सैन्य ऑपरेशन लगातार जारी रहेगा. जवाब में ईरान के आईआरजेसी ने अमेरिकी और इजराइली ठिकानों पर मिसाइल और ड्रोन से हमले किए हैं.",
-     "published_ts": 1798854884
+     "url": "https://www.aajtak.in/world/story/usa-israel-iran-military-conflict-operation-true-alliance-epic-fury-fatah-al-mubin-ntc-pvp-dskc-2736914-2027-01-02?utm_source=rssfeed",
+     "headline": "'ट्रू प्रॉमिस' से 'फतह अल-मुबीन' तक, मिलिट्री ऑपरेशनों के नामों का इतिहास",
+     "summary": "अमेरिका और इजरायल ने ईरान के खिलाफ संयुक्त सैन्य अभियान चलाकर मध्य पूर्व में तनाव को बढ़ा दिया है. इजरायल ने इसे 'ऑपरेशन ट्रू अलायंस' और अमेरिका ने 'एपिक फ्यूरी' नाम दिया है.",
+     "published_ts": 1798881354
     },
     {
      "source": "BBC Hindi",
-     "url": "https://www.bbc.com/hindi/articles/cjvggvdvkpexo?at_medium=RSS&at_campaign=rss",
-     "headline": "पाकिस्तान की चेतावनी, 'अगली बार भारत के साथ युद्ध हुआ तो अंजाम गंभीर होगा', चीन-अमेरिका के साथ दोस्ती पर क्या कहा",
-     "summary": "पाकिस्तान के इंटर-सर्विसेज़ पब्लिक रिलेशंस के महानिदेशक अहमद शरीफ़ चौधरी ने अमेरिकी पत्रकार कैटलिन डॉर्नबस को दिए एक इंटरव्यू में भारत से तनाव से जुड़े सवालों का जवाब दिया है.",
-     "published_ts": 1798819565
+     "url": "https://www.bbc.com/hindi/watch/cm8661y1xq94o?at_medium=RSS&at_campaign=rss",
+     "headline": "बांग्लादेश में सत्ता का नया समीकरण, भारत के लिए कितनी बड़ी रणनीतिक चुनौती?",
+     "summary": "करीब 15 साल तक बांग्लादेश की सत्ता में रहीं शेख़ हसीना की वतन वापसी का रास्ता मुश्किल है. 2024 में सत्ता से बेदखल होने के बाद से वो भारत में हैं और बांग्लादेश सरकार उनके प्रत्यर्पण की मांग कर रही है.",
+     "published_ts": 1798876850
     },
     {
      "source": "Aaj Tak",
-     "url": "https://www.aajtak.in/india/news/video/us-issues-travel-alert-for-uae-amid-rising-iran-threat-in-west-asia-ytvd-2736550-2027-01-02?utm_source=rssfeed",
-     "headline": "ईरान के खतरे के बीच यूएई के लिए ट्रैवल अलर्ट जारी",
-     "summary": "ईरान से बढ़ते तनाव और खतरे के बीच अमेरिका ने यूएई और पूरे पश्चिम एशिया के लिए ट्रैवल अलर्ट जारी किया है. अमेरिकी नागरिकों को इन क्षेत्रों की यात्रा से बचने और सतर्क रहने की सलाह दी गई है. पश्चिम एशिया में युद्ध के हालात फिर से गंभीर हो गए हैं.",
-     "published_ts": 1798854803
+     "url": "https://www.aajtak.in/sports/cricket/story/yashasvi-jaiswal-smashes-66-ball-ton-for-mumbai-against-uttar-pradesh-in-vijay-hazare-trophy-quarterfinal-aksp-dskc-2736917-2027-01-02?utm_source=rssfeed",
+     "headline": "8 मैच में 5 शतक! नए साल पर यशस्वी का कहर, 781 रन जड़ रचा इतिहास",
+     "summary": "यशस्वी जायसवाल ने अपना नाम इतिहास के पन्नों में सुनहरे अक्षरों में दर्ज करा लिया है. विजय हजारे ट्रॉफी 2026-27 के एक ही सीजन में 5 शतक ठोककर उन्होंने टूर्नामेंट के सबसे बड़े कीर्तिमान की बराबरी कर ली.",
+     "published_ts": 1798881049
     },
     {
      "source": "BBC Hindi",
-     "url": "https://www.bbc.com/hindi/articles/cw0kkg7vpd53o?at_medium=RSS&at_campaign=rss",
-     "headline": "5 करोड़ से ज़्यादा मुक़दमे पेंडिंग, फ़ैसलों में लग सकते हैं 300 साल, क्या एआई मदद करेगा?",
-     "summary": "भारत की अदालतों में 5 करोड़ से ज़्यादा मामले लंबित हैं और न्याय मिलने में दशकों लग सकते हैं. इस संकट को कम करने के लिए 'अदालत एआई' जैसे स्टार्टअप तकनीक की मदद से अदालती कामकाज को आसान बना रहे हैं.",
-     "published_ts": 1798814134
+     "url": "https://www.bbc.com/hindi/articles/c3pww7k2j128o?at_medium=RSS&at_campaign=rss",
+     "headline": "मोजतबा ख़ामेनेई को लेकर ट्रंप के दावे के बारे में अब तक क्या पता",
+     "summary": "अमेरिका और इसराइल ने शनिवार सुबह ईरान के कई शहरों पर हवाई हमले किए हैं. अमेरिकी राष्ट्रपति ट्रंप ने कहा कि इन हमलों में ईरान के सर्वोच्च नेता मोजतबा ख़ामेनेई के मारे जाने की संभावना है. हालांकि ईरान ने इस पर कोई प्रतिक्रिया नहीं दी है.",
+     "published_ts": 1798875973
     },
     {
      "source": "Aaj Tak",
-     "url": "https://www.aajtak.in/india/news/video/iran-ambassador-warns-us-and-israel-of-retaliation-following-strikes-in-west-asia-ytvd-2736548-2027-01-02?utm_source=rssfeed",
-     "headline": "ईरान ने अमेरिका और इजरायल को दी कड़ी चेतावनी",
-     "summary": "अमेरिका और इजरायल के संयुक्त हमले के बाद ईरान ने सख्त चेतावनी दी है. ईरानी राजदूत मोहम्मद फतह अली ने कहा कि वे दुश्मनों को ऐसा सबक सिखाएंगे जिसे वे कभी नहीं भूलेंगे. इस हमले में मिसाइल और ड्रोन का इस्तेमाल किया गया.",
-     "published_ts": 1798854768
+     "url": "https://www.aajtak.in/bihar/story/66-year-old-retired-engineer-anil-yadav-marries-32-year-old-woman-for-family-pension-in-bihar-news-lcly-strc-2736908-2027-01-02?utm_source=rssfeed",
+     "headline": "'मेरे बाद भी पेंशन...', अनिल ने बताई 66 साल में क्यों की शादी",
+     "summary": "बिहार के खगड़िया में 66 साल के रिटायर्ड इंजीनियर अनिल कुमार यादव ने 32 साल की अर्चना कुमारी वर्मा से शादी रचाई है. दोनों की मुलाकात शादी डॉट कॉम के जरिए हुई थी. पहली पत्नी की मौत के बाद अनिल अकेले हो गए थे.",
+     "published_ts": 1798880690
     },
     {
      "source": "BBC Hindi",
-     "url": "https://www.bbc.com/hindi/articles/c62330j3rdemo?at_medium=RSS&at_campaign=rss",
-     "headline": "'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति मुइज़्ज़ू के इस बयान पर भारत ने क्या कहा",
-     "summary": "मालदीव के राष्ट्रपति मोहम्मद मुइज़्ज़ू ने एक इंटरव्यू में 'पड़ोसी देश' पर आरोप लगाया है कि वह मालदीव पर हावी होने की कोशिश करता है, जो कभी नहीं होने दिया जाएगा. मालदीव के नेताओं ने इसे भारत पर निशाना बताया है और उनके बयान की आलोचना की है.",
-     "published_ts": 1798811690
+     "url": "https://www.bbc.com/hindi/articles/cmkggrnr49d7o?at_medium=RSS&at_campaign=rss",
+     "headline": "ईरान पर हमलों के लिए अमेरिका और इसराइल ने यही समय क्यों चुना?",
+     "summary": "डेमोक्रेटिक पार्टी के अमेरिकी कांग्रेस का नियंत्रण संभालने से महज दो दिन पहले राष्ट्रपति ने क्यूबा और ईरान में बड़े सैन्य अभियान शुरू किए हैं. ट्रंप ने दावा किया है कि इन हमलों में ईरान के शीर्ष लीडर मोजतबा ख़ामेनेई को निशाना बनाया गया.",
+     "published_ts": 1798872466
     },
     {
      "source": "Aaj Tak",
-     "url": "https://www.aajtak.in/world/story/usa-israel-iran-military-conflict-nuclear-program-tensions-ntc-pvp-dskc-2736539-2027-01-02?utm_source=rssfeed",
-     "headline": "इजरायल के आसमान में दिखीं इंटरसेप्टर मिसाइलें, पीएम आइजनकोट बोले- लंबी चल सकती है जंग",
-     "summary": "अमेरिका और इजरायल द्वारा ईरान पर किए गए हमलों के बाद क्षेत्र में सैन्य टकराव बढ़ गया है. ईरान ने जवाबी मिसाइल हमले किए, जबकि इजरायल ने अपने मिसाइल सुरक्षा सिस्टम को सक्रिय किया.",
-     "published_ts": 1798854605
+     "url": "https://www.aajtak.in/sports/cricket/story/irfan-pathan-questions-team-india-dressing-room-rift-gambhir-rohit-kohli-tspok-dskc-2736897-2027-01-02?utm_source=rssfeed",
+     "headline": "'...क्यों नहीं आतीं खबरें', गंभीर और ROKO के बीच फूट! द‍िग्गज भड़का",
+     "summary": "टीम इंडिया में गौतम गंभीर और रोहित शर्मा-विराट कोहली के बीच कथित अनबन की खबरों पर पूर्व क्रिकेटर इरफान पठान ने सवाल उठाए हैं. उन्होंने पूछा कि ड्रेसिंग रूम में फूट की खबरें सिर्फ वनडे सीरीज से पहले ही क्यों आती हैं? T20 और टेस्ट मैचों के दौरान ऐसी खबरें क्यों नहीं सुनाई देतीं?",
+     "published_ts": 1798880586
     }
    ],
    "india": [
     {
      "source": "BBC Hindi",
      "url": "https://www.bbc.co.uk/hindi/live/cm200xv7qg72t?at_medium=RSS&at_campaign=rss",
-     "headline": "ईरान की ओर से दागी गईं मिसाइलों से इसराइल में 40 से ज़्यादा लोग घायल",
-     "summary": "इसराइल की दमकल और बचाव सेवा के प्रवक्ता के मुताबिक़, गूश दान के एक शहर में मिसाइल का मलबा मिला है. वहां मामूली नुक़सान हुआ है और बचाव दल हालात संभाल रहे हैं.",
-     "published_ts": 1798855329
+     "headline": "अमेरिका और इसराइल के हमलों में ईरान में 22 लोगों की मौत, 95 से ज़्यादा घायल",
+     "summary": "ईरानी अधिकारियों के मुताबिक़, अमेरिका और इसराइल के ताज़ा हमलों में फ़ार्स प्रांत, मशहद और ख़ुर्रमशहर में कम से कम 22 लोगों की मौत हुई है.",
+     "published_ts": 1798881649
     },
     {
      "source": "Amar Ujala",
@@ -1219,142 +1198,149 @@
     {
      "source": "BBC Hindi",
      "url": "https://www.bbc.com/hindi/articles/crz6639n9g33o?at_medium=RSS&at_campaign=rss",
-     "headline": "अमेरिका और इसराइल का ईरान पर हमला, तेल अवीव की ओर दाग़ी गईं मिसाइलें, अब तक क्या पता",
-     "summary": "अमेरिका और इसराइल ने ईरान पर हवाई हमले किए हैं. ईरान के कई शहरों में धमाके सुनाई दिए हैं. इसके जवाब में ईरान ने भी इसराइल पर हमले किए हैं.",
-     "published_ts": 1798854962
+     "headline": "तेहरान से तेल अवीव तक धमाके, ईरान पर ताज़ा हमलों के बारे में अब तक क्या पता",
+     "summary": "अमेरिका और इसराइल के हमलों में ईरान में कई लोगों की मौत हुई है. इसके जवाब में ईरान ने भी मध्य-पूर्व के देशों में अमेरिकी ठिकानों पर हमले के दावे किए हैं. इसराइल से भी लोगों के घायल होने की ख़बर आई है.",
+     "published_ts": 1798877284
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/live/india-news/latest-and-breaking-news-today-in-hindi-live-2027-01-02",
-     "headline": "पढ़ें 2 जनवरी के मुख्य और ताजा समाचार - लाइव ब्रेकिंग न्यूज",
-     "summary": "Latest and Breaking News - Read today's latest and breaking news in hindi on Amarujala. यहां पढ़ें देश, दुनिया, खेल, मनोरंजन, धर्म, टेक्नोलॉजी, शिक्षा और आर्थिक जगत की खबरों का लाइव अपडेशन",
-     "published_ts": 1798855222
+     "url": "https://www.amarujala.com/india-news/tamil-nadu-allegations-of-firing-prisons-assault-inmates-negligence-medical-care-what-mp-demand-from-nhrc-2027-01-02",
+     "headline": "तमिलनाडु: जेलों में फायरिंग, कैदियों से मारपीट और इलाज में लापरवाही के आरोप; सांसद ने एनएचआरसी से क्या मांग की",
+     "summary": "",
+     "published_ts": 1798874193
     },
     {
      "source": "BBC Hindi",
-     "url": "https://www.bbc.com/hindi/articles/cjvggvdvkpexo?at_medium=RSS&at_campaign=rss",
-     "headline": "पाकिस्तान की चेतावनी, 'अगली बार भारत के साथ युद्ध हुआ तो अंजाम गंभीर होगा', चीन-अमेरिका के साथ दोस्ती पर क्या कहा",
-     "summary": "पाकिस्तान के इंटर-सर्विसेज़ पब्लिक रिलेशंस के महानिदेशक अहमद शरीफ़ चौधरी ने अमेरिकी पत्रकार कैटलिन डॉर्नबस को दिए एक इंटरव्यू में भारत से तनाव से जुड़े सवालों का जवाब दिया है.",
-     "published_ts": 1798819565
+     "url": "https://www.bbc.com/hindi/watch/cm8661y1xq94o?at_medium=RSS&at_campaign=rss",
+     "headline": "बांग्लादेश में सत्ता का नया समीकरण, भारत के लिए कितनी बड़ी रणनीतिक चुनौती?",
+     "summary": "करीब 15 साल तक बांग्लादेश की सत्ता में रहीं शेख़ हसीना की वतन वापसी का रास्ता मुश्किल है. 2024 में सत्ता से बेदखल होने के बाद से वो भारत में हैं और बांग्लादेश सरकार उनके प्रत्यर्पण की मांग कर रही है.",
+     "published_ts": 1798876850
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/india-news/2-january-2027-major-events-2027-01-01",
-     "headline": "आज के दिन: पीएम मोदी युवाओं को देंगे नियुक्ति पत्र; राष्ट्रपति मुर्मू ओडिशा में छात्रों से करेंगी मुलाकात",
-     "summary": "2 January 2027 Major Events- आज के दिन: पीएम मोदी युवाओं को देंगे नियुक्ति पत्र; राष्ट्रपति मुर्मू ओडिशा में छात्रों से करेंगी मुलाकात",
-     "published_ts": 1798851090
+     "url": "https://www.amarujala.com/india-news/maharashtra-rohit-pawar-rules-out-new-party-rejects-third-front-vows-to-fight-bjp-backs-congress-ideology-2027-01-02",
+     "headline": "महाराष्ट्र: राकांपा-एसपी से अलग होकर नई पार्टी के गठन पर क्या बोले रोहित पवार, क्यों किया कांग्रेस का जिक्र?",
+     "summary": "महाराष्ट्र: राकांपा-एसपी से अलग होकर नई पार्टी के गठन पर क्या बोले रोहित पवार, क्यों किया कांग्रेस का जिक्र? Maharashtra: Rohit Pawar Rules Out New Party, Rejects Third Front; Vows to Fight BJP, Backs Congress Ideology",
+     "published_ts": 1798873753
     },
     {
      "source": "BBC Hindi",
-     "url": "https://www.bbc.com/hindi/articles/cw0kkg7vpd53o?at_medium=RSS&at_campaign=rss",
-     "headline": "5 करोड़ से ज़्यादा मुक़दमे पेंडिंग, फ़ैसलों में लग सकते हैं 300 साल, क्या एआई मदद करेगा?",
-     "summary": "भारत की अदालतों में 5 करोड़ से ज़्यादा मामले लंबित हैं और न्याय मिलने में दशकों लग सकते हैं. इस संकट को कम करने के लिए 'अदालत एआई' जैसे स्टार्टअप तकनीक की मदद से अदालती कामकाज को आसान बना रहे हैं.",
-     "published_ts": 1798814134
+     "url": "https://www.bbc.com/hindi/articles/c3pww7k2j128o?at_medium=RSS&at_campaign=rss",
+     "headline": "मोजतबा ख़ामेनेई को लेकर ट्रंप के दावे के बारे में अब तक क्या पता",
+     "summary": "अमेरिका और इसराइल ने शनिवार सुबह ईरान के कई शहरों पर हवाई हमले किए हैं. अमेरिकी राष्ट्रपति ट्रंप ने कहा कि इन हमलों में ईरान के सर्वोच्च नेता मोजतबा ख़ामेनेई के मारे जाने की संभावना है. हालांकि ईरान ने इस पर कोई प्रतिक्रिया नहीं दी है.",
+     "published_ts": 1798875973
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/india-news/from-war-in-west-asia-and-changes-to-rbi-currency-notes-to-gurez-tragedy-read-latest-news-across-country-world-2027-01-02",
-     "headline": "सुर्खियां: पश्चिम एशिया में जंग, आरबीआई के नोटों में बदलाव से लेकर गुरेज त्रासदी तक; पढ़ें देश-दुनिया की खबरें",
-     "summary": "सुर्खियां: पश्चिम एशिया में जंग, आरबीआई के नोटों में बदलाव से लेकर गुरेज त्रासदी तक; पढ़ें देश-दुनिया की खबरें- From war in West Asia and changes to RBI currency notes to Gurez tragedy read latest news across country world",
-     "published_ts": 1798850835
+     "url": "https://www.amarujala.com/india-news/cong-leader-hassan-demands-withdrawal-of-keralam-govt-calendar-2027-01-02",
+     "headline": "केरलम: सरकार के कैलेंडर में राम मंदिर प्राण प्रतिष्ठा दिवस, कांग्रेस ने जताई आपत्ति; भाजपा ने माकपा को घेरा",
+     "summary": "केरलम: सरकार के कैलेंडर में राम मंदिर प्राण प्रतिष्ठा दिवस, कांग्रेस ने जताई आपत्ति; भाजपा ने माकपा को घेरा",
+     "published_ts": 1798873429
     },
     {
      "source": "BBC Hindi",
-     "url": "https://www.bbc.com/hindi/articles/c62330j3rdemo?at_medium=RSS&at_campaign=rss",
-     "headline": "'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति मुइज़्ज़ू के इस बयान पर भारत ने क्या कहा",
-     "summary": "मालदीव के राष्ट्रपति मोहम्मद मुइज़्ज़ू ने एक इंटरव्यू में 'पड़ोसी देश' पर आरोप लगाया है कि वह मालदीव पर हावी होने की कोशिश करता है, जो कभी नहीं होने दिया जाएगा. मालदीव के नेताओं ने इसे भारत पर निशाना बताया है और उनके बयान की आलोचना की है.",
-     "published_ts": 1798811690
+     "url": "https://www.bbc.com/hindi/articles/cmkggrnr49d7o?at_medium=RSS&at_campaign=rss",
+     "headline": "ईरान पर हमलों के लिए अमेरिका और इसराइल ने यही समय क्यों चुना?",
+     "summary": "डेमोक्रेटिक पार्टी के अमेरिकी कांग्रेस का नियंत्रण संभालने से महज दो दिन पहले राष्ट्रपति ने क्यूबा और ईरान में बड़े सैन्य अभियान शुरू किए हैं. ट्रंप ने दावा किया है कि इन हमलों में ईरान के शीर्ष लीडर मोजतबा ख़ामेनेई को निशाना बनाया गया.",
+     "published_ts": 1798872466
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/india-news/2-6-million-people-targeted-in-cyber-fraud-11-months-7800-complaints-filed-daily-losses-amount-34895-crore-2027-01-02",
-     "headline": "साइबर ठगी: 11 महीने में 26 लाख से ज्यादा लोग शिकार, हर दिन 7,800 शिकायतें; 34,895 करोड़ रुपये की चपत",
-     "summary": "साइबर ठगी: 11 महीने में 26 लाख से ज्यादा लोग शिकार, हर दिन 7,800 शिकायतें; 34,895 करोड़ रुपये की चपत- 2.6 million people targeted in Cyber fraud 11 months 7800 complaints filed daily losses amount 34895 crore",
-     "published_ts": 1798847320
+     "url": "https://www.amarujala.com/india-news/us-israel-vs-iran-war-pm-narendra-modi-expresses-concern-west-asia-conflict-cabinet-committee-on-security-2027-01-02",
+     "headline": "पीएम मोदी ने पश्चिम एशिया संघर्ष पर जताई चिंता: कैबिनेट की समिति की बैठक आज, भारत पर इसके असर पर तय चर्चा",
+     "summary": "प्रधानमंत्री नरेंद्र मोदी आज कैबिनेट की सुरक्षा समिति की बैठक की अध्यक्षता करेंगे। इस बैठक में पश्चिम एशिया संघर्ष और इसके भारत और भारतीयों पर पड़ने वाले असर पर चर्चा की जाएगी।",
+     "published_ts": 1798872855
     }
    ],
    "karnataka": [
     {
-     "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/india-news/10-omr-sheets-tampered-with-middleman-collected-rs-3-94-crore-2027-01-01",
-     "headline": "ईडी: कर्नाटक लोक सेवा आयोग में 10 ओएमआर उत्तर पुस्तिकाओं के साथ छेड़छाड़, बिचौलिए ने वसूले 3.94 करोड़",
-     "summary": "बेंगलुरु जोनल कार्यालय की कार्रवाई में KPSC परीक्षाओं में गड़बड़ी और रिश्वतखोरी के सबूत मिले। जांच में 10 उम्मीदवारों की OMR उत्तर पुस्तिकाएं बदले जाने तथा बिचौलिए द्वारा 3.94 करोड़ रुपये लेने का खुलासा हुआ।",
-     "published_ts": 1798763777
+     "source": "Aaj Tak",
+     "url": "https://www.aajtak.in/education/career/story/harish-indoor-strawberry-farming-investment-agriculture-innovation-ngix-dskc-2736807-2027-01-02?utm_source=rssfeed",
+     "headline": "क्यों CA की नौकरी छोड़कर कर रहा है खेती? कैसे पकड़ी ये राह",
+     "summary": "हरीश ने साल 2014 में CA की परीक्षा पास की थी. इस परीक्षा में उन्हें 16वीं रैंक मिली थी लेकिन फिर उनका मन खेती की तरफ चला गया है. इसके बाद उन्होंने फ्रेगरिया नाम का एक स्टार्टअप शुरू किया, जो कर्नाटक में 8.5 करोड़ का इनडोर स्ट्रॉबरी फॉर्म शुरू किया है.",
+     "published_ts": 1798871997
     }
    ],
    "international": [
     {
      "source": "BBC Hindi",
      "url": "https://www.bbc.co.uk/hindi/live/cm200xv7qg72t?at_medium=RSS&at_campaign=rss",
-     "headline": "ईरान की ओर से दागी गईं मिसाइलों से इसराइल में 40 से ज़्यादा लोग घायल",
-     "summary": "इसराइल की दमकल और बचाव सेवा के प्रवक्ता के मुताबिक़, गूश दान के एक शहर में मिसाइल का मलबा मिला है. वहां मामूली नुक़सान हुआ है और बचाव दल हालात संभाल रहे हैं.",
-     "published_ts": 1798855330
+     "headline": "अमेरिका और इसराइल के हमलों में ईरान में 22 लोगों की मौत, 95 से ज़्यादा घायल",
+     "summary": "ईरानी अधिकारियों के मुताबिक़, अमेरिका और इसराइल के ताज़ा हमलों में फ़ार्स प्रांत, मशहद और ख़ुर्रमशहर में कम से कम 22 लोगों की मौत हुई है.",
+     "published_ts": 1798881649
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/world/us-israel-attack-on-iran-attempt-to-target-supreme-leader-mojtaba-khamenei-explosions-in-several-cities-2027-01-02",
-     "headline": "ईरान पर अमेरिका-इस्राइल का हमला: सुप्रीम लीडर खामेनेई को निशाना बनाने की कोशिश का दावा; कई शहरों में धमाके",
-     "summary": "ईरान पर अमेरिका-इस्राइल का हमला: सुप्रीम लीडर खामेनेई को निशाना बनाने की कोशिश का दावा; कई शहरों में धमाके- US-Israel attack on Iran Attempt to target Supreme Leader Mojtaba Khamenei explosions in several cities",
-     "published_ts": 1798852092
+     "url": "https://www.amarujala.com/world/west-asia-tension-iran-incensed-by-us-israel-strikes-rezaei-says-we-will-teach-enemy-an-unforgettable-lesson-2027-01-02",
+     "headline": "ईरान में इमरजेंसी जैसे हालात: स्कूलों में ऑनलाइन पढ़ाई, सरकारी दफ्तर बंद; अमेरिका को रेजाई ने दी खुली चेतावनी",
+     "summary": "पश्चिम एशिया तनाव: अमेरिका-इस्राइल के हमलों से भड़का ईरान, रेजाई बोले- दुश्मन को कभी न भूलने वाला सबक सिखाएंगे West Asia tension Iran incensed by US-Israel strikes Rezaei says We will teach enemy an unforgettable lesson",
+     "published_ts": 1798870754
     },
     {
      "source": "BBC Hindi",
      "url": "https://www.bbc.com/hindi/articles/crz6639n9g33o?at_medium=RSS&at_campaign=rss",
-     "headline": "अमेरिका और इसराइल का ईरान पर हमला, तेल अवीव की ओर दाग़ी गईं मिसाइलें, अब तक क्या पता",
-     "summary": "अमेरिका और इसराइल ने ईरान पर हवाई हमले किए हैं. ईरान के कई शहरों में धमाके सुनाई दिए हैं. इसके जवाब में ईरान ने भी इसराइल पर हमले किए हैं.",
-     "published_ts": 1798854962
+     "headline": "तेहरान से तेल अवीव तक धमाके, ईरान पर ताज़ा हमलों के बारे में अब तक क्या पता",
+     "summary": "अमेरिका और इसराइल के हमलों में ईरान में कई लोगों की मौत हुई है. इसके जवाब में ईरान ने भी मध्य-पूर्व के देशों में अमेरिकी ठिकानों पर हमले के दावे किए हैं. इसराइल से भी लोगों के घायल होने की ख़बर आई है.",
+     "published_ts": 1798877284
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/world/usa-firing-multiple-people-killed-injured-by-gunfire-during-new-year-celebrations-2027-01-02",
-     "headline": "अमेरिका: नए साल के जश्न के दौरान अंधाधुंध गोलीबारी, कई की मौत, बच्चों समेत दस से ज्यादा लोग घायल",
-     "summary": "अमेरिका: नए साल के जश्न के दौरान अंधाधुंध गोलीबारी, कई की मौत, बच्चों समेत दस से ज्यादा लोग घायल",
-     "published_ts": 1798850567
+     "url": "https://www.amarujala.com/world/indian-national-killed-in-dubai-by-debris-from-intercepted-iranian-missile-2027-01-02",
+     "headline": "दुबई: ईरानी मिसाइल का मलबा गिरने से भारतीय की मौत, दो लोग घायल; बुर्ज खलीफा के पास हुआ हादसा",
+     "summary": "दुबई: ईरानी मिसाइल का मलबा गिरने से भारतीय की मौत, दो लोग घायल; बुर्ज खलीफा के पास हुआ हादसा",
+     "published_ts": 1798870643
     },
     {
      "source": "BBC Hindi",
-     "url": "https://www.bbc.com/hindi/articles/cjvggvdvkpexo?at_medium=RSS&at_campaign=rss",
-     "headline": "पाकिस्तान की चेतावनी, 'अगली बार भारत के साथ युद्ध हुआ तो अंजाम गंभीर होगा', चीन-अमेरिका के साथ दोस्ती पर क्या कहा",
-     "summary": "पाकिस्तान के इंटर-सर्विसेज़ पब्लिक रिलेशंस के महानिदेशक अहमद शरीफ़ चौधरी ने अमेरिकी पत्रकार कैटलिन डॉर्नबस को दिए एक इंटरव्यू में भारत से तनाव से जुड़े सवालों का जवाब दिया है.",
-     "published_ts": 1798819565
+     "url": "https://www.bbc.com/hindi/watch/cm8661y1xq94o?at_medium=RSS&at_campaign=rss",
+     "headline": "बांग्लादेश में सत्ता का नया समीकरण, भारत के लिए कितनी बड़ी रणनीतिक चुनौती?",
+     "summary": "करीब 15 साल तक बांग्लादेश की सत्ता में रहीं शेख़ हसीना की वतन वापसी का रास्ता मुश्किल है. 2024 में सत्ता से बेदखल होने के बाद से वो भारत में हैं और बांग्लादेश सरकार उनके प्रत्यर्पण की मांग कर रही है.",
+     "published_ts": 1798876850
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/world/has-war-broken-out-again-in-west-asia-us-and-israel-jointly-fire-missiles-at-iran-tehran-retaliates-2027-01-02",
-     "headline": "पश्चिम एशिया में फिर छिड़ा युद्ध?: अमेरिका और इस्राइल ने मिलकर ईरान पर दागीं मिसाइलें, तेहरान ने किया पलटवार",
-     "summary": "पश्चिम एशिया में फिर छिड़ा युद्ध?: अमेरिका और इस्राइल ने मिलकर ईरान पर दागीं मिसाइलें, तेहरान ने किया पलटवार- Has war broken out again in West Asia US and Israel jointly fire missiles at Iran Tehran retaliates",
-     "published_ts": 1798849366
+     "url": "https://www.amarujala.com/world/iran-warns-of-devastating-strikes-as-retaliatory-attacks-trigger-alerts-across-8-countries-2027-01-02",
+     "headline": "ईरान का बदला लेने का एलान: गालिबाफ बोले- अब होगा विनाशकारी प्रहार, नौ देशों में हमले का अलर्ट; और भड़केगी जंग?",
+     "summary": "ईरान का बदला लेने का एलान: गालिबाफ बोले- अब होगा विनाशकारी प्रहार, आठ देशों में हमले का अलर्ट; और भड़केगी जंग?--Iran Warns of Devastating Strikes as Retaliatory Attacks Trigger Alerts Across 8 Countries",
+     "published_ts": 1798868482
     },
     {
      "source": "BBC Hindi",
-     "url": "https://www.bbc.com/hindi/articles/cw0kkg7vpd53o?at_medium=RSS&at_campaign=rss",
-     "headline": "5 करोड़ से ज़्यादा मुक़दमे पेंडिंग, फ़ैसलों में लग सकते हैं 300 साल, क्या एआई मदद करेगा?",
-     "summary": "भारत की अदालतों में 5 करोड़ से ज़्यादा मामले लंबित हैं और न्याय मिलने में दशकों लग सकते हैं. इस संकट को कम करने के लिए 'अदालत एआई' जैसे स्टार्टअप तकनीक की मदद से अदालती कामकाज को आसान बना रहे हैं.",
-     "published_ts": 1798814134
+     "url": "https://www.bbc.com/hindi/articles/c3pww7k2j128o?at_medium=RSS&at_campaign=rss",
+     "headline": "मोजतबा ख़ामेनेई को लेकर ट्रंप के दावे के बारे में अब तक क्या पता",
+     "summary": "अमेरिका और इसराइल ने शनिवार सुबह ईरान के कई शहरों पर हवाई हमले किए हैं. अमेरिकी राष्ट्रपति ट्रंप ने कहा कि इन हमलों में ईरान के सर्वोच्च नेता मोजतबा ख़ामेनेई के मारे जाने की संभावना है. हालांकि ईरान ने इस पर कोई प्रतिक्रिया नहीं दी है.",
+     "published_ts": 1798875973
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/world/young-people-born-after-2008-will-never-able-to-buy-cigarettes-in-britain-what-fine-those-who-break-rules-2027-01-02",
-     "headline": "ब्रिटेन: 2008 के बाद जन्मे युवाओं को जिंदगीभर नहीं मिलेगी सिगरेट, नियम तोड़ने वालों पर कितना लगेगा जुर्माना?",
-     "summary": "ब्रिटेन: 2008 के बाद जन्मे युवाओं को जिंदगीभर नहीं मिलेगी सिगरेट, नियम तोड़ने वालों पर कितना लगेगा जुर्माना?- Young people born after 2008 will never able to buy cigarettes in Britain what fine those who break rules",
-     "published_ts": 1798849008
+     "url": "https://www.amarujala.com/world/trump-claims-iran-supreme-leader-may-be-killed-us-strikes-on-nuclear-sites-2027-01-02",
+     "headline": "ट्रंप का दावा: ईरान के सर्वोच्च नेता पर हमले का असर, 48 घंटे में खुलेगा मौत का राज, परमाणु ठिकाना भी निशाने पर",
+     "summary": "ट्रंप का दावा: ईरान के सर्वोच्च नेता पर हमले का असर, 48 घंटे में खुलेगा मौत का राज, परमाणु ठिकाना भी निशाने पर",
+     "published_ts": 1798864478
     },
     {
      "source": "BBC Hindi",
-     "url": "https://www.bbc.com/hindi/articles/c62330j3rdemo?at_medium=RSS&at_campaign=rss",
-     "headline": "'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति मुइज़्ज़ू के इस बयान पर भारत ने क्या कहा",
-     "summary": "मालदीव के राष्ट्रपति मोहम्मद मुइज़्ज़ू ने एक इंटरव्यू में 'पड़ोसी देश' पर आरोप लगाया है कि वह मालदीव पर हावी होने की कोशिश करता है, जो कभी नहीं होने दिया जाएगा. मालदीव के नेताओं ने इसे भारत पर निशाना बताया है और उनके बयान की आलोचना की है.",
-     "published_ts": 1798811690
+     "url": "https://www.bbc.com/hindi/articles/cmkggrnr49d7o?at_medium=RSS&at_campaign=rss",
+     "headline": "ईरान पर हमलों के लिए अमेरिका और इसराइल ने यही समय क्यों चुना?",
+     "summary": "डेमोक्रेटिक पार्टी के अमेरिकी कांग्रेस का नियंत्रण संभालने से महज दो दिन पहले राष्ट्रपति ने क्यूबा और ईरान में बड़े सैन्य अभियान शुरू किए हैं. ट्रंप ने दावा किया है कि इन हमलों में ईरान के शीर्ष लीडर मोजतबा ख़ामेनेई को निशाना बनाया गया.",
+     "published_ts": 1798872466
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/world/world-news-updates-mike-waltz-becomes-white-house-press-secretary-donald-trump-escalation-in-cuba-iran-2027-01-02",
-     "headline": "दुनिया की खबरें: गाजा में इस्राइली हमलों में 18 लोगों की मौत; ट्रंप बोले- ईरान पर कार्रवाई की कोई योजना नहीं",
-     "summary": "दुनिया की खबरें: माइक वॉल्ट्ज बने व्हाइट हाउस के नए प्रेस सचिव, क्यूबा के साथ तनाव से बढ़ी चुनौती",
-     "published_ts": 1798847587
+     "url": "https://www.amarujala.com/world/us-israel-attack-iran-mojtaba-khamenei-and-irgc-officials-leaders-targeted-b1-bombers-and-moab-used-explainer-2027-01-02",
+     "headline": "एक्सप्लेनर: ईरान पर महीनों बाद अमेरिका-इस्राइल ने क्यों बोला हमला, किन हथियारों का हुआ इस्तेमाल, कितना नुकसान?",
+     "summary": "अमेरिका और इस्राइल ने महीनों बाद अचानक ईरान को निशाना क्यों बनाया? इस हमले के लिए किन-किन हथियारों का इस्तेमाल हुआ? इस हमले के लिए दोनों देशों ने क्या तरकीब आजमाई? आइये जानते हैं...",
+     "published_ts": 1798859876
     }
    ],
    "business": [
+    {
+     "source": "Amar Ujala",
+     "url": "https://www.amarujala.com/business/business-diary/oil-flows-out-of-the-middle-east-despite-ongoing-iranian-attacks-in-strait-of-hormuz-crude-drops-from-120-2027-01-02",
+     "headline": "पश्चिम एशिया: जंग के 10 महीने बाद भी होर्मुज में जहाजों पर हमले जारी, फिर भी दुनिया तक कैसे पहुंच रहा तेल?",
+     "summary": "पश्चिम एशिया में 28 फरवरी को युद्ध शुरू होने के बाद से अब तक होर्मुज जलडमरूमध्य के आसपास करीब 200 जहाजों पर हमले हो चुके हैं और कम से कम 33 नाविकों (लगभग सभी भारत और एशिया के अन्य हिस्सों से) की मौत हुई है।",
+     "published_ts": 1798872028
+    },
     {
      "source": "Amar Ujala",
      "url": "https://www.amarujala.com/business/business-diary/breaking-traffic-rules-become-costlier-motor-insurance-premiums-rise-repeat-traffic-violations-what-proposal-2027-01-02",
@@ -1417,16 +1403,51 @@
      "headline": "बैंक ऑफ महाराष्ट्र: सैलरी आने के एक घंटे बाद ही खाली हो गए खाते, दिखा 'जीरो बैलेंस', बैंक ने क्या बताया?",
      "summary": "सैलरी क्रेडिट के बाद जीरो बैलेंस: शुक्रवार, 1 जनवरी को दक्षिण मुंबई स्थित मंत्रालय में काम करने वाले कई सरकारी कर्मचारियों के बैंक ऑफ महाराष्ट्र खातों में सुबह करीब 10 बजे सैलरी आई, लेकिन एक घंटे बाद ही बैलेंस 'जीरो' दिखने लगा।",
      "published_ts": 1798769885
-    },
-    {
-     "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/india-news/rbi-to-issue-new-10-and-20-notes-100rs-notes-to-get-special-coating-what-will-change-2027-01-01",
-     "headline": "आरबीआई: 10 और 20 रुपये के नोटों में होंगे नए सुरक्षा फीचर, ₹100 के नोट पर भी होगी खास कोटिंग, जानें सबकुछ",
-     "summary": "आरबीआई लाएगा नए 10 और 20 रुपये के नोट: 100 रुपये के नोट पर भी होगी खास कोटिंग, जानें क्या बदलेगा",
-     "published_ts": 1798769822
     }
    ],
    "technology": [
+    {
+     "source": "Amar Ujala",
+     "url": "https://www.amarujala.com/technology/tech-diary/pink-power-ranger-hacker-takes-down-voyeur-website-replaces-75-000-videos-with-toilet-footage-2027-01-02",
+     "headline": "गुप्त वीडियो बेचने वालों को हैकर का अनाेखा जवाब: 75 हजार क्लिप्स उड़ाकर डाल दिए टॉयलेट फुटेज, कैसे खुला राज?",
+     "summary": "हैक्टिविस्ट मार्था रूट ने महिलाओं के गुप्त वीडियो बेचने वाली एक कथित वेबसाइट को हैक किया। इस प्लेटफॉर्म पर महिलाओं की बिना सहमति रिकॉर्ड की गई निजी वीडियो क्लिप बेची जाती थीं।",
+     "published_ts": 1798870974
+    },
+    {
+     "source": "Amar Ujala",
+     "url": "https://www.amarujala.com/technology/tech-diary/dubai-international-roaming-plans-2027-jio-vs-airtel-vs-vi-2027-01-02",
+     "headline": "दुबई घूमने जा रहे हैं तो करा लें ये रिचार्ज: जिओ, एयरटेल और वीआई के रोमिंग प्लान में कौन दे रहा ज्यादा फायदा?",
+     "summary": "जिओ का यूएई रोमिंग प्लान 898 रुपये से शुरू होता है, जिसमें 7 दिन की वैधता मिलती है। एयरटेल के प्रीपेड रोमिंग पैक की शुरुआती कीमत 698 रुपये है। पात्र एयरटेल पोस्टपेड ग्राहकों को हर 12 महीने में 5 दिन का फ्री रोमिंग बेनिफिट मिल सकता है।",
+     "published_ts": 1798870417
+    },
+    {
+     "source": "Amar Ujala",
+     "url": "https://www.amarujala.com/technology/tech-diary/bsnl-new-year-offer-97-recharge-plan-brings-unlimited-calling-data-sms-for-20-days-2027-01-02",
+     "headline": "महज 97 रुपये में BSNL का ट्रिपल फायदा: अनलिमिटेड कॉलिंग, डेटा व एसएमएस, कौन उठा सकता है फायदा? जान लें यह शर्त",
+     "summary": "बीएसएनएल ने नए साल पर 97 रुपये का रिचार्ज पेश किया। इसमें 20 दिन की वैधता और अनलिमिटेड कॉलिंग मिलेगी।",
+     "published_ts": 1798868097
+    },
+    {
+     "source": "Amar Ujala",
+     "url": "https://www.amarujala.com/technology/tech-diary/2027-budget-smartphones-launching-in-india-lava-redmi-vivo-samsung-realme-2026-12-30",
+     "headline": "2027 में बजट स्मार्टफोन बाजार में आएगी बहार: कम कीमत में मिलेगी बड़ी बैटरी और 5जी; कई मॉडल हैं तैयार",
+     "summary": "",
+     "published_ts": 1798862462
+    },
+    {
+     "source": "Amar Ujala",
+     "url": "https://www.amarujala.com/technology/tech-diary/microsoft-launches-mai-cyber-2-flash-ai-model-detect-software-vulnerabilities-up-to-lower-cost-2027-01-02",
+     "headline": "कम खर्च में साइबर सुरक्षा होगी मजबूत: माइक्रोसॉफ्ट ने लॉन्च किया MAI साइबर 2 फ्लैश, क्या है इस मॉडल में खास?",
+     "summary": "माइक्रोसॉफ्ट का यह मॉडल GPT-6 साइबर के मुकाबले सिर्फ 11% लागत में 85.14% सटीकता देता है। MAI साइबर 2 फ्लैश कमजोरियों की पहचान और पेनेट्रेशन टेस्टिंग में इस्तेमाल किया जा सकता है।",
+     "published_ts": 1798861712
+    },
+    {
+     "source": "Amar Ujala",
+     "url": "https://www.amarujala.com/technology/tech-diary/whatsapp-alternative-india-may-get-a-desi-messaging-app-in-2027-2027-01-02",
+     "headline": "2027 में व्हाट्सएप को मिल सकती है टक्कर: अश्विनी वैष्णव ने जताई देसी विकल्प की उम्मीद, जानें क्या कहा?",
+     "summary": "भारत में 2027 तक व्हाट्सएप और टेलिग्राम जैसे मैसेजिंग एप का घरेलू विकल्प आ सकता है। अश्विनी वैष्णव ने देश में सुरक्षित और आत्मनिर्भर डिजिटल प्लेटफॉर्म बनाने पर जोर दिया।",
+     "published_ts": 1798833445
+    },
     {
      "source": "Amar Ujala",
      "url": "https://www.amarujala.com/technology/tech-diary/upi-transactions-hit-record-above-32-lakh-crore-in-december-2026-2027-01-01",
@@ -1454,57 +1475,43 @@
      "headline": "फोन में बिना सिम नहीं कर सकेंगे चैट: सिम बाइंडिंग नियम अनिवार्य, जानें आज से लागू हुए मैसेजिंग के बड़े बदलाव",
      "summary": "एक जनवरी से व्हाट्सएप, टेलीग्राम और दूसरे मैसेजिंग एप्स पर सिम बाइंडिंग का नियम लागू हुआ। अब अकाउंट से जुड़ा रजिस्टर्ड सिम फोन में रखना और उसे एक्टिव रखना अनिवार्य होगा।",
      "published_ts": 1798776404
-    },
-    {
-     "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/technology/tip-of-the-day/secure-your-banking-and-social-media-accounts-in-2027-with-advance-safety-tools-passkey-authenticator-tfa-2026-12-31",
-     "headline": "सेफ्टी टिप्स: अब केवल पासवर्ड से नहीं बनेगी बात, 2027 में अपने बैंक-सोशल मीडिया अकाउंट को ऐसे रखें सुरक्षित",
-     "summary": "",
-     "published_ts": 1798767004
-    },
-    {
-     "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/technology/tech-diary/indias-own-mobile-phone-brand-in-2027-ashwini-vaishnaw-2027-01-01",
-     "headline": "2027 में आएगा भारत का अपना मोबाइल फोन ब्रांड: चिप निर्माण में भी बढ़ेगी ताकत, अश्विनी वैष्णव ने और क्या बताया?",
-     "summary": "भारत का अपना मोबाइल फोन ब्रांड 2027 में आने वाला है। असम के जागीरोड में टाटा समूह की बड़ी चिप इकाई का उद्घाटन होगा। चिप उद्योग से जुड़ी सामग्री और मशीनरी बनाने वाली कंपनियों ने निवेश का भरोसा दिया है।",
-     "published_ts": 1798765108
-    },
-    {
-     "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/technology/tech-diary/anthropic-apologises-after-two-privacy-incidents-2027-01-01",
-     "headline": "क्लॉड यूजर्स की प्राइवेसी पर सवाल: 2 मामलों में घिरी एंथ्रोपिक ने मांगी माफी, अब बदलेगी डेटा जुटाने के तरीके",
-     "summary": "एंथ्रोपिक ने निजता से जुड़ी अपनी गलतियों के लिए माफी मांगी है। एक हफ्ते के भीतर कंपनी ने दो मामलों का खुलासा किया। कंपनी डेटा जुटाने के तरीकों और बाहरी वेंडरों की समीक्षा करेगी। निजता के सिद्धांत सार्वजनिक करने और निवेश बढ़ाने की भी योजना है।",
-     "published_ts": 1798761520
-    },
-    {
-     "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/technology/tech-diary/virginia-declares-emergency-over-ai-assisted-cyber-threats-2027-01-01",
-     "headline": "साइबर हमलों से हिला वर्जीनिया: गवर्नर ने लगाई इमरजेंसी, क्या एआई बना रहा है हैकर्स को और खतरनाक?",
-     "summary": "वर्जीनिया में बढ़ते साइबर हमलों के चलते आपातकाल घोषित किया गया है। साइबर सुरक्षा में मदद के लिए नेशनल गार्ड के जवान लगाए गए हैं। दिसंबर में ऐसा कदम उठाने वाला यह पांचवां अमेरिकी राज्य है।",
-     "published_ts": 1798758186
-    },
-    {
-     "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/technology/tech-diary/tesla-unveils-optimus-gen-3-humanoid-robot-plays-football-lifts-sofas-without-human-control-2027-01-01",
-     "headline": "फुटबॉल खेलने से लेकर घर के काम तक: एलन मस्क के ऑप्टिमस जेन 3 ने किया कमाल, क्या है टेस्ला के रोबोट की खासियत?",
-     "summary": "टेस्ला ने अपने ऑप्टिमस जेन 3 ह्यूमनॉइड रोबोट का नया वीडियो जारी कर उसकी क्षमताएं दिखाई। रोबोट फुटबॉल खेलने के साथ सोफा उठाने और किराने का सामान संभालने जैसे काम करते नजर आया।",
-     "published_ts": 1798756806
-    },
-    {
-     "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/technology/tip-of-the-day/google-account-security-7-ways-to-protect-gmail-2027-01-01",
-     "headline": "जीमेल को हैकर्स से बचाना है?: आज ही करें 7 जरूरी काम, नहीं तो आपके अकाउंट पर भी हो सकता है खतरा",
-     "summary": "गूगल अकाउंट के लिए लंबा और बिल्कुल अलग पासवर्ड रखें। टू-स्टेप वेरिफिकेशन और पासकी से सुरक्षा मजबूत करें। अनजान डिवाइस और ऐप की पहुंच तुरंत हटाएं। फर्जी लॉगइन लिंक और संदिग्ध संदेशों से सतर्क रहें।",
-     "published_ts": 1798753436
     }
    ],
    "sports": [
     {
      "source": "BBC Hindi",
      "url": "https://www.bbc.co.uk/hindi/live/cm200xv7qg72t?at_medium=RSS&at_campaign=rss",
-     "headline": "ईरान की ओर से दागी गईं मिसाइलों से इसराइल में 40 से ज़्यादा लोग घायल",
-     "summary": "इसराइल की दमकल और बचाव सेवा के प्रवक्ता के मुताबिक़, गूश दान के एक शहर में मिसाइल का मलबा मिला है. वहां मामूली नुक़सान हुआ है और बचाव दल हालात संभाल रहे हैं.",
-     "published_ts": 1798855330
+     "headline": "अमेरिका और इसराइल के हमलों में ईरान में 22 लोगों की मौत, 95 से ज़्यादा घायल",
+     "summary": "ईरानी अधिकारियों के मुताबिक़, अमेरिका और इसराइल के ताज़ा हमलों में फ़ार्स प्रांत, मशहद और ख़ुर्रमशहर में कम से कम 22 लोगों की मौत हुई है.",
+     "published_ts": 1798881651
+    },
+    {
+     "source": "Amar Ujala",
+     "url": "https://www.amarujala.com/sports/football/brazilian-soccer-player-arthur-sales-has-died-after-sustaining-a-serious-injury-in-training-2027-01-02",
+     "headline": "ब्राजील: फुटबॉलर आर्थर सेल्स का 24 साल की उम्र में निधन, ट्रेनिंग के दौरान हुए थे चोटिल; जानें कैसा रहा करियर",
+     "summary": "ब्राजील के 24 वर्षीय फुटबॉलर आर्थर सेल्स का ट्रेनिंग के दौरान सिर में गंभीर चोट लगने के करीब दो सप्ताह बाद निधन हो गया। वह दक्षिण अफ्रीकी क्लब मामेलोडी सनडाउंस के लिए खेलते थे।",
+     "published_ts": 1798869479
+    },
+    {
+     "source": "BBC Hindi",
+     "url": "https://www.bbc.com/hindi/articles/crz6639n9g33o?at_medium=RSS&at_campaign=rss",
+     "headline": "तेहरान से तेल अवीव तक धमाके, ईरान पर ताज़ा हमलों के बारे में अब तक क्या पता",
+     "summary": "अमेरिका और इसराइल के हमलों में ईरान में कई लोगों की मौत हुई है. इसके जवाब में ईरान ने भी मध्य-पूर्व के देशों में अमेरिकी ठिकानों पर हमले के दावे किए हैं. इसराइल से भी लोगों के घायल होने की ख़बर आई है.",
+     "published_ts": 1798877284
+    },
+    {
+     "source": "Amar Ujala",
+     "url": "https://www.amarujala.com/sports/boxing-federation-of-india-president-ajay-singh-expressed-disappointment-after-suspension-by-sports-ministry-2027-01-02",
+     "headline": "बीएफआई: खेल मंत्रालय के निलंबन पर क्या बोले अध्यक्ष अजय सिंह? फैसले पर जताई निराशा; जानें क्यों उठाया कदम",
+     "summary": "भारतीय मुक्केबाजी महासंघ (बीएफआई) के अध्यक्ष अजय सिंह ने खेल मंत्रालय द्वारा महासंघ को निलंबित करने के फैसले पर निराशा जताई है। अजय ने साथ ही पिछले साल मुक्केबाजी में भारत के दबदबे का जिक्र भी किया है।",
+     "published_ts": 1798837088
+    },
+    {
+     "source": "BBC Hindi",
+     "url": "https://www.bbc.com/hindi/watch/cm8661y1xq94o?at_medium=RSS&at_campaign=rss",
+     "headline": "बांग्लादेश में सत्ता का नया समीकरण, भारत के लिए कितनी बड़ी रणनीतिक चुनौती?",
+     "summary": "करीब 15 साल तक बांग्लादेश की सत्ता में रहीं शेख़ हसीना की वतन वापसी का रास्ता मुश्किल है. 2024 में सत्ता से बेदखल होने के बाद से वो भारत में हैं और बांग्लादेश सरकार उनके प्रत्यर्पण की मांग कर रही है.",
+     "published_ts": 1798876850
     },
     {
      "source": "Amar Ujala",
@@ -1515,10 +1522,10 @@
     },
     {
      "source": "BBC Hindi",
-     "url": "https://www.bbc.com/hindi/articles/crz6639n9g33o?at_medium=RSS&at_campaign=rss",
-     "headline": "अमेरिका और इसराइल का ईरान पर हमला, तेल अवीव की ओर दाग़ी गईं मिसाइलें, अब तक क्या पता",
-     "summary": "अमेरिका और इसराइल ने ईरान पर हवाई हमले किए हैं. ईरान के कई शहरों में धमाके सुनाई दिए हैं. इसके जवाब में ईरान ने भी इसराइल पर हमले किए हैं.",
-     "published_ts": 1798854962
+     "url": "https://www.bbc.com/hindi/articles/c3pww7k2j128o?at_medium=RSS&at_campaign=rss",
+     "headline": "मोजतबा ख़ामेनेई को लेकर ट्रंप के दावे के बारे में अब तक क्या पता",
+     "summary": "अमेरिका और इसराइल ने शनिवार सुबह ईरान के कई शहरों पर हवाई हमले किए हैं. अमेरिकी राष्ट्रपति ट्रंप ने कहा कि इन हमलों में ईरान के सर्वोच्च नेता मोजतबा ख़ामेनेई के मारे जाने की संभावना है. हालांकि ईरान ने इस पर कोई प्रतिक्रिया नहीं दी है.",
+     "published_ts": 1798875973
     },
     {
      "source": "Amar Ujala",
@@ -1529,10 +1536,10 @@
     },
     {
      "source": "BBC Hindi",
-     "url": "https://www.bbc.com/hindi/articles/cjvggvdvkpexo?at_medium=RSS&at_campaign=rss",
-     "headline": "पाकिस्तान की चेतावनी, 'अगली बार भारत के साथ युद्ध हुआ तो अंजाम गंभीर होगा', चीन-अमेरिका के साथ दोस्ती पर क्या कहा",
-     "summary": "पाकिस्तान के इंटर-सर्विसेज़ पब्लिक रिलेशंस के महानिदेशक अहमद शरीफ़ चौधरी ने अमेरिकी पत्रकार कैटलिन डॉर्नबस को दिए एक इंटरव्यू में भारत से तनाव से जुड़े सवालों का जवाब दिया है.",
-     "published_ts": 1798819565
+     "url": "https://www.bbc.com/hindi/articles/cmkggrnr49d7o?at_medium=RSS&at_campaign=rss",
+     "headline": "ईरान पर हमलों के लिए अमेरिका और इसराइल ने यही समय क्यों चुना?",
+     "summary": "डेमोक्रेटिक पार्टी के अमेरिकी कांग्रेस का नियंत्रण संभालने से महज दो दिन पहले राष्ट्रपति ने क्यूबा और ईरान में बड़े सैन्य अभियान शुरू किए हैं. ट्रंप ने दावा किया है कि इन हमलों में ईरान के शीर्ष लीडर मोजतबा ख़ामेनेई को निशाना बनाया गया.",
+     "published_ts": 1798872466
     },
     {
      "source": "Amar Ujala",
@@ -1540,106 +1547,78 @@
      "headline": "ऑस्ट्रेलियन ओपन: पहले ग्रैंडस्लैम से पूर्व खेले जाएंगे सात अभ्यास टूर्नामेंट, मिश्रित टीम यूनाइटेड कप भी शामिल",
      "summary": "साल का पहला ग्रैंडस्लैम ऑस्ट्रेलियन ओपन कुछ ही दिनों में शुरू होने वाला है। इस टूर्नामेंट से पहले सात अभ्यास टूर्नामेंट खेले जाएंगे। इन टूर्नामेंट में मिश्रित टीम यूनाइटेड कप भी शामिल है।",
      "published_ts": 1798771138
-    },
-    {
-     "source": "BBC Hindi",
-     "url": "https://www.bbc.com/hindi/articles/cw0kkg7vpd53o?at_medium=RSS&at_campaign=rss",
-     "headline": "5 करोड़ से ज़्यादा मुक़दमे पेंडिंग, फ़ैसलों में लग सकते हैं 300 साल, क्या एआई मदद करेगा?",
-     "summary": "भारत की अदालतों में 5 करोड़ से ज़्यादा मामले लंबित हैं और न्याय मिलने में दशकों लग सकते हैं. इस संकट को कम करने के लिए 'अदालत एआई' जैसे स्टार्टअप तकनीक की मदद से अदालती कामकाज को आसान बना रहे हैं.",
-     "published_ts": 1798814134
-    },
-    {
-     "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/sports/meghalaya-cm-conrad-sangma-sports-minister-mandaviya-review-preparations-for-2027-national-games-2027-01-01",
-     "headline": "नेशनल गेम्स 2027: खेल मंत्री मांडविया और मेघालय सीएम कॉनराड संगमा ने की बैठक, तैयारियों का लिया जायजा",
-     "summary": "नेशनल गेम्स 2027: खेल मंत्री मांडविया और मेघालय सीएम कॉनराड संगमा ने की बैठक, तैयारियों का लिया जायजा",
-     "published_ts": 1798765875
-    },
-    {
-     "source": "BBC Hindi",
-     "url": "https://www.bbc.com/hindi/articles/c62330j3rdemo?at_medium=RSS&at_campaign=rss",
-     "headline": "'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति मुइज़्ज़ू के इस बयान पर भारत ने क्या कहा",
-     "summary": "मालदीव के राष्ट्रपति मोहम्मद मुइज़्ज़ू ने एक इंटरव्यू में 'पड़ोसी देश' पर आरोप लगाया है कि वह मालदीव पर हावी होने की कोशिश करता है, जो कभी नहीं होने दिया जाएगा. मालदीव के नेताओं ने इसे भारत पर निशाना बताया है और उनके बयान की आलोचना की है.",
-     "published_ts": 1798811690
-    },
-    {
-     "source": "BBC Hindi",
-     "url": "https://www.bbc.com/hindi/articles/ckx22we2p8l3o?at_medium=RSS&at_campaign=rss",
-     "headline": "'सिग्नल फ़ॉर हेल्प': एक इशारे ने कैसे बचाई ज़ुल्म झेल रही महिला की जान",
-     "summary": "ब्रिटेन की एक दुकान में एक महिला ने हाथ से ऐसा कौन-सा इशारा किया, जिसे देखकर एक अनजान महिला पुलिस तक पहुंच गई? फिर यही इशारा महीनों से ज़ुल्म कर रहे युवक की गिरफ़्तारी की वजह बना?",
-     "published_ts": 1798811399
     }
    ],
    "entertainment": [
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/entertainment/mammootty-mattancherry-mafia-movie-poster-out-with-dramatic-transformation-2027-01-01",
-     "headline": "ममूटी: बूढ़ा चेहरा, बिखरे बाल और हाथ में बोतल... 'मैट्टनचेरी माफिया' के पोस्टर में अभिनेता का खतरनाक लुक वायरल",
-     "summary": "ममूटी की फिल्म 'मैट्टनचेरी माफिया' का नया पोस्टर रिलीज हो गया है। पोस्टर में अभिनेता का बिल्कुल बदला हुआ लुक नजर आ रहा है। बता दें कि इसके बाद अभिनेता दो और फिल्मों में नजर आने वाले हैं।",
-     "published_ts": 1798786706
+     "url": "https://www.amarujala.com/entertainment/kartik-aaryan-naagzilla-postpone-as-vfx-work-takes-longer-2027-01-02",
+     "headline": "कार्तिक आर्यन: 'नागजिला' देखने के लिए फैंस को करना होगा इंतजार, शूटिंग पूरी, फिर भी मेकर्स ने क्यों टाली रिलीज",
+     "summary": "फिल्म 'नागजिला' 12 फरवरी को सिनेमाघरों में रिलीज होने वाली थी। हालांकि, अब इसके पोस्टपोन होने की खबरें आ रही है। बताया जा रहा है कि फिल्म में ज्यादा वीएफएक्स का इस्तेमाल किया गया है, जिसके चलते इसका पोस्ट प्रोडक्शन समय ले रहा है।",
+     "published_ts": 1798873517
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/entertainment/bollywood/akshay-kumar-release-new-song-shiv-mera-ghar-hai-explain-connection-with-lord-shiva-2027-01-01",
-     "headline": "शिव मेरा घर है: अक्षय कुमार ने फैंस को दिया नए साल का तोहफा, रिलीज किया भक्ति गीत; भगवान पर क्या बोले अभिनेता?",
-     "summary": "अक्षय कुमार ने नए साल के मौके पर अपने फैंस को तोहफा दिया है। उन्होंने 1 जनवरी को भक्ति गीत 'शिव मेरा घर है' को रिलीज किया है।",
-     "published_ts": 1798785155
+     "url": "https://www.amarujala.com/entertainment/bh-entertainment-confirmed-park-bo-young-and-gong-myung-are-dating-2027-01-02",
+     "headline": "पार्क बो यंग और गोंग म्योंग: कपल ने कन्फर्म किया रिश्ता, नए साल पर दी फैंस को खुशखबरी; बयान में कही यह बात",
+     "summary": "पार्क बो यंग और गोंग म्योंग ने न्यू ईयर पर एक खास घोषणा की है। पिछले कुछ समय से दोनों एक्टर्स की डेटिंग की खबरें आ रही थीं। उन्होंने अपनी एजेंसी द्वारा बयान जारी कर अपने रिश्ते पर कपल ने मोहर लगा दी है।",
+     "published_ts": 1798872398
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/entertainment/anupam-kher-mother-dulari-meets-pm-modi-actor-share-emotional-note-of-gratitude-2027-01-01",
-     "headline": "अनुपम खेर: 'आपने उनकी उम्र बढ़ा दी', पीएम नरेंद्र मोदी से मिलीं अभिनेता की मां, तस्वीरें शेयर कर जताया आभार",
-     "summary": "अनुपम खेर की मां दुलारी खेर ने पीएम मोदी से मुलाकात की। इस मुलाकात की कुछ तस्वीरें अभिनेता ने सोशल मीडिया पर शेयर की। साथ ही उन्होंने पीएम मोदी का आभार भी जताया।",
-     "published_ts": 1798782450
+     "url": "https://www.amarujala.com/entertainment/south-cinema/south-actor-surya-next-film-government-doctor-first-look-and-title-reveal-2027-01-02",
+     "headline": "गवर्नमेंट डॉक्टर: सूर्या की फिल्म का पहला लुक जारी, किया कला का प्रदर्शन; कब होगी रिलीज?",
+     "summary": "सूर्या की अगली फिल्म 'गवर्नमेंट डॉक्टर' का पहला लुक जारी हो गया है। फिल्म के लुक का वीडियो शेयर करते हुए अभिनेता ने नए साल की शुभकामनाएं दी हैं।",
+     "published_ts": 1798872330
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/entertainment/ahaan-panday-remembered-cousin-ronit-kanuga-through-photographs-and-memories-2027-01-01",
-     "headline": "अहान पांडे: बचपन की शरारतों से लेकर जिंदगी के खूबसूरत पलों तक, रोनित कनुगा को याद कर भावुक हुए अभिनेता",
-     "summary": "अहान पांडे ने कजिन रोनित कनुगा के लिए इमोशनल नोट लिखा। इसमें अभिनेता ने अपनी और रोनित की कई पुरानी तस्वीरें शेयर की। बता दें कि 28 दिसंबर को रोनित के अंतिम संस्कार में इंडस्ट्री के कई सितारे शामिल हुए थे।",
-     "published_ts": 1798780109
+     "url": "https://www.amarujala.com/entertainment/qazi-touqeer-expresses-grief-over-devastation-caused-avalanche-in-jammu-kashmir-2027-01-02",
+     "headline": "काजी तौकीर: जम्मू-कश्मीर में हिमस्खलन से मची तबाही पर गायक ने जताया दुख, पीड़ित परिवारों के लिए मांगी दुआ",
+     "summary": "जम्मू-कश्मीर में भारी बर्फबारी और हिमस्खलन के चलते भारी तबाही मची है। अब इस पर कश्मीर के रहने वाले काजी तौकीर ने अपना रिएक्शन दिया है। काजी तौकीर ने इस त्रासदी पर दुख जाहिर किया है।",
+     "published_ts": 1798869453
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/entertainment/bollywood/salman-khan-shares-bruised-eye-photo-on-new-year-2027-after-morning-post-with-mystery-woman-2027-01-01",
-     "headline": "चोटिल हुए सलमान खान: नए साल पर साझा की तस्वीर, चेहरे पर दिखे चोट के निशान; फैंस हुए चिंतित",
-     "summary": "सलमान खान ने नए साल 2027 का स्वागत खास अंदाज में किया। बॉलीवुड अभिनेता ने दोपहर में एक महिला के साथ तस्वीर शेयर की थी। अब नए साल की रात अभिनेता ने अपनी एक और तस्वीर पोस्ट की है। जानिए क्या है मामला।",
-     "published_ts": 1798779126
+     "url": "https://www.amarujala.com/entertainment/bollywood/aicwa-scold-anup-jalota-over-defend-indian-celebs-who-were-doing-party-with-pakistani-actors-2027-01-02",
+     "headline": "अनूप जलोटा: क्या नीतू कपूर का बचाव कर फंस गए भजन सम्राट? एआईसीडब्ल्यूए ने सुना दी खरी-खोटी, की ये मांग",
+     "summary": "नीतू कपूर वाले वायरल वीडियो पर बयान देकर भजन गायक अनूप जलोटा विवादों में आ गए हैं। उन्हें AICWA ने फटकार लगाई है और उनसे माफी की मांग की है।",
+     "published_ts": 1798868559
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/photo-gallery/entertainment/bollywood/king-box-office-collection-day-8-total-earning-of-irandu-vaanam-and-avengers-doomsday-2027-01-01",
-     "headline": "बॉक्स ऑफिस कलेक्शन: 'किंग' को टक्कर दे रही 'इरंडु वानम', डबल डिजिट में की कमाई, जानें 'एवेंजर्स' का हाल",
-     "summary": "साल के आखिरी दिन 'किंग' का जलवा बरकरार रहा। साउथ की फिल्म 'इरंडू वानम' ने अपने कलेक्शन से चौंकाया है।",
-     "published_ts": 1798777514
+     "url": "https://www.amarujala.com/entertainment/prakash-belawadi-opens-up-on-ranveer-singh-acting-in-dhurandhar-praised-aditya-dhar-2027-01-02",
+     "headline": "धुरंधर 2: कौन हैं प्रकाश बेलावड़ी? जिन्होंने रणवीर सिंह की एक्टिंग पर उठाए सवाल, बताया किस सीन में हुई चूक",
+     "summary": "प्रकाश बेलावड़ी ने 'धुरंधर' और 'धुरंधर 2' को लेकर अपनी राय रखी। उन्होंने रणवीर के अभिनय को लेकर कहा सवाल उठाए। बता दें कि प्रकाश बेलावड़ी अभिनेता होने के साथ-साथ निर्देशक और स्क्रीनराइटर भी हैं।",
+     "published_ts": 1798866438
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/entertainment/scout-op-and-kashvi-breakup-bigg-boss-20-runner-up-confirms-split-during-youtube-live-stream-2027-01-01",
-     "headline": "स्काउट ओपी और काशवी का ब्रेकअप: गेमर ने लाइव स्ट्रीम पर किया खुलासा; रास्ते अलग होने पर कही बड़ी बात",
-     "summary": "गेमर स्काउट ओपी हाल ही में बिग बॉस 20 में नजर आए थे। शो में स्काउट आखिर तक पहुंचे और सेकंड रनर-अप रहे। अब शो से बाहर निकलने के बाद उन्होंने अपनी पर्सनल लाइफ पर बड़ा खुलासा किया है।",
-     "published_ts": 1798776975
+     "url": "https://www.amarujala.com/entertainment/bollywood/anupam-kher-explains-the-real-meaning-of-success-talk-about-gandhi-and-mandela-in-khasdar-sanskritik-mahotsav-2027-01-02",
+     "headline": "अनुपम खेर: 'असफलता एक घटना है', अभिनेता ने बताया सफलता का असली मतलब, गांधी और मंडेला के बारे में क्या कहा?",
+     "summary": "अनुपम खेर ने नागपुर में हुए कार्यक्रम में हिस्सा लिया। यहां उन्होंने सफलता का असली मतलब बताया है।",
+     "published_ts": 1798865319
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/entertainment/bollywood/neetu-kapoor-celebrates-new-year-2027-with-family-amid-dubai-party-controversy-2027-01-01",
-     "headline": "दुबई पार्टी: विवाद के बीच नीतू कपूर ने किया नए साल का स्वागत, बेटी के साथ तस्वीरें शेयर कर लिखा ऐसा नोट",
-     "summary": "बॉलीवुड की दिग्गज अभिनेत्री नीतू कपूर ने अपने परिवार के साथ नए साल 2027 का स्वागत किया। पिछले कुछ दिनों से वह दुबई में पाकिस्तानी कलाकारों के साथ पार्टी करने को लेकर चर्चा में हैं। जानिए विवाद के बीच की गई नीतू कपूर की पोस्ट में क्या खास है।",
-     "published_ts": 1798775431
+     "url": "https://www.amarujala.com/entertainment/chitrarth-death-actor-raj-babbar-paid-tribute-his-first-director-and-national-award-winner-2027-01-02",
+     "headline": "चित्रार्थ: नहीं रहे नेशनल अवॉर्ड विनिंग डायरेक्टर, राज बब्बर ने नम आंखों से दी निर्देशक को विदाई",
+     "summary": "नेशनल अवॉर्ड विजेता डायरेक्टर चित्रार्थ ने दुनिया को अलविदा कह दिया है। फिल्ममेकर के निधन पर राज बब्बर ने शोक जताया और श्रद्धांजलि दी। निर्देशक के अंतिम संस्कार में शामिल होने के लिए अनूप सोनी भी पहुंचे थे।",
+     "published_ts": 1798863474
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/entertainment/bollywood/nushrratt-bharuccha-sad-on-new-year-share-sad-post-know-about-her-health-update-2027-01-01",
-     "headline": "तीन महीनों से बिस्तर पर हैं नुसरत: कब और कहां हुईं हादसे का शिकार? बोलीं- नहीं सोचा था ऐसे खत्म होगा 2026",
-     "summary": "जहां नया साल आने पर सभी खुश हैं, वहीं नुसरत भरूचा थोड़ा निराश हैं। वह पिछले 93 दिनों से अपने घर पर अपने बिस्तर पर हैं।",
-     "published_ts": 1798774582
+     "url": "https://www.amarujala.com/entertainment/hollywood/calm-down-fame-singer-rema-accepts-pm-modi-invitation-to-visit-india-in-2027-know-about-him-2027-01-02",
+     "headline": "रेमा: क्या भारत आएंगे 'काम डाउन' फेम नाइजीरियन सिंगर? पीएम मोदी के निमंत्रण को आभार के साथ स्वीकार किया",
+     "summary": "हाल ही में पीएम मोदी ने नाइजीरियाई गायक रेमा को भारत आने का निमंत्रण दिया। सिंगर ने आभार जताते हुए इस निमंत्रण को स्वीकार किया है।",
+     "published_ts": 1798862800
     },
     {
      "source": "Amar Ujala",
-     "url": "https://www.amarujala.com/entertainment/mahhi-vij-father-passed-away-due-to-heart-attack-jay-bhanushali-support-2027-01-01",
-     "headline": "माही विज: एक्ट्रेस पर टूटा दुखों का पहाड़, नए साल पर छूटा पिता का साथ; मुश्किल वक्त में बिग बॉस के साथी आए आगे",
-     "summary": "माही विज के पिता का निधन हो गया है। शुक्रवार सुबह उन्हें हार्ट अटैक आया, जिसके बाद उन्होंने दम तोड़ दिया। माही विज ने पहले भी अपने पिता की सेहत और उनकी देखभाल को लेकर बात की थी।",
-     "published_ts": 1798773201
+     "url": "https://www.amarujala.com/entertainment/iulia-vantur-sister-liliana-bordianu-share-salman-khan-post-and-hint-relationship-official-2027-01-02",
+     "headline": "सलमान खान: 'दो प्यारी आत्माएं एक लव स्टोरी', यूलिया वंतूर की दोस्त ने लगाई रिश्ते पर मुहर? पोस्ट कर कही ये बात",
+     "summary": "सलमान खान और यूलिया वंतूर की तस्वीर पर लिलियाना बोर्डिआनू ने रिएक्ट किया है। लिलियाना के पोस्ट को देख कर लग रहा है कि उन्होंने दोनों के रिश्ते पर मुहर लगा दी है। बता दें कि नए साल पर सलमान ने यूलिया संग फोटो शेयर की थी।",
+     "published_ts": 1798861394
     }
    ]
   }
